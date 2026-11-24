@@ -173,7 +173,7 @@ app.get("/health", async (_request, response) => {
 app.use("/api", requireAuth);
 
 app.get("/api/version", (_request, response) => {
-  response.json({ version: "lmstudio-sdk-1.4.0" });
+  response.json({ version: "lmstudio-sdk-2.1.0" });
 });
 
 app.get("/api/tags", async (_request, response) => {

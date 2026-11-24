@@ -1,0 +1,62 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "qwen/qwen3.6-35b-a3b@q4_k_m",
+    "path": "qwen/qwen3.6-35b-a3b",
+    "indexedModelIdentifier": "qwen/qwen3.6-35b-a3b@lmstudio-community/Qwen3.6-35B-A3B-GGUF/Qwen3.6-35B-A3B-Q4_K_M.gguf",
+    "sizeBytes": 22069769172,
+    "architecture": "qwen35moe",
+    "paramsString": "35B-A3B",
+    "maxContextLength": 262144,
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits": 4
+    },
+    "deviceIdentifier": null
+  },
+  "info": {
+    "type": "llm",
+    "modelKey": "qwen/qwen3.6-35b-a3b",
+    "format": "gguf",
+    "displayName": "Qwen3.6 35B A3B",
+    "publisher": "qwen",
+    "path": "qwen/qwen3.6-35b-a3b",
+    "sizeBytes": 21166947156,
+    "indexedModelIdentifier": "qwen/qwen3.6-35b-a3b",
+    "deviceIdentifier": null,
+    "paramsString": "35B-A3B",
+    "architecture": "qwen35moe",
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits": 4
+    },
+    "variants": [
+      "qwen/qwen3.6-35b-a3b@q4_k_m"
+    ],
+    "selectedVariant": "qwen/qwen3.6-35b-a3b@q4_k_m",
+    "identifier": "matrix-33556-24",
+    "instanceReference": "idUDIJMRDmaO85mHpCsVDuZd",
+    "ttlMs": 3600000,
+    "lastUsedTime": 1793726200953,
+    "vision": false,
+    "trainedForToolUse": true,
+    "maxContextLength": 262144,
+    "contextLength": 32768
+  },
+  "load_seconds": 72.32488530000299,
+  "profile": {
+    "contextLength": 32768,
+    "maxParallelPredictions": 1,
+    "gpu": {
+      "splitStrategy": "evenly",
+      "disabledGpus": [],
+      "ratio": 1,
+      "numCpuExpertLayersRatio": "off"
+    },
+    "gpuStrictVramCap": false,
+    "offloadKVCacheToGpu": false,
+    "flashAttention": true,
+    "speculativeDraftMtp": false,
+    "speculativeDraftSimple": false
+  }
+}

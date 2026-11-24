@@ -1,0 +1,82 @@
+{
+  "model_key": "lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs",
+  "request": {
+    "model": "matrix-33556-17",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use HassGetState to get the current state of \"Desk lamp\"."
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "HassGetState",
+          "description": "Get the current state of a Home Assistant entity by name.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "The entity name supplied by the user."
+              }
+            },
+            "required": [
+              "name"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "response": {
+    "message": {
+      "content": "",
+      "thinking": "We need to follow the instructions. The user asks: \"Use HassGetState to get the current state of 'Desk lamp'.\"\n\nAccording to the system prompt, we are a Strategic Analyst. We have a tool HassGetState that gets the current state of a Home Assistant entity by name.\n\nThe task is straightforward: call HassGetState with name \"Desk lamp\". The user explicitly requests using HassGetState.\n\nWe need to execute the tool call and then report the result.\n\nLet's do it.\n",
+      "tool_calls": [
+        {
+          "function": {
+            "name": "HassGetState",
+            "arguments": {
+              "name": "Desk lamp"
+            }
+          }
+        }
+      ],
+      "role": "assistant"
+    },
+    "done_reason": "stop",
+    "prompt_eval_count": 732,
+    "eval_count": 121,
+    "model": "matrix-33556-17",
+    "created_at": "2026-11-03T12:57:30.001Z",
+    "done": true
+  },
+  "output": {
+    "model": "matrix-33556-17",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 200,
+    "wall_seconds": 18,
+    "answer": "",
+    "thinking": "We need to follow the instructions. The user asks: \"Use HassGetState to get the current state of 'Desk lamp'.\"\n\nAccording to the system prompt, we are a Strategic Analyst. We have a tool HassGetState that gets the current state of a Home Assistant entity by name.\n\nThe task is straightforward: call HassGetState with name \"Desk lamp\". The user explicitly requests using HassGetState.\n\nWe need to execute the tool call and then report the result.\n\nLet's do it.\n",
+    "done_reason": "stop",
+    "prompt_eval_count": 732,
+    "eval_count": 121
+  },
+  "grade": {
+    "status": "pass",
+    "tool_call_count": 1,
+    "tool_name": "HassGetState",
+    "argument_name": "Desk lamp",
+    "scope": "Synthetic tool emission only; no Home Assistant tools or devices were operated"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "model_key": "ornith-1.5-9b",
+  "request": {
+    "model": "matrix-33556-14",
+    "messages": [
+      {
+        "role": "user",
+        "content": "/new /query Who are the Spice Girls (stage names in the form \"[adjective] Spice\" and real names) and what are their birthdays YYYY/MM/DD?"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    }
+  },
+  "response": {
+    "message": {
+      "content": "The Spice Girls consisted of five original members:\n\n| Stage name | Real name | Birthday (YYYY/MM/DD) |\n|---|---|---|\n| Scary Spice | Melanie Janine Brown (Mel B) | 1975/05/29 |\n| Sporty Spice | Melanie Jayne Chisholm (Mel C) | 1974/01/12 |\n| Baby Spice | Emma Lee Bunton | 1976/01/21 |\n| Ginger Spice | Geraldine Estelle Halliwell (Geri Halliwell) | 1972/08/06 |\n| Posh Spice | Victoria Caroline Adams (Victoria Beckham) | 1974/04/17 |\n\nAll five birthdays are confirmed from their individual records.",
+      "thinking": "I have all the information I need. The evidence confirms:\n\n1. Scary Spice \u2014 Melanie Janine Brown (Mel B) \u2014 born 29 May 1975 \u2192 1975/05/29\n2. Sporty Spice \u2014 Melanie Jayne Chisholm (Mel C) \u2014 born 12 January 1974 \u2192 1974/01/12\n3. Baby Spice \u2014 Emma Lee Bunton \u2014 born 21 January 1976 \u2192 1976/01/21\n4. Ginger Spice \u2014 Geraldine Estelle Halliwell (Geri Halliwell) \u2014 born 6 August 1972 \u2192 1972/08/06\n5. Posh Spice \u2014 Victoria Caroline Adams (Victoria Beckham) \u2014 born 17 April 1974 \u2192 1974/04/17\n\nAll birthdays are confirmed from the evidence. I have everything needed, so I can answer directly without further research. Let me format in YYYY/MM/DD.",
+      "role": "assistant"
+    },
+    "done_reason": "stop",
+    "prompt_eval_count": 8769,
+    "eval_count": 570,
+    "model": "matrix-33556-14",
+    "created_at": "2026-11-03T12:42:22.832Z",
+    "done": true,
+    "total_duration": 698283748980
+  },
+  "output": {
+    "model": "matrix-33556-14",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 200,
+    "wall_seconds": 698,
+    "answer": "The Spice Girls consisted of five original members:\n\n| Stage name | Real name | Birthday (YYYY/MM/DD) |\n|---|---|---|\n| Scary Spice | Melanie Janine Brown (Mel B) | 1975/05/29 |\n| Sporty Spice | Melanie Jayne Chisholm (Mel C) | 1974/01/12 |\n| Baby Spice | Emma Lee Bunton | 1976/01/21 |\n| Ginger Spice | Geraldine Estelle Halliwell (Geri Halliwell) | 1972/08/06 |\n| Posh Spice | Victoria Caroline Adams (Victoria Beckham) | 1974/04/17 |\n\nAll five birthdays are confirmed from their individual records.",
+    "thinking": "I have all the information I need. The evidence confirms:\n\n1. Scary Spice \u2014 Melanie Janine Brown (Mel B) \u2014 born 29 May 1975 \u2192 1975/05/29\n2. Sporty Spice \u2014 Melanie Jayne Chisholm (Mel C) \u2014 born 12 January 1974 \u2192 1974/01/12\n3. Baby Spice \u2014 Emma Lee Bunton \u2014 born 21 January 1976 \u2192 1976/01/21\n4. Ginger Spice \u2014 Geraldine Estelle Halliwell (Geri Halliwell) \u2014 born 6 August 1972 \u2192 1972/08/06\n5. Posh Spice \u2014 Victoria Caroline Adams (Victoria Beckham) \u2014 born 17 April 1974 \u2192 1974/04/17\n\nAll birthdays are confirmed from the evidence. I have everything needed, so I can answer directly without further research. Let me format in YYYY/MM/DD.",
+    "done_reason": "stop",
+    "prompt_eval_count": 8769,
+    "eval_count": 570
+  },
+  "grade": {
+    "status": "needs_review"
+  }
+}

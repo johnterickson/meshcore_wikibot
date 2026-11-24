@@ -1,0 +1,88 @@
+home-assistant-gateway-1  | 2026-11-03T15:34:35.126034350Z {"event":"chat_request","requestId":54,"model":"matrix-33556-21","messages":1,"systemMessages":0,"historyReset":true,"researchMode":"query","stream":false}
+home-assistant-gateway-1  | 2026-11-03T15:34:35.126062252Z {"event":"chat_started","requestId":54,"waiting":0}
+home-assistant-gateway-1  | 2026-11-03T15:35:02.893007555Z {"event":"lmstudio_tool_call","requestId":54,"attempt":1,"round":1,"name":"research_question","arguments":{"question":"Which active MLB teams have never been to the World Series?"}}
+home-assistant-gateway-1  | 2026-11-03T15:35:02.893058658Z {"event":"subagent_started","requestId":54,"index":1,"question":"Which active MLB teams have never been to the World Series?"}
+home-assistant-gateway-1  | 2026-11-03T15:35:32.761986154Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":1,"name":"wiki_search","arguments":{"query":"MLB teams World Series appearances"}}
+home-assistant-gateway-1  | 2026-11-03T15:35:32.762035658Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"MLB teams World Series appearances"}}
+home-assistant-gateway-1  | 2026-11-03T15:35:38.810643282Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":1128,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:35:58.757274512Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":2,"name":"wiki_search","arguments":{"query":"World Series teams"}}
+home-assistant-gateway-1  | 2026-11-03T15:35:58.757316715Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"World Series teams"}}
+home-assistant-gateway-1  | 2026-11-03T15:36:03.466560657Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":1053,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:36:21.455990342Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":3,"name":"wiki_search","arguments":{"query":"Major League Baseball teams"}}
+home-assistant-gateway-1  | 2026-11-03T15:36:21.456040446Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"Major League Baseball teams"}}
+home-assistant-gateway-1  | 2026-11-03T15:36:25.434816558Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":1245,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:36:40.584637449Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":4,"name":"wiki_search","arguments":{"query":"World Series appearances"}}
+home-assistant-gateway-1  | 2026-11-03T15:36:40.584687652Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"World Series appearances"}}
+home-assistant-gateway-1  | 2026-11-03T15:36:45.279540281Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":1217,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:37:11.856023469Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":5,"name":"wiki_fetch","arguments":{"path":"List_of_Major_League_Baseball_franchise_postseason_streaks"}}
+home-assistant-gateway-1  | 2026-11-03T15:37:11.856069972Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_fetch","arguments":{"path":"List_of_Major_League_Baseball_franchise_postseason_streaks"}}
+home-assistant-gateway-1  | 2026-11-03T15:37:11.972663882Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_fetch","characters":3531,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:38:08.364156431Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":6,"name":"wiki_fetch","arguments":{"path":"List_of_Major_League_Baseball_franchise_postseason_streaks","section_id":"World_Series_championship_streaks","section_page":1}}
+home-assistant-gateway-1  | 2026-11-03T15:38:08.364210235Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_fetch","arguments":{"path":"List_of_Major_League_Baseball_franchise_postseason_streaks","section_id":"World_Series_championship_streaks","section_page":1}}
+home-assistant-gateway-1  | 2026-11-03T15:38:08.490733715Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_fetch","characters":1899,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:38:50.214413356Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":7,"name":"wiki_search","arguments":{"query":"teams never World Series"}}
+home-assistant-gateway-1  | 2026-11-03T15:38:50.214465059Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"teams never World Series"}}
+home-assistant-gateway-1  | 2026-11-03T15:38:54.542729581Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":1025,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:39:28.788787808Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":8,"name":"wiki_fetch","arguments":{"path":"List_of_Major_League_Baseball_franchise_postseason_droughts"}}
+home-assistant-gateway-1  | 2026-11-03T15:39:28.788835211Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_fetch","arguments":{"path":"List_of_Major_League_Baseball_franchise_postseason_droughts"}}
+home-assistant-gateway-1  | 2026-11-03T15:39:28.901502874Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_fetch","characters":2848,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:40:22.925792325Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":9,"name":"wiki_search","arguments":{"query":"teams that have never won the World Series"}}
+home-assistant-gateway-1  | 2026-11-03T15:40:22.925841528Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"teams that have never won the World Series"}}
+home-assistant-gateway-1  | 2026-11-03T15:40:30.586172884Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":1110,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:40:57.735527991Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":10,"name":"wiki_search","arguments":{"query":"never won World Series"}}
+home-assistant-gateway-1  | 2026-11-03T15:40:57.735573394Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"never won World Series"}}
+home-assistant-gateway-1  | 2026-11-03T15:41:01.194474438Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":933,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:41:26.463054120Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":11,"name":"wiki_search","arguments":{"query":"teams without World Series appearance"}}
+home-assistant-gateway-1  | 2026-11-03T15:41:26.463096123Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"teams without World Series appearance"}}
+home-assistant-gateway-1  | 2026-11-03T15:41:30.467513769Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":872,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:41:56.804828147Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":12,"name":"wiki_search","arguments":{"query":"List of teams that have never appeared in the World Series"}}
+home-assistant-gateway-1  | 2026-11-03T15:41:56.804874251Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"List of teams that have never appeared in the World Series"}}
+home-assistant-gateway-1  | 2026-11-03T15:42:04.416951214Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":1453,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:42:37.023853463Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":13,"name":"wiki_search","arguments":{"query":"teams that have never appeared in the World Series MLB"}}
+home-assistant-gateway-1  | 2026-11-03T15:42:37.023897066Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"teams that have never appeared in the World Series MLB"}}
+home-assistant-gateway-1  | 2026-11-03T15:42:44.737614584Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":1252,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:43:13.131667384Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":14,"name":"wiki_search","arguments":{"query":"MLB teams never won World Series"}}
+home-assistant-gateway-1  | 2026-11-03T15:43:13.131710987Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"MLB teams never won World Series"}}
+home-assistant-gateway-1  | 2026-11-03T15:43:15.920894084Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":1010,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:43:44.810351430Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":15,"name":"wiki_search","arguments":{"query":"teams that have never appeared in the World Series list"}}
+home-assistant-gateway-1  | 2026-11-03T15:43:44.810407234Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"teams that have never appeared in the World Series list"}}
+home-assistant-gateway-1  | 2026-11-03T15:43:51.041539382Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":1252,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:44:21.897666477Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":16,"name":"wiki_search","arguments":{"query":"teams that have never won a World Series"}}
+home-assistant-gateway-1  | 2026-11-03T15:44:21.897712780Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"teams that have never won a World Series"}}
+home-assistant-gateway-1  | 2026-11-03T15:44:27.948209693Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":1108,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:44:59.795886015Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":17,"name":"wiki_search","arguments":{"query":"teams that have never won the World Series list"}}
+home-assistant-gateway-1  | 2026-11-03T15:44:59.795929318Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"teams that have never won the World Series list"}}
+home-assistant-gateway-1  | 2026-11-03T15:45:05.392048012Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":1110,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:45:39.476297964Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":18,"name":"wiki_search","arguments":{"query":"teams that have never appeared in the World Series MLB list"}}
+home-assistant-gateway-1  | 2026-11-03T15:45:39.476350268Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"teams that have never appeared in the World Series MLB list"}}
+home-assistant-gateway-1  | 2026-11-03T15:45:45.586459396Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":1252,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:46:20.340246275Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":19,"name":"wiki_search","arguments":{"query":"teams that have never appeared in the World Series MLB"}}
+home-assistant-gateway-1  | 2026-11-03T15:46:20.340291878Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"teams that have never appeared in the World Series MLB"}}
+home-assistant-gateway-1  | 2026-11-03T15:46:26.432865733Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":1252,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:47:01.771579736Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":20,"name":"wiki_search","arguments":{"query":"teams that have never appeared in the World Series MLB"}}
+home-assistant-gateway-1  | 2026-11-03T15:47:01.771627440Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"teams that have never appeared in the World Series MLB"}}
+home-assistant-gateway-1  | 2026-11-03T15:47:07.824598525Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":1252,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:47:44.366699709Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":21,"name":"wiki_search","arguments":{"query":"teams that have never appeared in the World Series MLB"}}
+home-assistant-gateway-1  | 2026-11-03T15:47:44.366751112Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"teams that have never appeared in the World Series MLB"}}
+home-assistant-gateway-1  | 2026-11-03T15:47:51.380580247Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":1252,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:48:28.581382652Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":22,"name":"wiki_search","arguments":{"query":"teams that have never appeared in the World Series MLB"}}
+home-assistant-gateway-1  | 2026-11-03T15:48:28.581455857Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"teams that have never appeared in the World Series MLB"}}
+home-assistant-gateway-1  | 2026-11-03T15:48:35.465361046Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":1252,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:49:13.867115805Z {"event":"subagent_tool_call","requestId":54,"index":1,"attempt":1,"round":23,"name":"wiki_search","arguments":{"query":"teams that have never appeared in the World Series MLB"}}
+home-assistant-gateway-1  | 2026-11-03T15:49:13.867154707Z {"event":"wiki_tool_call","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"teams that have never appeared in the World Series MLB"}}
+home-assistant-gateway-1  | 2026-11-03T15:49:20.575204859Z {"event":"wiki_tool_result","requestId":54,"subagent":1,"attempt":1,"name":"wiki_search","characters":1252,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:54:35.142033122Z {"event":"subagent_evidence_synthesis_started","requestId":54,"index":1,"attempt":1,"reason":"empty_answer","evidenceSegments":3}
+home-assistant-gateway-1  | 2026-11-03T15:54:35.160246138Z {"event":"subagent_evidence_synthesis_completed","requestId":54,"index":1,"attempt":1,"answerCharacters":0,"malformed":false}
+home-assistant-gateway-1  | 2026-11-03T15:54:35.160304042Z {"event":"subagent_completed","requestId":54,"index":1,"attempt":1,"rounds":24,"answerCharacters":0,"answer":"","evidenceSegments":3,"status":"failed","unresolved":[],"malformed":false,"executionSeconds":1172.306197810009}
+home-assistant-gateway-1  | 2026-11-03T15:54:35.162037868Z {"event":"subagent_retry","requestId":54,"index":1,"question":"Which active MLB teams have never been to the World Series?"}
+home-assistant-gateway-1  | 2026-11-03T15:54:35.179497729Z {"event":"chat_released","requestId":54,"waiting":0}
+home-assistant-gateway-1  | 2026-11-03T15:54:35.179952762Z DOMException [AbortError]: This operation was aborted
+home-assistant-gateway-1  | 2026-11-03T15:54:35.179977464Z     at new DOMException (node:internal/per_context/domexception:76:18)
+home-assistant-gateway-1  | 2026-11-03T15:54:35.179989865Z     at AbortController.abort (node:internal/abort_controller:504:18)
+home-assistant-gateway-1  | 2026-11-03T15:54:35.179997666Z     at ServerResponse.<anonymous> (file:///app/dist/server.js:229:29)
+home-assistant-gateway-1  | 2026-11-03T15:54:35.180023667Z     at Object.onceWrapper (node:events:633:28)
+home-assistant-gateway-1  | 2026-11-03T15:54:35.180037168Z     at ServerResponse.emit (node:events:519:28)
+home-assistant-gateway-1  | 2026-11-03T15:54:35.180044669Z     at emitCloseNT (node:_http_server:1066:10)
+home-assistant-gateway-1  | 2026-11-03T15:54:35.180049869Z     at Socket.onServerResponseClose (node:_http_server:285:5)
+home-assistant-gateway-1  | 2026-11-03T15:54:35.180053970Z     at Socket.emit (node:events:531:35)
+home-assistant-gateway-1  | 2026-11-03T15:54:35.180057370Z     at TCP.<anonymous> (node:net:347:12)

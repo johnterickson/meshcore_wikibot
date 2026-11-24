@@ -1,0 +1,8 @@
+home-assistant-gateway-1  | 2026-11-03T08:53:16.799491941Z {"event":"chat_request","requestId":19,"model":"matrix-33556-8","messages":1,"systemMessages":0,"historyReset":true,"researchMode":"query","stream":false}
+home-assistant-gateway-1  | 2026-11-03T08:53:16.799534443Z {"event":"chat_started","requestId":19,"waiting":0}
+home-assistant-gateway-1  | 2026-11-03T08:53:16.831909380Z {"event":"chat_attempt_failed","requestId":19,"attempt":1,"retryable":true,"error":"Engine protocol predict request returned 400: {\"error\":{\"code\":400,\"message\":\"Failed to initialize samplers: failed to parse grammar\",\"type\":\"invalid_request_error\"}} "}
+home-assistant-gateway-1  | 2026-11-03T08:53:16.874445456Z {"event":"chat_released","requestId":19,"waiting":0}
+home-assistant-gateway-1  | 2026-11-03T08:53:16.874464557Z {"event":"chat_attempt_failed","requestId":19,"attempt":2,"retryable":true,"error":"Engine protocol predict request returned 400: {\"error\":{\"code\":400,\"message\":\"Failed to initialize samplers: failed to parse grammar\",\"type\":\"invalid_request_error\"}} "}
+home-assistant-gateway-1  | 2026-11-03T08:53:16.874747175Z Error: Research was interrupted before completion. Please try again; the service is still running.
+home-assistant-gateway-1  | 2026-11-03T08:53:16.874757875Z     at file:///app/dist/server.js:683:23
+home-assistant-gateway-1  | 2026-11-03T08:53:16.874760675Z     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)

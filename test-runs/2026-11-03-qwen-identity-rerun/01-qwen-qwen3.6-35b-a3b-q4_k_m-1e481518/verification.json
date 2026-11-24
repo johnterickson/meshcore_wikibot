@@ -1,0 +1,12 @@
+{
+  "method": "selected_variant_identity",
+  "selected_variant": "qwen/qwen3.6-35b-a3b@q4_k_m",
+  "expected_model_key": "qwen/qwen3.6-35b-a3b@q4_k_m",
+  "loaded_model_key": "qwen/qwen3.6-35b-a3b",
+  "expected_file": "lmstudio-community\\qwen3.6-35b-a3b-gguf\\qwen3.6-35b-a3b-q4_k_m.gguf",
+  "expected_quantization": "Q4_K_M",
+  "loaded_quantization": "Q4_K_M",
+  "inventory_bytes": 21166947156,
+  "loaded_bytes": 21166947156,
+  "byte_counts_are_diagnostic_only": true
+}

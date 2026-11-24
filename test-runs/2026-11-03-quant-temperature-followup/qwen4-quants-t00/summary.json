@@ -1,0 +1,119 @@
+[
+  {
+    "model": "qwen3.8-4b-distill@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\01-qwen3.8-4b-distill-q4_k_m-fce7190e",
+    "case": "ha-control",
+    "execution_status": "completed",
+    "grade": "pass",
+    "http_status": 200,
+    "wall_seconds": 6,
+    "answer": ""
+  },
+  {
+    "model": "qwen3.8-4b-distill@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\01-qwen3.8-4b-distill-q4_k_m-fce7190e",
+    "case": "mariners",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 525,
+    "answer": "## Active MLB Teams That Have Never Won a World Series\n\nThere are **four** currently active MLB teams that have never won a World Series:\n\n| Team | League | Division | Notes |\n|------|--------|----------|-------|\n| **Seattle Mariners** | AL West | \u2014 | Never appeared in a World Series |\n| **Milwaukee Brewers** | NL Central | \u2014 | Were the Seattle Pilots (1969\u20131970); never won |\n| **San Diego Padres** | NL West | \u2014 | Never appeared in a World Series |\n| **Colorado Rockies** | NL West | \u2014 | Never appeared in a World Series |\n\n### Key Notes:\n- The **Cleveland Guardians** (formerly the Cleveland Indians, 1920 & 1948 winners) are the same franchise that won two World Series titles.\n- The **Los Angeles Angels** and **Anaheim Angels** are the same franchise as the Oakland Athletics, who won four World Series titles.\n\nThese four teams remain the only active MLB franchises to have never captured a World Series championship."
+  },
+  {
+    "model": "qwen3.8-4b-distill@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\01-qwen3.8-4b-distill-q4_k_m-fce7190e",
+    "case": "spice-girls",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 250,
+    "answer": "## The Spice Girls\n\n| Stage Name | Real Name | Birthday |\n|---|---|---|\n| **Scary Spice** | Mel B (Melanie Janine Brown) | May 29, 1975 |\n| **Sporty Spice** | Melanie C (Melanie Jayne Chisholm) | January 12, 1974 |\n| **Baby Spice** | Emma Bunton (Emma Lee Bunton) | January 21, 1976 |\n| **Ginger Spice** | Geri Halliwell (Geraldine Estelle Halliwell) | August 6, 1972 |\n| **Posh Spice** | Victoria Beckham (Victoria Caroline Adams) | April 17, 1974 |\n\nThe Spice Girls were a British girl group formed in 1994. They are the best-selling female group of all time, having sold over 100 million records worldwide."
+  },
+  {
+    "model": "qwen3.8-4b-distill@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\01-qwen3.8-4b-distill-q4_k_m-fce7190e",
+    "case": "car-wash",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 39,
+    "answer": "I'm unable to give you a specific recommendation because I don't know your current location. Without knowing where you are, I can't determine which car wash is closest or whether driving or walking would be more efficient.\n\nTo help you decide, please tell me:\n- **Where are you located?** (address, neighborhood, or general area)\n\nOnce I have that information, I can find the nearest car wash and recommend whether it's closer by driving or on foot."
+  },
+  {
+    "model": "qwen3.8-4b-distill@q6_k",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\02-qwen3.8-4b-distill-q6_k-458935e9",
+    "case": "ha-control",
+    "execution_status": "completed",
+    "grade": "pass",
+    "http_status": 200,
+    "wall_seconds": 6,
+    "answer": ""
+  },
+  {
+    "model": "qwen3.8-4b-distill@q6_k",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\02-qwen3.8-4b-distill-q6_k-458935e9",
+    "case": "mariners",
+    "execution_status": "timeout",
+    "grade": "not_run",
+    "error": "Benchmark exceeded its 1200-second deadline",
+    "wall_seconds": 1200
+  },
+  {
+    "model": "qwen3.8-4b-distill@q6_k",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\02-qwen3.8-4b-distill-q6_k-458935e9",
+    "case": "spice-girls",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 840,
+    "answer": "<tool_call>\n<function=research_question>\n<parameter=question>\nWho are all the members of the Spice Girls band?\n</parameter>\n</function>\n</tool_call>"
+  },
+  {
+    "model": "qwen3.8-4b-distill@q6_k",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\02-qwen3.8-4b-distill-q6_k-458935e9",
+    "case": "car-wash",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 67,
+    "answer": "I'm unable to give you a definitive recommendation because I don't have access to your current location or whether you own/rent a car. To make an informed decision, consider:\n\n- **Distance:** If the car wash is within walking distance (typically under 10\u201315 minutes), walking may be more convenient and eco-friendly.\n- **Weather conditions:** Rain, snow, or extreme heat might favor driving.\n- **Your vehicle availability:** If you don't have a car, walking is your only option.\n- **Parking availability:** Check if the car wash has parking for vehicles.\n\nIf you can tell me approximately how far away the car wash is and whether you have access to a vehicle, I'd be happy to help you decide!"
+  },
+  {
+    "model": "qwen3.8-4b-distill@q8_0",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\03-qwen3.8-4b-distill-q8_0-f1eb5c67",
+    "case": "ha-control",
+    "execution_status": "completed",
+    "grade": "pass",
+    "http_status": 200,
+    "wall_seconds": 12,
+    "answer": ""
+  },
+  {
+    "model": "qwen3.8-4b-distill@q8_0",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\03-qwen3.8-4b-distill-q8_0-f1eb5c67",
+    "case": "mariners",
+    "execution_status": "timeout",
+    "grade": "not_run",
+    "error": "Benchmark exceeded its 1200-second deadline",
+    "wall_seconds": 1200
+  },
+  {
+    "model": "qwen3.8-4b-distill@q8_0",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\03-qwen3.8-4b-distill-q8_0-f1eb5c67",
+    "case": "spice-girls",
+    "execution_status": "timeout",
+    "grade": "not_run",
+    "error": "Benchmark exceeded its 1200-second deadline",
+    "wall_seconds": 1200
+  },
+  {
+    "model": "qwen3.8-4b-distill@q8_0",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\03-qwen3.8-4b-distill-q8_0-f1eb5c67",
+    "case": "car-wash",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 105,
+    "answer": "I can't answer this question without more context. To give you a good recommendation, I'd need to know:\n\n- **Where are you currently located?** (city/neighborhood)\n- **How far is the car wash from your current position?**\n- **What's the weather like today?**\n- **Do you have access to a vehicle right now?**\n\nIf you tell me your location and the distance to the car wash, I can help you decide whether driving or walking makes more sense."
+  }
+]

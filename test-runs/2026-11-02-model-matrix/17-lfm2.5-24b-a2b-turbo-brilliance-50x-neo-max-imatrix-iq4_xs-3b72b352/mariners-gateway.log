@@ -1,0 +1,41 @@
+home-assistant-gateway-1  | 2026-11-03T12:57:31.002008824Z {"event":"chat_request","requestId":42,"model":"matrix-33556-17","messages":1,"systemMessages":0,"historyReset":true,"researchMode":"query","stream":false}
+home-assistant-gateway-1  | 2026-11-03T12:57:31.002075628Z {"event":"chat_started","requestId":42,"waiting":0}
+home-assistant-gateway-1  | 2026-11-03T12:57:56.670672943Z {"event":"lmstudio_tool_call","requestId":42,"attempt":1,"round":1,"name":"research_question","arguments":{"question":"Which active MLB teams have never been to the World Series?"}}
+home-assistant-gateway-1  | 2026-11-03T12:57:56.670715746Z {"event":"subagent_started","requestId":42,"index":1,"question":"Which active MLB teams have never been to the World Series?"}
+home-assistant-gateway-1  | 2026-11-03T12:59:07.371447629Z {"event":"subagent_tool_call","requestId":42,"index":1,"attempt":1,"round":1,"name":"wiki_search","arguments":{"query":"MLB teams never appeared in World Series"}}
+home-assistant-gateway-1  | 2026-11-03T12:59:07.371481831Z {"event":"wiki_tool_call","requestId":42,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"MLB teams never appeared in World Series"}}
+home-assistant-gateway-1  | 2026-11-03T12:59:10.916957753Z {"event":"wiki_tool_result","requestId":42,"subagent":1,"attempt":1,"name":"wiki_search","characters":1041,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T12:59:21.461750954Z {"event":"subagent_tool_call","requestId":42,"index":1,"attempt":1,"round":2,"name":"wiki_search","arguments":{"query":"postseason drought MLB teams never World Series"}}
+home-assistant-gateway-1  | 2026-11-03T12:59:21.461930566Z {"event":"wiki_tool_call","requestId":42,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"postseason drought MLB teams never World Series"}}
+home-assistant-gateway-1  | 2026-11-03T12:59:23.112939413Z {"event":"wiki_tool_result","requestId":42,"subagent":1,"attempt":1,"name":"wiki_search","characters":1021,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T12:59:39.356411884Z {"event":"subagent_tool_call","requestId":42,"index":1,"attempt":1,"round":3,"name":"wiki_fetch","arguments":{"path":"List_of_Major_League_Baseball_franchise_postseason_droughts"}}
+home-assistant-gateway-1  | 2026-11-03T12:59:39.356451586Z {"event":"wiki_tool_call","requestId":42,"subagent":1,"attempt":1,"name":"wiki_fetch","arguments":{"path":"List_of_Major_League_Baseball_franchise_postseason_droughts"}}
+home-assistant-gateway-1  | 2026-11-03T12:59:39.524709054Z {"event":"wiki_tool_result","requestId":42,"subagent":1,"attempt":1,"name":"wiki_fetch","characters":2848,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T13:01:28.533350706Z {"event":"subagent_tool_call","requestId":42,"index":1,"attempt":1,"round":4,"name":"wiki_fetch","arguments":{"path":"List_of_Seattle_Mariners_seasons"}}
+home-assistant-gateway-1  | 2026-11-03T13:01:28.533393309Z {"event":"wiki_tool_call","requestId":42,"subagent":1,"attempt":1,"name":"wiki_fetch","arguments":{"path":"List_of_Seattle_Mariners_seasons"}}
+home-assistant-gateway-1  | 2026-11-03T13:01:28.706578069Z {"event":"wiki_tool_result","requestId":42,"subagent":1,"attempt":1,"name":"wiki_fetch","characters":3443,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T13:01:45.256155770Z {"event":"subagent_tool_call","requestId":42,"index":1,"attempt":1,"round":5,"name":"wiki_fetch","arguments":{"path":"Milwaukee_Brewers"}}
+home-assistant-gateway-1  | 2026-11-03T13:01:45.256197573Z {"event":"wiki_tool_call","requestId":42,"subagent":1,"attempt":1,"name":"wiki_fetch","arguments":{"path":"Milwaukee_Brewers"}}
+home-assistant-gateway-1  | 2026-11-03T13:01:45.426492574Z {"event":"wiki_tool_result","requestId":42,"subagent":1,"attempt":1,"name":"wiki_fetch","characters":2500,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T13:03:38.877614533Z {"event":"subagent_tool_call","requestId":42,"index":1,"attempt":1,"round":6,"name":"wiki_search","arguments":{"query":"San Diego Padres World Series appearances"}}
+home-assistant-gateway-1  | 2026-11-03T13:03:38.877660636Z {"event":"wiki_tool_call","requestId":42,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"San Diego Padres World Series appearances"}}
+home-assistant-gateway-1  | 2026-11-03T13:03:41.979184364Z {"event":"wiki_tool_result","requestId":42,"subagent":1,"attempt":1,"name":"wiki_search","characters":1068,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T13:03:50.956087927Z {"event":"subagent_tool_call","requestId":42,"index":1,"attempt":1,"round":7,"name":"wiki_fetch","arguments":{"path":"San_Diego_Padres"}}
+home-assistant-gateway-1  | 2026-11-03T13:03:50.956131730Z {"event":"wiki_tool_call","requestId":42,"subagent":1,"attempt":1,"name":"wiki_fetch","arguments":{"path":"San_Diego_Padres"}}
+home-assistant-gateway-1  | 2026-11-03T13:03:51.175067121Z {"event":"wiki_tool_result","requestId":42,"subagent":1,"attempt":1,"name":"wiki_fetch","characters":2683,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T13:06:50.538998927Z {"event":"subagent_tool_call","requestId":42,"index":1,"attempt":1,"round":8,"name":"wiki_fetch","arguments":{"path":"Colorado_Rockies"}}
+home-assistant-gateway-1  | 2026-11-03T13:06:50.539047530Z {"event":"wiki_tool_call","requestId":42,"subagent":1,"attempt":1,"name":"wiki_fetch","arguments":{"path":"Colorado_Rockies"}}
+home-assistant-gateway-1  | 2026-11-03T13:06:50.759662824Z {"event":"wiki_tool_result","requestId":42,"subagent":1,"attempt":1,"name":"wiki_fetch","characters":3071,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T13:10:08.307202246Z {"event":"subagent_tool_call","requestId":42,"index":1,"attempt":1,"round":9,"name":"wiki_search","arguments":{"query":"Chicago White Sox 1939 World Series"}}
+home-assistant-gateway-1  | 2026-11-03T13:10:08.307245549Z {"event":"wiki_tool_call","requestId":42,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"Chicago White Sox 1939 World Series"}}
+home-assistant-gateway-1  | 2026-11-03T13:10:11.617648434Z {"event":"wiki_tool_result","requestId":42,"subagent":1,"attempt":1,"name":"wiki_search","characters":1021,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T13:10:22.639814070Z {"event":"subagent_tool_call","requestId":42,"index":1,"attempt":1,"round":10,"name":"wiki_fetch","arguments":{"path":"1939_Chicago_White_Sox_season"}}
+home-assistant-gateway-1  | 2026-11-03T13:10:22.639870273Z {"event":"wiki_tool_call","requestId":42,"subagent":1,"attempt":1,"name":"wiki_fetch","arguments":{"path":"1939_Chicago_White_Sox_season"}}
+home-assistant-gateway-1  | 2026-11-03T13:10:22.744286567Z {"event":"wiki_tool_result","requestId":42,"subagent":1,"attempt":1,"name":"wiki_fetch","characters":1233,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T13:10:37.474732244Z {"event":"subagent_tool_call","requestId":42,"index":1,"attempt":1,"round":11,"name":"wiki_search","arguments":{"query":"1939 World Series Yankees White Sox"}}
+home-assistant-gateway-1  | 2026-11-03T13:10:37.474772347Z {"event":"wiki_tool_call","requestId":42,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"1939 World Series Yankees White Sox"}}
+home-assistant-gateway-1  | 2026-11-03T13:10:40.237810713Z {"event":"wiki_tool_result","requestId":42,"subagent":1,"attempt":1,"name":"wiki_search","characters":1034,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T13:10:50.488166698Z {"event":"subagent_tool_call","requestId":42,"index":1,"attempt":1,"round":12,"name":"wiki_fetch","arguments":{"path":"1939_World_Series"}}
+home-assistant-gateway-1  | 2026-11-03T13:10:50.488206401Z {"event":"wiki_tool_call","requestId":42,"subagent":1,"attempt":1,"name":"wiki_fetch","arguments":{"path":"1939_World_Series"}}
+home-assistant-gateway-1  | 2026-11-03T13:10:50.860859705Z {"event":"wiki_tool_result","requestId":42,"subagent":1,"attempt":1,"name":"wiki_fetch","characters":3701,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T13:15:03.177012593Z {"event":"subagent_evidence_synthesis_started","requestId":42,"index":1,"attempt":1,"reason":"empty_answer","evidenceSegments":7}

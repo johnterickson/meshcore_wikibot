@@ -1,0 +1,12 @@
+{
+  "method": "gguf_file_identity",
+  "expected_model_key": "qwen3.8-35b-a3b-distill",
+  "loaded_model_key": "qwen3.8-35b-a3b-distill",
+  "expected_file": "empero-ai\\qwen3.8-35b-a3b-distill-gguf\\qwen3.8-35b-a3b-q4_k_m.gguf",
+  "loaded_file": "empero-ai\\qwen3.8-35b-a3b-distill-gguf\\qwen3.8-35b-a3b-q4_k_m.gguf",
+  "expected_quantization": "Q4_K_M",
+  "loaded_quantization": "Q4_K_M",
+  "inventory_bytes": 21713462944,
+  "loaded_bytes": 21713462944,
+  "byte_counts_are_diagnostic_only": true
+}

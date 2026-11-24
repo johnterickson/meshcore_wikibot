@@ -1,0 +1,58 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp",
+    "path": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF/Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-IQ2_M.gguf",
+    "indexedModelIdentifier": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF/Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-IQ2_M.gguf",
+    "sizeBytes": 4942441760,
+    "architecture": "qwen35",
+    "paramsString": "9B",
+    "maxContextLength": 262144,
+    "quantization": {
+      "name": "IQ2_M",
+      "bits": 2
+    },
+    "deviceIdentifier": null
+  },
+  "info": {
+    "type": "llm",
+    "modelKey": "qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp",
+    "format": "gguf",
+    "displayName": "Qwen3.5 9B The Defiant Fable Uncnr Heretic NEO MAX",
+    "publisher": "DavidAU",
+    "path": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF/Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-IQ2_M.gguf",
+    "sizeBytes": 4942441760,
+    "indexedModelIdentifier": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF/Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-IQ2_M.gguf",
+    "deviceIdentifier": null,
+    "paramsString": "9B",
+    "architecture": "qwen35",
+    "quantization": {
+      "name": "IQ2_M",
+      "bits": 2
+    },
+    "identifier": "matrix-33556-9",
+    "instanceReference": "yHKjptFO8O9yahpRApcpUu/O",
+    "ttlMs": 3600000,
+    "lastUsedTime": 1793697258655,
+    "vision": false,
+    "trainedForToolUse": true,
+    "maxContextLength": 262144,
+    "contextLength": 32768
+  },
+  "load_seconds": 10.889650100000203,
+  "profile": {
+    "contextLength": 32768,
+    "maxParallelPredictions": 1,
+    "gpu": {
+      "splitStrategy": "evenly",
+      "disabledGpus": [],
+      "ratio": 1,
+      "numCpuExpertLayersRatio": "off"
+    },
+    "gpuStrictVramCap": false,
+    "offloadKVCacheToGpu": false,
+    "flashAttention": true,
+    "speculativeDraftMtp": false,
+    "speculativeDraftSimple": false
+  }
+}

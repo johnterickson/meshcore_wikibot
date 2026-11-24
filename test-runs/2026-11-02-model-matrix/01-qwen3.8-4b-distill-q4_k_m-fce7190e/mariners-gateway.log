@@ -1,0 +1,78 @@
+home-assistant-gateway-1  | 2026-11-03T07:15:05.947701065Z {"event":"chat_request","requestId":3,"model":"matrix-33556-1","messages":1,"systemMessages":0,"historyReset":true,"researchMode":"query","stream":false}
+home-assistant-gateway-1  | 2026-11-03T07:15:05.947727368Z {"event":"chat_started","requestId":3,"waiting":0}
+home-assistant-gateway-1  | 2026-11-03T07:15:15.966275134Z {"event":"lmstudio_tool_call","requestId":3,"attempt":1,"round":1,"name":"research_question","arguments":{"question":"Which active MLB teams have never been to the World Series?"}}
+home-assistant-gateway-1  | 2026-11-03T07:15:15.966366743Z {"event":"subagent_started","requestId":3,"index":1,"question":"Which active MLB teams have never been to the World Series?"}
+home-assistant-gateway-1  | 2026-11-03T07:15:26.924602309Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":1,"name":"wiki_search","arguments":{"query":"current MLB teams 2024"}}
+home-assistant-gateway-1  | 2026-11-03T07:15:26.924850235Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"current MLB teams 2024"}}
+home-assistant-gateway-1  | 2026-11-03T07:15:31.712979280Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":1006,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:15:37.967949996Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":2,"name":"wiki_search","arguments":{"query":"List of Major League Baseball teams"}}
+home-assistant-gateway-1  | 2026-11-03T07:15:37.968291631Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"List of Major League Baseball teams"}}
+home-assistant-gateway-1  | 2026-11-03T07:15:44.237108810Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":1544,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:15:51.660548417Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":3,"name":"wiki_fetch","arguments":{"path":"List_of_Major_League_Baseball_teams_by_payroll"}}
+home-assistant-gateway-1  | 2026-11-03T07:15:51.660872351Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_fetch","arguments":{"path":"List_of_Major_League_Baseball_teams_by_payroll"}}
+home-assistant-gateway-1  | 2026-11-03T07:15:51.815420252Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_fetch","characters":1909,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:16:00.258509275Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":4,"name":"wiki_search","arguments":{"query":"Major League Baseball teams 2024 roster"}}
+home-assistant-gateway-1  | 2026-11-03T07:16:00.258778003Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"Major League Baseball teams 2024 roster"}}
+home-assistant-gateway-1  | 2026-11-03T07:16:04.326869480Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":1244,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:16:12.423184865Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":5,"name":"wiki_search","arguments":{"query":"Major League Baseball teams"}}
+home-assistant-gateway-1  | 2026-11-03T07:16:12.423556399Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"Major League Baseball teams"}}
+home-assistant-gateway-1  | 2026-11-03T07:16:15.580374271Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":1245,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:16:22.330262533Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":6,"name":"wiki_search","arguments":{"query":"List of Major League Baseball teams by city"}}
+home-assistant-gateway-1  | 2026-11-03T07:16:22.330490658Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"List of Major League Baseball teams by city"}}
+home-assistant-gateway-1  | 2026-11-03T07:16:28.659074209Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":1714,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:16:35.627235853Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":7,"name":"wiki_search","arguments":{"query":"MLB teams list"}}
+home-assistant-gateway-1  | 2026-11-03T07:16:35.627504081Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"MLB teams list"}}
+home-assistant-gateway-1  | 2026-11-03T07:16:38.658107890Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":1254,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:16:46.281324868Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":8,"name":"wiki_fetch","arguments":{"path":"List_of_MLB_Teams"}}
+home-assistant-gateway-1  | 2026-11-03T07:16:46.281511487Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_fetch","arguments":{"path":"List_of_MLB_Teams"}}
+home-assistant-gateway-1  | 2026-11-03T07:16:46.993723771Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_fetch","characters":4042,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:17:01.592023232Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":9,"name":"wiki_search","arguments":{"query":"American League teams 2024"}}
+home-assistant-gateway-1  | 2026-11-03T07:17:01.592198551Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"American League teams 2024"}}
+home-assistant-gateway-1  | 2026-11-03T07:17:06.319257658Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":1143,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:17:20.002976338Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":10,"name":"wiki_search","arguments":{"query":"Seattle Mariners World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:17:20.003155557Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"Seattle Mariners World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:17:23.221717966Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":1105,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:17:32.927667066Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":11,"name":"wiki_fetch","arguments":{"path":"Seattle_Mariners"}}
+home-assistant-gateway-1  | 2026-11-03T07:17:32.928154817Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_fetch","arguments":{"path":"Seattle_Mariners"}}
+home-assistant-gateway-1  | 2026-11-03T07:17:33.225502548Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_fetch","characters":3650,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:17:50.486030340Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":12,"name":"wiki_search","arguments":{"query":"Tampa Bay Rays World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:17:50.486212959Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"Tampa Bay Rays World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:17:53.300927248Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":1017,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:18:03.860700165Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":13,"name":"wiki_fetch","arguments":{"path":"Tampa_Bay_Rays"}}
+home-assistant-gateway-1  | 2026-11-03T07:18:03.860825578Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_fetch","arguments":{"path":"Tampa_Bay_Rays"}}
+home-assistant-gateway-1  | 2026-11-03T07:18:04.162444909Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_fetch","characters":3074,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:18:23.528791672Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":14,"name":"wiki_search","arguments":{"query":"Colorado Rockies World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:18:23.528877581Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"Colorado Rockies World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:18:26.534915971Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":1159,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:18:36.930441276Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":15,"name":"wiki_search","arguments":{"query":"Milwaukee Brewers World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:18:36.930558679Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"Milwaukee Brewers World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:18:39.442420189Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":1119,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:18:49.848930986Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":16,"name":"wiki_search","arguments":{"query":"San Diego Padres World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:18:49.849015595Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"San Diego Padres World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:18:52.749476506Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":1100,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:19:03.895205205Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":17,"name":"wiki_search","arguments":{"query":"Arizona Diamondbacks World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:19:03.895251206Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"Arizona Diamondbacks World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:19:06.878237570Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":1205,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:19:18.109066145Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":18,"name":"wiki_search","arguments":{"query":"Houston Astros World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:19:18.109107449Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"Houston Astros World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:19:21.308580927Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":1085,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:19:33.319403303Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":19,"name":"wiki_search","arguments":{"query":"Kansas City Royals World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:19:33.319445507Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"Kansas City Royals World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:19:38.051307118Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":1142,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:19:50.375317770Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":20,"name":"wiki_search","arguments":{"query":"Minnesota Twins World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:19:50.375393277Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"Minnesota Twins World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:19:53.828192299Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":956,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:20:05.990701864Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":21,"name":"wiki_search","arguments":{"query":"Baltimore Orioles World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:20:05.990790473Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"Baltimore Orioles World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:20:09.109402742Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":1080,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:20:22.445318083Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":22,"name":"wiki_search","arguments":{"query":"Cleveland Guardians World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:20:22.446870831Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"Cleveland Guardians World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:20:25.736394277Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":1027,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:20:36.751280615Z {"event":"subagent_tool_call","requestId":3,"index":1,"attempt":1,"round":23,"name":"wiki_search","arguments":{"query":"Detroit Tigers World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:20:36.752436920Z {"event":"wiki_tool_call","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"Detroit Tigers World Series"}}
+home-assistant-gateway-1  | 2026-11-03T07:20:40.254500389Z {"event":"wiki_tool_result","requestId":3,"subagent":1,"attempt":1,"name":"wiki_search","characters":932,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T07:21:58.533464126Z {"event":"subagent_evidence_synthesis_started","requestId":3,"index":1,"attempt":1,"reason":"malformed_answer","evidenceSegments":4}
+home-assistant-gateway-1  | 2026-11-03T07:22:19.157339512Z {"event":"subagent_evidence_synthesis_completed","requestId":3,"index":1,"attempt":1,"answerCharacters":372,"malformed":false}
+home-assistant-gateway-1  | 2026-11-03T07:22:19.158185046Z {"event":"subagent_completed","requestId":3,"index":1,"attempt":1,"rounds":24,"answerCharacters":372,"answer":"Based on the provided evidence:\n\n**Seattle Mariners** – The only active MLB team that has never appeared in the World Series. They hold the sport's longest active World Series appearance drought.\n\n**Tampa Bay Rays** – One of five MLB teams to not have a World Series title yet (the others being San Diego Padres, Colorado Rockies, Milwaukee Brewers, and Seattle Mariners).","evidenceSegments":4,"status":"complete","unresolved":[],"malformed":false,"executionSeconds":402.5393618260026}
+home-assistant-gateway-1  | 2026-11-03T07:22:47.651305565Z {"event":"chat_completed","requestId":3,"model":"matrix-33556-1","rounds":2,"answerCharacters":372,"doneReason":"stop"}
+home-assistant-gateway-1  | 2026-11-03T07:22:47.651836487Z {"event":"chat_released","requestId":3,"waiting":0}

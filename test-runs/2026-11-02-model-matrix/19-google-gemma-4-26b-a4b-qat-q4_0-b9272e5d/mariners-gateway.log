@@ -1,0 +1,56 @@
+home-assistant-gateway-1  | 2026-11-03T13:58:24.324525164Z {"event":"chat_request","requestId":48,"model":"matrix-33556-19","messages":1,"systemMessages":0,"historyReset":true,"researchMode":"query","stream":false}
+home-assistant-gateway-1  | 2026-11-03T13:58:24.324584876Z {"event":"chat_started","requestId":48,"waiting":0}
+home-assistant-gateway-1  | 2026-11-03T13:59:12.501142450Z {"event":"lmstudio_tool_call","requestId":48,"attempt":1,"round":1,"name":"research_question","arguments":{"question":"Which active MLB teams have never been to the World Series?"}}
+home-assistant-gateway-1  | 2026-11-03T13:59:12.501194956Z {"event":"subagent_started","requestId":48,"index":1,"question":"Which active MLB teams have never been to the World Series?"}
+home-assistant-gateway-1  | 2026-11-03T14:00:16.932047652Z {"event":"subagent_tool_call","requestId":48,"index":1,"attempt":1,"round":1,"name":"wiki_search","arguments":{"query":"Major League Baseball teams"}}
+home-assistant-gateway-1  | 2026-11-03T14:00:16.932096854Z {"event":"wiki_tool_call","requestId":48,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"Major League Baseball teams"}}
+home-assistant-gateway-1  | 2026-11-03T14:00:20.571781300Z {"event":"wiki_tool_result","requestId":48,"subagent":1,"attempt":1,"name":"wiki_search","characters":1245,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T14:01:00.410300019Z {"event":"subagent_tool_call","requestId":48,"index":1,"attempt":1,"round":2,"name":"wiki_search","arguments":{"query":"List of Major League Baseball teams"}}
+home-assistant-gateway-1  | 2026-11-03T14:01:00.410370527Z {"event":"wiki_tool_call","requestId":48,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"List of Major League Baseball teams"}}
+home-assistant-gateway-1  | 2026-11-03T14:01:06.956268930Z {"event":"wiki_tool_result","requestId":48,"subagent":1,"attempt":1,"name":"wiki_search","characters":1544,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T14:08:07.518750592Z {"event":"subagent_completed","requestId":48,"index":1,"attempt":1,"rounds":3,"answerCharacters":0,"answer":"","evidenceSegments":0,"status":"failed","unresolved":[],"malformed":false,"executionSeconds":535.035924921006}
+home-assistant-gateway-1  | 2026-11-03T14:08:07.519098125Z {"event":"subagent_retry","requestId":48,"index":1,"question":"Which active MLB teams have never been to the World Series?"}
+home-assistant-gateway-1  | 2026-11-03T14:08:59.290915624Z {"event":"subagent_tool_call","requestId":48,"index":1,"attempt":2,"round":1,"name":"wiki_search","arguments":{"query":"Major League Baseball teams"}}
+home-assistant-gateway-1  | 2026-11-03T14:08:59.290962028Z {"event":"wiki_tool_call","requestId":48,"subagent":1,"attempt":2,"name":"wiki_search","arguments":{"query":"Major League Baseball teams"}}
+home-assistant-gateway-1  | 2026-11-03T14:09:02.097295513Z {"event":"wiki_tool_result","requestId":48,"subagent":1,"attempt":2,"name":"wiki_search","characters":1245,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T14:09:43.293510922Z {"event":"subagent_tool_call","requestId":48,"index":1,"attempt":2,"round":2,"name":"wiki_sections","arguments":{"path":"Major_League_Baseball"}}
+home-assistant-gateway-1  | 2026-11-03T14:09:43.293612731Z {"event":"wiki_tool_call","requestId":48,"subagent":1,"attempt":2,"name":"wiki_sections","arguments":{"path":"Major_League_Baseball"}}
+home-assistant-gateway-1  | 2026-11-03T14:09:43.586209851Z {"event":"wiki_tool_result","requestId":48,"subagent":1,"attempt":2,"name":"wiki_sections","characters":1458,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T14:10:03.992277583Z {"event":"subagent_tool_call","requestId":48,"index":1,"attempt":2,"round":3,"name":"wiki_fetch","arguments":{"path":"Major_League_Baseball","section_id":"Teams"}}
+home-assistant-gateway-1  | 2026-11-03T14:10:03.992323287Z {"event":"wiki_tool_call","requestId":48,"subagent":1,"attempt":2,"name":"wiki_fetch","arguments":{"path":"Major_League_Baseball","section_id":"Teams"}}
+home-assistant-gateway-1  | 2026-11-03T14:10:04.343664208Z {"event":"wiki_tool_result","requestId":48,"subagent":1,"attempt":2,"name":"wiki_fetch","characters":529,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T14:12:00.264584077Z {"event":"subagent_tool_call","requestId":48,"index":1,"attempt":2,"round":4,"name":"wiki_search","arguments":{"query":"List of World Series winners"}}
+home-assistant-gateway-1  | 2026-11-03T14:12:00.264630781Z {"event":"wiki_tool_call","requestId":48,"subagent":1,"attempt":2,"name":"wiki_search","arguments":{"query":"List of World Series winners"}}
+home-assistant-gateway-1  | 2026-11-03T14:12:05.150001632Z {"event":"wiki_tool_result","requestId":48,"subagent":1,"attempt":2,"name":"wiki_search","characters":1323,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T14:12:52.511188287Z {"event":"subagent_tool_call","requestId":48,"index":1,"attempt":2,"round":5,"name":"wiki_fetch","arguments":{"path":"List_of_World_Series_winners"}}
+home-assistant-gateway-1  | 2026-11-03T14:12:52.511257193Z {"event":"wiki_tool_call","requestId":48,"subagent":1,"attempt":2,"name":"wiki_fetch","arguments":{"path":"List_of_World_Series_winners"}}
+home-assistant-gateway-1  | 2026-11-03T14:12:52.938199477Z {"event":"wiki_tool_result","requestId":48,"subagent":1,"attempt":2,"name":"wiki_fetch","characters":2936,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T14:13:56.143962480Z {"event":"subagent_tool_call","requestId":48,"index":1,"attempt":2,"round":6,"name":"wiki_search","arguments":{"query":"List of Major League Baseball postseason teams"}}
+home-assistant-gateway-1  | 2026-11-03T14:13:56.144014485Z {"event":"wiki_tool_call","requestId":48,"subagent":1,"attempt":2,"name":"wiki_search","arguments":{"query":"List of Major League Baseball postseason teams"}}
+home-assistant-gateway-1  | 2026-11-03T14:14:00.431915138Z {"event":"wiki_tool_result","requestId":48,"subagent":1,"attempt":2,"name":"wiki_search","characters":1308,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T14:14:30.106655781Z {"event":"subagent_tool_call","requestId":48,"index":1,"attempt":2,"round":7,"name":"wiki_fetch","arguments":{"path":"List_of_Major_League_Baseball_postseason_teams"}}
+home-assistant-gateway-1  | 2026-11-03T14:14:30.106714186Z {"event":"wiki_tool_call","requestId":48,"subagent":1,"attempt":2,"name":"wiki_fetch","arguments":{"path":"List_of_Major_League_Baseball_postseason_teams"}}
+home-assistant-gateway-1  | 2026-11-03T14:14:30.218292555Z {"event":"wiki_tool_result","requestId":48,"subagent":1,"attempt":2,"name":"wiki_fetch","characters":3677,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T14:16:08.427061972Z {"event":"subagent_tool_call","requestId":48,"index":1,"attempt":2,"round":8,"name":"wiki_search","arguments":{"query":"List of teams that have appeared in the World Series"}}
+home-assistant-gateway-1  | 2026-11-03T14:16:08.427114177Z {"event":"wiki_tool_call","requestId":48,"subagent":1,"attempt":2,"name":"wiki_search","arguments":{"query":"List of teams that have appeared in the World Series"}}
+home-assistant-gateway-1  | 2026-11-03T14:16:17.997487167Z {"event":"wiki_tool_result","requestId":48,"subagent":1,"attempt":2,"name":"wiki_search","characters":1451,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T14:17:24.573173348Z {"event":"subagent_tool_call","requestId":48,"index":1,"attempt":2,"round":9,"name":"wiki_search","arguments":{"query":"MLB teams never in World Series"}}
+home-assistant-gateway-1  | 2026-11-03T14:17:24.573221253Z {"event":"wiki_tool_call","requestId":48,"subagent":1,"attempt":2,"name":"wiki_search","arguments":{"query":"MLB teams never in World Series"}}
+home-assistant-gateway-1  | 2026-11-03T14:17:28.598153509Z {"event":"wiki_tool_result","requestId":48,"subagent":1,"attempt":2,"name":"wiki_search","characters":1015,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T14:18:16.587798857Z {"event":"subagent_tool_call","requestId":48,"index":1,"attempt":2,"round":10,"name":"wiki_sections","arguments":{"path":"List_of_World_Series_winners"}}
+home-assistant-gateway-1  | 2026-11-03T14:18:16.587846860Z {"event":"wiki_tool_call","requestId":48,"subagent":1,"attempt":2,"name":"wiki_sections","arguments":{"path":"List_of_World_Series_winners"}}
+home-assistant-gateway-1  | 2026-11-03T14:18:16.722235986Z {"event":"wiki_tool_result","requestId":48,"subagent":1,"attempt":2,"name":"wiki_sections","characters":205,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T14:18:24.344842958Z {"event":"subagent_evidence_synthesis_started","requestId":48,"index":1,"attempt":2,"reason":"empty_answer","evidenceSegments":3}
+home-assistant-gateway-1  | 2026-11-03T14:18:24.366781724Z {"event":"subagent_evidence_synthesis_completed","requestId":48,"index":1,"attempt":2,"answerCharacters":0,"malformed":false}
+home-assistant-gateway-1  | 2026-11-03T14:18:24.366824627Z {"event":"subagent_completed","requestId":48,"index":1,"attempt":2,"rounds":11,"answerCharacters":0,"answer":"","evidenceSegments":3,"status":"failed","unresolved":[],"malformed":false,"executionSeconds":616.866271273002}
+home-assistant-gateway-1  | 2026-11-03T14:18:24.367686401Z {"event":"chat_released","requestId":48,"waiting":0}
+home-assistant-gateway-1  | 2026-11-03T14:18:24.368220446Z DOMException [AbortError]: This operation was aborted
+home-assistant-gateway-1  | 2026-11-03T14:18:24.368232647Z     at new DOMException (node:internal/per_context/domexception:76:18)
+home-assistant-gateway-1  | 2026-11-03T14:18:24.368236748Z     at AbortController.abort (node:internal/abort_controller:504:18)
+home-assistant-gateway-1  | 2026-11-03T14:18:24.368239848Z     at ServerResponse.<anonymous> (file:///app/dist/server.js:229:29)
+home-assistant-gateway-1  | 2026-11-03T14:18:24.368243448Z     at Object.onceWrapper (node:events:633:28)
+home-assistant-gateway-1  | 2026-11-03T14:18:24.368246248Z     at ServerResponse.emit (node:events:519:28)
+home-assistant-gateway-1  | 2026-11-03T14:18:24.368249149Z     at emitCloseNT (node:_http_server:1066:10)
+home-assistant-gateway-1  | 2026-11-03T14:18:24.368252949Z     at Socket.onServerResponseClose (node:_http_server:285:5)
+home-assistant-gateway-1  | 2026-11-03T14:18:24.368255649Z     at Socket.emit (node:events:531:35)
+home-assistant-gateway-1  | 2026-11-03T14:18:24.368258349Z     at TCP.<anonymous> (node:net:347:12)

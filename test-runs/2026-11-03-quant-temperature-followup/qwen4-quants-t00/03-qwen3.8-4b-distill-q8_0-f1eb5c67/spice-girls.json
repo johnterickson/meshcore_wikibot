@@ -1,0 +1,19 @@
+{
+  "model_key": "qwen3.8-4b-distill@q8_0",
+  "request": {
+    "model": "matrix-24992-3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "/new /query Who are the Spice Girls (stage names in the form \"[adjective] Spice\" and real names) and what are their birthdays YYYY/MM/DD?"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "num_predict": 2048
+    }
+  },
+  "error": "Benchmark exceeded its 1200-second deadline",
+  "execution_status": "timeout"
+}

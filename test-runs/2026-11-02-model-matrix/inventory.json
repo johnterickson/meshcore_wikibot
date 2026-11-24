@@ -1,0 +1,398 @@
+{
+  "models": [
+    {
+      "type": "llm",
+      "modelKey": "qwen3.8-4b-distill@q4_k_m",
+      "path": "empero-ai/Qwen3.8-4B-Distill-GGUF/Qwen3.8-4B-Q4_K_M.gguf",
+      "indexedModelIdentifier": "empero-ai/Qwen3.8-4B-Distill-GGUF/Qwen3.8-4B-Q4_K_M.gguf",
+      "sizeBytes": 2783446304,
+      "architecture": "qwen35",
+      "paramsString": "4B",
+      "maxContextLength": 262144,
+      "quantization": {
+        "name": "Q4_K_M",
+        "bits": 4
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "nvidia/nemotron-3-nano-4b@q4_k_m",
+      "path": "nvidia/nemotron-3-nano-4b",
+      "indexedModelIdentifier": "nvidia/nemotron-3-nano-4b@lmstudio-community/NVIDIA-Nemotron-3-Nano-4B-GGUF/NVIDIA-Nemotron-3-Nano-4B-Q4_K_M.gguf",
+      "sizeBytes": 2837173509,
+      "architecture": "nemotron_h",
+      "paramsString": "4.0B",
+      "maxContextLength": 1048576,
+      "quantization": {
+        "name": "Q4_K_M",
+        "bits": 4
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "spark-x2.6-4b",
+      "path": "XHToken/Spark-X2.6-4B-GGUF/Spark-X2.6-4B-Q4_K_M.gguf",
+      "indexedModelIdentifier": "XHToken/Spark-X2.6-4B-GGUF/Spark-X2.6-4B-Q4_K_M.gguf",
+      "sizeBytes": 3543441312,
+      "architecture": "spark2_5",
+      "paramsString": "4.4B",
+      "maxContextLength": 1048576,
+      "quantization": {
+        "name": "Q4_K_M",
+        "bits": 4
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "qwen3.8-4b-distill@q6_k",
+      "path": "empero-ai/Qwen3.8-4B-Distill-GGUF/Qwen3.8-4B-Q6_K.gguf",
+      "indexedModelIdentifier": "empero-ai/Qwen3.8-4B-Distill-GGUF/Qwen3.8-4B-Q6_K.gguf",
+      "sizeBytes": 3563027744,
+      "architecture": "qwen35",
+      "paramsString": "4B",
+      "maxContextLength": 262144,
+      "quantization": {
+        "name": "Q6_K",
+        "bits": 6
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "nvidia/nemotron-3-nano-4b@q6_k",
+      "path": "nvidia/nemotron-3-nano-4b",
+      "indexedModelIdentifier": "nvidia/nemotron-3-nano-4b@lmstudio-community/NVIDIA-Nemotron-3-Nano-4B-GGUF/NVIDIA-Nemotron-3-Nano-4B-Q6_K.gguf",
+      "sizeBytes": 3933769989,
+      "architecture": "nemotron_h",
+      "paramsString": "4.0B",
+      "maxContextLength": 1048576,
+      "quantization": {
+        "name": "Q6_K",
+        "bits": 6
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "nvidia/nemotron-3-nano-4b@q8_0",
+      "path": "nvidia/nemotron-3-nano-4b",
+      "indexedModelIdentifier": "nvidia/nemotron-3-nano-4b@lmstudio-community/NVIDIA-Nemotron-3-Nano-4B-GGUF/NVIDIA-Nemotron-3-Nano-4B-Q8_0.gguf",
+      "sizeBytes": 4233778565,
+      "architecture": "nemotron_h",
+      "paramsString": "4.0B",
+      "maxContextLength": 1048576,
+      "quantization": {
+        "name": "Q8_0",
+        "bits": 8
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "qwen3.8-4b-distill@q8_0",
+      "path": "empero-ai/Qwen3.8-4B-Distill-GGUF/Qwen3.8-4B-Q8_0.gguf",
+      "indexedModelIdentifier": "empero-ai/Qwen3.8-4B-Distill-GGUF/Qwen3.8-4B-Q8_0.gguf",
+      "sizeBytes": 4610579744,
+      "architecture": "qwen35",
+      "paramsString": "4B",
+      "maxContextLength": 262144,
+      "quantization": {
+        "name": "Q8_0",
+        "bits": 8
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max",
+      "path": "DavidAU/LFM2.5-8B-A1B-Qwen3.8-Turbo-Brilliance-Power-X12-NEO-MAX-GGUF/LFM2.5-8B-A1B-Q3.8-TBrilliance-NEO-MAX-IQ4_XS.gguf",
+      "indexedModelIdentifier": "DavidAU/LFM2.5-8B-A1B-Qwen3.8-Turbo-Brilliance-Power-X12-NEO-MAX-GGUF/LFM2.5-8B-A1B-Q3.8-TBrilliance-NEO-MAX-IQ4_XS.gguf",
+      "sizeBytes": 4897581760,
+      "architecture": "lfm2moe",
+      "paramsString": "8B-A1B",
+      "maxContextLength": 128000,
+      "quantization": {
+        "name": "IQ4_XS",
+        "bits": 4
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp",
+      "path": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF/Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-IQ2_M.gguf",
+      "indexedModelIdentifier": "DavidAU/Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF/Qwen3.5-9B-The-Defiant-Fable-Uncnr-Heretic-NEO-MAX-IQ2_M.gguf",
+      "sizeBytes": 4942441760,
+      "architecture": "qwen35",
+      "paramsString": "9B",
+      "maxContextLength": 262144,
+      "quantization": {
+        "name": "IQ2_M",
+        "bits": 2
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "nvidia-nemotron-3.5-bolt-e4b",
+      "path": "unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf",
+      "indexedModelIdentifier": "unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf",
+      "sizeBytes": 5060482240,
+      "architecture": "gemma4",
+      "paramsString": "7.5B",
+      "maxContextLength": 131072,
+      "quantization": {
+        "name": "Q4_K_XL",
+        "bits": 4
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "granite-4.2-8b",
+      "path": "ibm-granite/granite-4.2-8b-GGUF/granite-4.2-8b-Q4_K_M.gguf",
+      "indexedModelIdentifier": "ibm-granite/granite-4.2-8b-GGUF/granite-4.2-8b-Q4_K_M.gguf",
+      "sizeBytes": 5347917952,
+      "architecture": "granite",
+      "paramsString": "8B",
+      "maxContextLength": 131072,
+      "quantization": {
+        "name": "Q4_K_M",
+        "bits": 4
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "qwen/qwen3.5-9b@q4_k_m",
+      "path": "qwen/qwen3.5-9b",
+      "indexedModelIdentifier": "qwen/qwen3.5-9b@lmstudio-community/Qwen3.5-9B-GGUF/Qwen3.5-9B-Q4_K_M.gguf",
+      "sizeBytes": 5627223231,
+      "architecture": "qwen35",
+      "paramsString": "9B",
+      "maxContextLength": 262144,
+      "quantization": {
+        "name": "Q4_K_M",
+        "bits": 4
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "qwen3.8-9b-distill",
+      "path": "empero-ai/Qwen3.8-9B-Distill-GGUF/Qwen3.8-9B-Q4_K_M.gguf",
+      "indexedModelIdentifier": "empero-ai/Qwen3.8-9B-Distill-GGUF/Qwen3.8-9B-Q4_K_M.gguf",
+      "sizeBytes": 5780090176,
+      "architecture": "qwen35",
+      "paramsString": "9B",
+      "maxContextLength": 262144,
+      "quantization": {
+        "name": "Q4_K_M",
+        "bits": 4
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "ornith-1.5-9b",
+      "path": "ornith-ai/Ornith-1.5-9B-GGUF/Ornith-1.5-9B-Q4_K_M.gguf",
+      "indexedModelIdentifier": "ornith-ai/Ornith-1.5-9B-GGUF/Ornith-1.5-9B-Q4_K_M.gguf",
+      "sizeBytes": 5780090816,
+      "architecture": "qwen35",
+      "paramsString": "9B",
+      "maxContextLength": 262144,
+      "quantization": {
+        "name": "Q4_K_M",
+        "bits": 4
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "ternary-bonsai-2-27b",
+      "path": "prism-ml/Ternary-Bonsai-2-27B-gguf/Ternary-Bonsai-2-27B-PTQ1_0.gguf",
+      "indexedModelIdentifier": "prism-ml/Ternary-Bonsai-2-27B-gguf/Ternary-Bonsai-2-27B-PTQ1_0.gguf",
+      "sizeBytes": 5946648928,
+      "architecture": "qwen35",
+      "paramsString": "27B",
+      "maxContextLength": 262144,
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "openai/gpt-oss-20b@mxfp4",
+      "path": "openai/gpt-oss-20b",
+      "indexedModelIdentifier": "openai/gpt-oss-20b@lmstudio-community/gpt-oss-20b-GGUF/gpt-oss-20b-MXFP4.gguf",
+      "sizeBytes": 12109664217,
+      "architecture": "gpt-oss",
+      "paramsString": "20B",
+      "maxContextLength": 131072,
+      "quantization": {
+        "name": "MXFP4",
+        "bits": 4
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs",
+      "path": "DavidAU/LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF/LFM2.5-24B-A2B-TBrill-NEO-IQ4_XS.gguf",
+      "indexedModelIdentifier": "DavidAU/LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF/LFM2.5-24B-A2B-TBrill-NEO-IQ4_XS.gguf",
+      "sizeBytes": 12837660224,
+      "architecture": "lfm2moe",
+      "paramsString": "24B-A2B",
+      "maxContextLength": 131072,
+      "quantization": {
+        "name": "IQ4_XS",
+        "bits": 4
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1",
+      "path": "IsValorum/Qwen3.8-35B-A3B-Distill-MTP-APEX-I-MiniPlus-V2.1-GGUF/Qwen3.8-35B-A3B-Distill.APEX-I-MiniPlus-V2.1.gguf",
+      "indexedModelIdentifier": "IsValorum/Qwen3.8-35B-A3B-Distill-MTP-APEX-I-MiniPlus-V2.1-GGUF/Qwen3.8-35B-A3B-Distill.APEX-I-MiniPlus-V2.1.gguf",
+      "sizeBytes": 15365496064,
+      "architecture": "qwen35moe",
+      "paramsString": "35B-A3B",
+      "maxContextLength": 262144,
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "google/gemma-4-26b-a4b-qat@q4_0",
+      "path": "google/gemma-4-26b-a4b-qat",
+      "indexedModelIdentifier": "google/gemma-4-26b-a4b-qat@lmstudio-community/gemma-4-26B-A4B-it-QAT-GGUF/gemma-4-26B-A4B-it-QAT-Q4_0.gguf",
+      "sizeBytes": 15634264392,
+      "architecture": "gemma4",
+      "paramsString": "26B-A4B",
+      "maxContextLength": 262144,
+      "quantization": {
+        "name": "Q4_0",
+        "bits": 4
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "qwen/qwen3.8-27b@q4_k_m",
+      "path": "qwen/qwen3.8-27b",
+      "indexedModelIdentifier": "qwen/qwen3.8-27b@lmstudio-community/Qwen3.8-27B-GGUF/Qwen3.8-27B-Q4_K_M.gguf",
+      "sizeBytes": 16810894608,
+      "architecture": "qwen35",
+      "paramsString": "27B",
+      "maxContextLength": 262144,
+      "quantization": {
+        "name": "Q4_K_M",
+        "bits": 4
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "zai-org/glm-4.7-flash@q4_k_m",
+      "path": "zai-org/glm-4.7-flash",
+      "indexedModelIdentifier": "zai-org/glm-4.7-flash@lmstudio-community/GLM-4.7-Flash-GGUF/GLM-4.7-Flash-Q4_K_M.gguf",
+      "sizeBytes": 18132739079,
+      "architecture": "deepseek2",
+      "paramsString": "30B",
+      "maxContextLength": 202752,
+      "quantization": {
+        "name": "Q4_K_M",
+        "bits": 4
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "qwen/qwen3-30b-a3b-2507@q4_k_m",
+      "path": "qwen/qwen3-30b-a3b-2507",
+      "indexedModelIdentifier": "qwen/qwen3-30b-a3b-2507@lmstudio-community/Qwen3-30B-A3B-Instruct-2507-GGUF/Qwen3-30B-A3B-Instruct-2507-Q4_K_M.gguf",
+      "sizeBytes": 18556864944,
+      "architecture": "qwen3moe",
+      "paramsString": "30B-A3B",
+      "maxContextLength": 262144,
+      "quantization": {
+        "name": "Q4_K_M",
+        "bits": 4
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@q6_k",
+      "path": "DavidAU/LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF/LFM2.5-24B-A2B-TBrill-NEO-Q6_K.gguf",
+      "indexedModelIdentifier": "DavidAU/LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF/LFM2.5-24B-A2B-TBrill-NEO-Q6_K.gguf",
+      "sizeBytes": 19689629248,
+      "architecture": "lfm2moe",
+      "paramsString": "24B-A2B",
+      "maxContextLength": 131072,
+      "quantization": {
+        "name": "Q6_K",
+        "bits": 6
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "qwen/qwen3.6-35b-a3b@q4_k_m",
+      "path": "qwen/qwen3.6-35b-a3b",
+      "indexedModelIdentifier": "qwen/qwen3.6-35b-a3b@lmstudio-community/Qwen3.6-35B-A3B-GGUF/Qwen3.6-35B-A3B-Q4_K_M.gguf",
+      "sizeBytes": 22069769172,
+      "architecture": "qwen35moe",
+      "paramsString": "35B-A3B",
+      "maxContextLength": 262144,
+      "quantization": {
+        "name": "Q4_K_M",
+        "bits": 4
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "qwen3.8-35b-a3b-distill",
+      "path": "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF/Qwen3.8-35B-A3B-Q4_K_M.gguf",
+      "indexedModelIdentifier": "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF/Qwen3.8-35B-A3B-Q4_K_M.gguf",
+      "sizeBytes": 22612746464,
+      "architecture": "qwen35moe",
+      "paramsString": "256x2.6B",
+      "maxContextLength": 262144,
+      "quantization": {
+        "name": "Q4_K_M",
+        "bits": 4
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "nvidia-nemotron-3.5-lightning-30b-a3b",
+      "path": "unsloth/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-Q4_K_M.gguf",
+      "indexedModelIdentifier": "unsloth/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-Q4_K_M.gguf",
+      "sizeBytes": 25266255936,
+      "architecture": "nemotron_h_moe",
+      "paramsString": "30B-A3B",
+      "maxContextLength": 1048576,
+      "quantization": {
+        "name": "Q4_K_M",
+        "bits": 4
+      },
+      "deviceIdentifier": null
+    },
+    {
+      "type": "llm",
+      "modelKey": "qwen3.8-flash-next-99b-a5b-niwaki",
+      "path": "neopolita/Qwen3.8-Flash-Next-99B-A5B-Niwaki-3bit-gguf/Qwen3.8-Flash-Next-99B-A5B-Niwaki-3bit-UD-Q3K.gguf",
+      "indexedModelIdentifier": "neopolita/Qwen3.8-Flash-Next-99B-A5B-Niwaki-3bit-gguf/Qwen3.8-Flash-Next-99B-A5B-Niwaki-3bit-UD-Q3K.gguf",
+      "sizeBytes": 42457159040,
+      "architecture": "qwen4exp",
+      "paramsString": "512x57B",
+      "maxContextLength": 262144,
+      "deviceIdentifier": null
+    }
+  ],
+  "excluded": []
+}

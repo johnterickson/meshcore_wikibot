@@ -1,0 +1,18 @@
+home-assistant-gateway-1  | 2026-11-03T14:45:10.572643224Z {"event":"chat_request","requestId":51,"model":"matrix-33556-20","messages":1,"systemMessages":0,"historyReset":true,"researchMode":"query","stream":false}
+home-assistant-gateway-1  | 2026-11-03T14:45:10.572672926Z {"event":"chat_started","requestId":51,"waiting":0}
+home-assistant-gateway-1  | 2026-11-03T14:47:38.218072879Z {"event":"lmstudio_tool_call","requestId":51,"attempt":1,"round":1,"name":"research_question","arguments":{"question":"Which active MLB teams have never appeared in the World Series?"}}
+home-assistant-gateway-1  | 2026-11-03T14:47:38.218117482Z {"event":"subagent_started","requestId":51,"index":1,"question":"Which active MLB teams have never appeared in the World Series?"}
+home-assistant-gateway-1  | 2026-11-03T14:52:05.306007344Z {"event":"subagent_tool_call","requestId":51,"index":1,"attempt":1,"round":1,"name":"wiki_search","arguments":{"query":"World Series"}}
+home-assistant-gateway-1  | 2026-11-03T14:52:05.306095250Z {"event":"wiki_tool_call","requestId":51,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"World Series"}}
+home-assistant-gateway-1  | 2026-11-03T14:52:14.799798148Z {"event":"wiki_tool_result","requestId":51,"subagent":1,"attempt":1,"name":"wiki_search","characters":895,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T14:52:30.620819268Z {"event":"subagent_tool_call","requestId":51,"index":1,"attempt":1,"round":1,"name":"wiki_search","arguments":{"query":"Major League Baseball teams"}}
+home-assistant-gateway-1  | 2026-11-03T14:52:30.620866171Z {"event":"wiki_tool_call","requestId":51,"subagent":1,"attempt":1,"name":"wiki_search","arguments":{"query":"Major League Baseball teams"}}
+home-assistant-gateway-1  | 2026-11-03T14:52:33.788960012Z {"event":"wiki_tool_result","requestId":51,"subagent":1,"attempt":1,"name":"wiki_search","characters":1245,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T14:54:12.759221316Z {"event":"subagent_tool_call","requestId":51,"index":1,"attempt":1,"round":2,"name":"wiki_sections","arguments":{"path":"World_Series"}}
+home-assistant-gateway-1  | 2026-11-03T14:54:12.759267519Z {"event":"wiki_tool_call","requestId":51,"subagent":1,"attempt":1,"name":"wiki_sections","arguments":{"path":"World_Series"}}
+home-assistant-gateway-1  | 2026-11-03T14:54:12.951983389Z {"event":"wiki_tool_result","requestId":51,"subagent":1,"attempt":1,"name":"wiki_sections","characters":2174,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T14:56:52.789820601Z {"event":"subagent_tool_call","requestId":51,"index":1,"attempt":1,"round":3,"name":"wiki_fetch","arguments":{"path":"World_Series","section_id":"World_Series_record_by_team_or_franchise,_1903–present"}}
+home-assistant-gateway-1  | 2026-11-03T14:56:52.829195471Z {"event":"wiki_tool_call","requestId":51,"subagent":1,"attempt":1,"name":"wiki_fetch","arguments":{"path":"World_Series","section_id":"World_Series_record_by_team_or_franchise,_1903–present"}}
+home-assistant-gateway-1  | 2026-11-03T14:56:53.030107106Z {"event":"wiki_tool_result","requestId":51,"subagent":1,"attempt":1,"name":"wiki_fetch","characters":4152,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T15:05:10.591562536Z {"event":"subagent_evidence_synthesis_started","requestId":51,"index":1,"attempt":1,"reason":"empty_answer","evidenceSegments":1}
+home-assistant-gateway-1  | 2026-11-03T15:05:10.603490900Z {"event":"subagent_evidence_synthesis_completed","requestId":51,"index":1,"attempt":1,"answerCharacters":0,"malformed":false}

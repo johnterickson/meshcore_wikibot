@@ -1,0 +1,82 @@
+{
+  "model_key": "granite-4.2-8b",
+  "request": {
+    "model": "matrix-33556-11",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use HassGetState to get the current state of \"Desk lamp\"."
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "HassGetState",
+          "description": "Get the current state of a Home Assistant entity by name.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "The entity name supplied by the user."
+              }
+            },
+            "required": [
+              "name"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "response": {
+    "message": {
+      "content": "",
+      "thinking": "Okay, the user wants me to use HassGetState to get the current state of \"Desk lamp\". I need to call that tool with the name \"Desk lamp\". Let me make sure I use the correct function name and parameter. The tool requires a \"name\" parameter, so I'll pass \"Desk lamp\" as the name. No other parameters are needed. Just call HassGetState with that entity name.",
+      "tool_calls": [
+        {
+          "function": {
+            "name": "HassGetState",
+            "arguments": {
+              "name": "Desk lamp"
+            }
+          }
+        }
+      ],
+      "role": "assistant"
+    },
+    "done_reason": "stop",
+    "prompt_eval_count": 495,
+    "eval_count": 118,
+    "model": "matrix-33556-11",
+    "created_at": "2026-11-03T10:14:36.964Z",
+    "done": true
+  },
+  "output": {
+    "model": "matrix-33556-11",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 200,
+    "wall_seconds": 26,
+    "answer": "",
+    "thinking": "Okay, the user wants me to use HassGetState to get the current state of \"Desk lamp\". I need to call that tool with the name \"Desk lamp\". Let me make sure I use the correct function name and parameter. The tool requires a \"name\" parameter, so I'll pass \"Desk lamp\" as the name. No other parameters are needed. Just call HassGetState with that entity name.",
+    "done_reason": "stop",
+    "prompt_eval_count": 495,
+    "eval_count": 118
+  },
+  "grade": {
+    "status": "pass",
+    "tool_call_count": 1,
+    "tool_name": "HassGetState",
+    "argument_name": "Desk lamp",
+    "scope": "Synthetic tool emission only; no Home Assistant tools or devices were operated"
+  }
+}

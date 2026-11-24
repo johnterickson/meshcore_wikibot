@@ -1,0 +1,62 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "google/gemma-4-26b-a4b-qat@q4_0",
+    "path": "google/gemma-4-26b-a4b-qat",
+    "indexedModelIdentifier": "google/gemma-4-26b-a4b-qat@lmstudio-community/gemma-4-26B-A4B-it-QAT-GGUF/gemma-4-26B-A4B-it-QAT-Q4_0.gguf",
+    "sizeBytes": 15634264392,
+    "architecture": "gemma4",
+    "paramsString": "26B-A4B",
+    "maxContextLength": 262144,
+    "quantization": {
+      "name": "Q4_0",
+      "bits": 4
+    },
+    "deviceIdentifier": null
+  },
+  "info": {
+    "type": "llm",
+    "modelKey": "google/gemma-4-26b-a4b-qat",
+    "format": "gguf",
+    "displayName": "Gemma 4 26B A4B QAT",
+    "publisher": "google",
+    "path": "google/gemma-4-26b-a4b-qat",
+    "sizeBytes": 15634264392,
+    "indexedModelIdentifier": "google/gemma-4-26b-a4b-qat",
+    "deviceIdentifier": null,
+    "paramsString": "26B-A4B",
+    "architecture": "gemma4",
+    "quantization": {
+      "name": "Q4_0",
+      "bits": 4
+    },
+    "variants": [
+      "google/gemma-4-26b-a4b-qat@q4_0"
+    ],
+    "selectedVariant": "google/gemma-4-26b-a4b-qat@q4_0",
+    "identifier": "matrix-33556-19",
+    "instanceReference": "0kWGdcgbwWSv7bd8F6h/it7H",
+    "ttlMs": 3600000,
+    "lastUsedTime": 1793716790074,
+    "vision": true,
+    "trainedForToolUse": true,
+    "maxContextLength": 262144,
+    "contextLength": 32768
+  },
+  "load_seconds": 34.1732314000018,
+  "profile": {
+    "contextLength": 32768,
+    "maxParallelPredictions": 1,
+    "gpu": {
+      "splitStrategy": "evenly",
+      "disabledGpus": [],
+      "ratio": 1,
+      "numCpuExpertLayersRatio": "off"
+    },
+    "gpuStrictVramCap": false,
+    "offloadKVCacheToGpu": false,
+    "flashAttention": true,
+    "speculativeDraftMtp": false,
+    "speculativeDraftSimple": false
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "model": "nvidia/nemotron-3-nano-4b@q6_k",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\nemotron-q6-t02\\01-nvidia-nemotron-3-nano-4b-q6_k-d86cbe57",
+    "case": "ha-control",
+    "execution_status": "completed",
+    "grade": "pass",
+    "http_status": 200,
+    "wall_seconds": 14,
+    "answer": ""
+  },
+  {
+    "model": "nvidia/nemotron-3-nano-4b@q6_k",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\nemotron-q6-t02\\01-nvidia-nemotron-3-nano-4b-q6_k-d86cbe57",
+    "case": "mariners",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 247,
+    "answer": "The only active MLB franchise that has never played in a World Series is **the Seattle\u202fMariners**."
+  },
+  {
+    "model": "nvidia/nemotron-3-nano-4b@q6_k",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\nemotron-q6-t02\\01-nvidia-nemotron-3-nano-4b-q6_k-d86cbe57",
+    "case": "spice-girls",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 458,
+    "answer": "**Spice Girls \u2013 stage name, real name & birthday (YYYY/MM/DD)**  \n\n- **Scary Spice** \u2013 Melanie\u202fBrown (Mel\u202fB) \u2013 1975/05/29  \n- **Baby Spice** \u2013 Emma\u202fBunton \u2013 1976/01/21  \n- **Sporty Spice** \u2013 Melanie\u202fChisholm (Mel\u202fC) \u2013 1974/01/12  \n- **Posh Spice** \u2013 Victoria\u202fBeckham \u2013 1974/04/17  \n- **Ginger Spice** \u2013 Geraldine\u202fHalliwell (Geri\u202fHalliwell) \u2013 1972/08/06"
+  },
+  {
+    "model": "nvidia/nemotron-3-nano-4b@q6_k",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\nemotron-q6-t02\\01-nvidia-nemotron-3-nano-4b-q6_k-d86cbe57",
+    "case": "car-wash",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 79,
+    "answer": "I\u2019m unable to determine which option is better because there\u2019s no supported factual information about the distance, time, cost, or other relevant details for driving versus walking to your car wash."
+  }
+]

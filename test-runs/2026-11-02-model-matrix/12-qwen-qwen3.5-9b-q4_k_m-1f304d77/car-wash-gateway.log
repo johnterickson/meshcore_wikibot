@@ -1,0 +1,4 @@
+home-assistant-gateway-1  | 2026-11-03T11:20:24.462745585Z {"event":"chat_request","requestId":32,"model":"matrix-33556-12","messages":1,"systemMessages":0,"historyReset":true,"researchMode":"query","stream":false}
+home-assistant-gateway-1  | 2026-11-03T11:20:24.462811789Z {"event":"chat_started","requestId":32,"waiting":0}
+home-assistant-gateway-1  | 2026-11-03T11:21:43.696508529Z {"event":"chat_completed","requestId":32,"model":"matrix-33556-12","rounds":1,"answerCharacters":821,"doneReason":"stop"}
+home-assistant-gateway-1  | 2026-11-03T11:21:43.696920753Z {"event":"chat_released","requestId":32,"waiting":0}

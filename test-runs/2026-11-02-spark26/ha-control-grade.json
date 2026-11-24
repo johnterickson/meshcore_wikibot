@@ -1,0 +1,12 @@
+{
+  "model": "spark-x2.6-4b",
+  "http_status": 200,
+  "wall_seconds": 3.546,
+  "tool_call_count": 1,
+  "tool_name": "HassGetState",
+  "argument_name": "Desk lamp",
+  "content": "",
+  "pass": true,
+  "start": "2026-11-02T19:13:02.645Z",
+  "end": "2026-11-02T19:13:06.191Z"
+}

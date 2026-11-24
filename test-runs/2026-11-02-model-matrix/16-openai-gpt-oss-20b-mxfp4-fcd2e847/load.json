@@ -1,0 +1,62 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "openai/gpt-oss-20b@mxfp4",
+    "path": "openai/gpt-oss-20b",
+    "indexedModelIdentifier": "openai/gpt-oss-20b@lmstudio-community/gpt-oss-20b-GGUF/gpt-oss-20b-MXFP4.gguf",
+    "sizeBytes": 12109664217,
+    "architecture": "gpt-oss",
+    "paramsString": "20B",
+    "maxContextLength": 131072,
+    "quantization": {
+      "name": "MXFP4",
+      "bits": 4
+    },
+    "deviceIdentifier": null
+  },
+  "info": {
+    "type": "llm",
+    "modelKey": "openai/gpt-oss-20b",
+    "format": "gguf",
+    "displayName": "GPT-OSS 20B",
+    "publisher": "openai",
+    "path": "openai/gpt-oss-20b",
+    "sizeBytes": 12109664217,
+    "indexedModelIdentifier": "openai/gpt-oss-20b",
+    "deviceIdentifier": null,
+    "paramsString": "20B",
+    "architecture": "gpt-oss",
+    "quantization": {
+      "name": "MXFP4",
+      "bits": 4
+    },
+    "variants": [
+      "openai/gpt-oss-20b@mxfp4"
+    ],
+    "selectedVariant": "openai/gpt-oss-20b@mxfp4",
+    "identifier": "matrix-33556-16",
+    "instanceReference": "nL7j3je4FK4adYtLRKTygKjQ",
+    "ttlMs": 3600000,
+    "lastUsedTime": 1793709904556,
+    "vision": false,
+    "trainedForToolUse": true,
+    "maxContextLength": 131072,
+    "contextLength": 32768
+  },
+  "load_seconds": 37.87944220000133,
+  "profile": {
+    "contextLength": 32768,
+    "maxParallelPredictions": 1,
+    "gpu": {
+      "splitStrategy": "evenly",
+      "disabledGpus": [],
+      "ratio": 1,
+      "numCpuExpertLayersRatio": "off"
+    },
+    "gpuStrictVramCap": false,
+    "offloadKVCacheToGpu": false,
+    "flashAttention": true,
+    "speculativeDraftMtp": false,
+    "speculativeDraftSimple": false
+  }
+}

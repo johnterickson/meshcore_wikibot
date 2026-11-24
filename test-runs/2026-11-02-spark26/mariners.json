@@ -1,0 +1,15 @@
+{
+  "model": "spark-x2.6-4b",
+  "parameters": {
+    "temperature": 0.2,
+    "num_predict": 2048
+  },
+  "status": 200,
+  "wall_seconds": 233,
+  "answer": "Based on the supplied evidence, the only team identified as having never won a pennant (and therefore never won the World Series) is the Seattle Mariners. The evidence states that \"Only one expansion franchise (the Seattle Mariners) has never won a pennant (i.e., the league championship, the two winners of which meet in the World Series).\"\n\nThe evidence does not provide a complete list of all active MLB teams that have never been to the World Series, so it cannot establish the full set of such teams beyond the Seattle Mariners.",
+  "thinking": "",
+  "done_reason": "stop",
+  "prompt_eval_count": 0,
+  "eval_count": 0
+}
+

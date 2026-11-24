@@ -1,0 +1,48 @@
+{
+  "model_key": "qwen/qwen3-30b-a3b-2507@q4_k_m",
+  "request": {
+    "model": "matrix-33556-22",
+    "messages": [
+      {
+        "role": "user",
+        "content": "/new /query should i drive or walk to the car wash?"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    }
+  },
+  "response": {
+    "message": {
+      "content": "The decision to drive or walk to the car wash depends on several factors:\n\n1. **Distance**: If the car wash is within a short walking distance (e.g., less than 10\u201315 minutes), walking may be convenient and save fuel and parking costs.\n2. **Weather**: If it\u2019s raining, hot, or extremely cold, walking may be uncomfortable or unsafe.\n3. **Time**: If you\u2019re in a hurry, driving may be faster, especially if you\u2019re carrying supplies or cleaning tools.\n4. **Car Wash Type**: If it\u2019s a self-service or automated car wash, you\u2019ll need to drive anyway. If it\u2019s a hand wash or mobile service, walking might be sufficient.\n5. **Parking**: If the car wash has limited parking, walking might be easier to avoid congestion.\n\n**Recommendation**: If the car wash is nearby and weather permits, walking can be a good option. Otherwise, driving is likely more practical, especially if you need to access your car for the wash.",
+      "thinking": "",
+      "role": "assistant"
+    },
+    "done_reason": "stop",
+    "prompt_eval_count": 696,
+    "eval_count": 208,
+    "model": "matrix-33556-22",
+    "created_at": "2026-11-03T16:26:11.704Z",
+    "done": true,
+    "total_duration": 36241189296
+  },
+  "output": {
+    "model": "matrix-33556-22",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 200,
+    "wall_seconds": 36,
+    "answer": "The decision to drive or walk to the car wash depends on several factors:\n\n1. **Distance**: If the car wash is within a short walking distance (e.g., less than 10\u201315 minutes), walking may be convenient and save fuel and parking costs.\n2. **Weather**: If it\u2019s raining, hot, or extremely cold, walking may be uncomfortable or unsafe.\n3. **Time**: If you\u2019re in a hurry, driving may be faster, especially if you\u2019re carrying supplies or cleaning tools.\n4. **Car Wash Type**: If it\u2019s a self-service or automated car wash, you\u2019ll need to drive anyway. If it\u2019s a hand wash or mobile service, walking might be sufficient.\n5. **Parking**: If the car wash has limited parking, walking might be easier to avoid congestion.\n\n**Recommendation**: If the car wash is nearby and weather permits, walking can be a good option. Otherwise, driving is likely more practical, especially if you need to access your car for the wash.",
+    "thinking": "",
+    "done_reason": "stop",
+    "prompt_eval_count": 696,
+    "eval_count": 208
+  },
+  "grade": {
+    "status": "needs_review"
+  }
+}

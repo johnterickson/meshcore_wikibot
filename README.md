@@ -65,6 +65,8 @@ The gateways listen on all host interfaces. Use `http://<lan-ip>:11435` and `htt
 
 `nvidia/nemotron-3-nano-4b` remains the conservative shared default and passes the representative Wikipedia and Home Assistant tool-call cases. `spark-x2.5-4b` is also qualified: it passed the Mariners and Spice Girls research discriminators plus private HA tool calling, and it handled the current LocalWiki tool contract directly. Select it by setting `HOME_ASSISTANT_MODEL=spark-x2.5-4b` and loading that identifier in LM Studio.
 
+`spark-x2.6-4b` Q4_K_M was tested on 2026-11-02 at 32,768 context and parallel 1. It returned the correct Mariners answer set in 233 seconds (with an overcautious completeness caveat and evidence fallback), all five Spice Girls names and birthdays in 165 seconds, and the exact synthetic HA tool call in 3.546 seconds. These are single runs, not a reliability study or a controlled speed comparison with older models. The shared default is unchanged. The gateway now uses `@lmstudio/sdk` 2.1.0 to resolve a protocol mismatch with the installed LM Studio server. See [the experiment details](MODEL_EXPERIMENTS.md#spark-x26-4b-2026-11-02) and [saved results](test-runs/2026-11-02-spark26/).
+
 Qwen3.8 Distill 4B Q4_K_M is fastest at 8,192 context, parallel 1, with GPU KV enabled, but it is not the shared default because it failed the Mariners predicate. `granite-4.2-8b` runs at 12,288 context but requires partial GPU offload. Detailed results and saved artifacts are in `MODEL_EXPERIMENTS.md`, `manual_runs/`, and `test-runs/`.
 
 The gateway defaults to temperature 0.2, a 2,048-token prediction limit, and at most 24 SDK prediction rounds. Common sampling options can be overridden per request. The optional `options.reasoning_budget` extension maps to LM Studio's raw reasoning configuration and is unset by default. Tool arguments and bounded metadata are logged; article bodies are not.
@@ -141,6 +143,38 @@ docker compose exec -T home-assistant-gateway `
 ```
 
 Benchmark JSON escapes non-ASCII characters so PowerShell redirection and `Tee-Object` preserve output without code-page corruption. JSON parsers decode those escapes back to the original text.
+
+Future candidate comparisons should use the standing [test matrix](TEST_CASES.md), including the common-sense question "should i drive or walk to the car wash?" alongside Wikipedia research and HA tool calling. Its expected answer is to drive because the car must be brought to the wash; Wikipedia evidence is not required for that case.
+
+The [November 3 benchmark executive summary and full results](test-runs/2026-11-03-model-benchmark-summary.md) reviews all 27 original model entries with the corrected Qwen reruns, successful Nemotron Q6_K retry, and separate Qwen temperature-zero comparison. It covers 120 effective cases, separates answer quality from execution/compatibility failures, and identifies three provisional recommendations and prioritized follow-up experiments.
+
+To benchmark every downloaded local language-model quantization sequentially:
+
+```powershell
+.\scripts\benchmark-all-models.ps1 -DryRun
+.\scripts\benchmark-all-models.ps1
+```
+
+The runner requires Node 22+ and the LM Studio CLI. It builds the gateway benchmark client locally, reads authentication from the ignored `.env` without printing keys, and uses the existing running gateways. It snapshots the downloaded inventory, includes every quantization variant, excludes embeddings/projectors/standalone draft heads, and tests smaller downloads first. The authorized local CLI loads/unloads models; the SDK reads their identities and profiles without requiring guest model-management permissions. Each model is explicitly loaded with 32,768 context, parallel 1, full GPU offload with RAM spill allowed, and MTP disabled. KV placement and other saved load settings are inherited from LM Studio and recorded per model. Sampling remains temperature 0.2 with a 2,048-token prediction limit; reasoning budget is unset. It does not silently lower the profile for a model that fails to load.
+
+Before benchmarking, the runner verifies canonical GGUF file identity or an unambiguous loaded variant from the inventory and quantization metadata. It rejects wrong files, wrong quantizations, and ambiguous group aliases. Inventory/package byte counts and loaded-model byte counts are retained as diagnostics, not compared for equality; they can account for different assets. Each accepted model has a `verification.json` explaining the evidence used. Verification rejections are labeled `verification_failed` and saved in `verification-error.json`, separately from genuine `load_failed` errors.
+
+For the selected-quant/lower-temperature follow-up:
+
+```powershell
+.\scripts\benchmark-quant-temperature.ps1 -DryRun
+.\scripts\benchmark-quant-temperature.ps1
+```
+
+This runs Nemotron Nano 4B Q6_K at the original temperature 0.2, then Qwen3.8 Distill 4B Q4_K_M, Q6_K, and Q8_0 at temperature 0.0, sequentially in separate `nemotron-q6-t02` and `qwen4-quants-t00` result folders under a fresh timestamped directory. All four questions, 32K context, full GPU offload, MTP disabled, and 20-minute question deadlines are unchanged. The exact Nemotron variant must pass verification; selecting it in LM Studio does not bypass the guard. Temperature zero is forwarded to HA and Wikipedia researchers without a default-value substitution. This is an exploratory single-run sweep, not a repeatability measurement; repeat finalists before concluding that quantization or temperature caused an improvement. Production temperature/model defaults are not changed.
+
+The four cases are synthetic HA tool calling, Mariners, Spice Girls `/query`, and car wash `/query`. The synthetic HA case never executes tools or controls devices. HA arguments are graded exactly; research and common-sense responses are marked `needs_review`, not passed on keyword matches. The car-wash case still exercises the existing wiki gateway and its research prompt; no common-sense routing exception is introduced.
+
+By default each question has a 20-minute total deadline, and each CLI load has a 10-minute deadline. Override with `-TimeoutSeconds`, `-LoadTimeoutSeconds`, `-ContextLength`, `-NumPredict`, or `-Temperature`. Use `-Models @("spark-x2.6-4b", "<exact-variant-key>")` to select models, or `-OutputDirectory "test-runs\<run-name>"` for a new named output folder. Question timeout/error cases are recorded, and the model is unloaded and reloaded before continuing; load/recovery failures are recorded for the remaining cases rather than silently skipped. Infrastructure/permission failures or an unverified CLI load cancellation stop the batch rather than risk overlapping inference.
+
+Each timestamped run folder contains `inventory.json`, `settings.json`, live `status.json`, `runner.jsonl`, `summary.json`, `summary.csv`, and per-model responses, load profiles, and timestamp-bounded gateway logs. The runner temporarily owns model loading: avoid interactive LM Studio/HA requests during a run. It leaves `.env` unchanged and restores initially loaded model identities, context, parallelism, and GPU offload on normal completion or a graceful interrupt, inheriting other saved settings; if none were initially loaded, it leaves none loaded. A lock at `test-runs\.model-matrix.lock` prevents two matrix runners from starting together. After a force-kill, inspect that file's PID and confirm the runner has exited before removing the stale lock; force-kills cannot perform restoration.
+
+The original all-model run remains under `test-runs/2026-11-02-model-matrix`. Its Qwen3.6 Q4_K_M and Empero Qwen3.8 35B Distill rejections came from the former byte-equality guard; corrected reruns are stored separately. Ternary Bonsai 2 27B was removed from the local inventory because it requires its own runtime fork; its original load failure is historical compatibility data, not a quality grade.
 
 To benchmark Spark instead, load it in LM Studio and replace the model identifier with `spark-x2.5-4b`. For models that support a constrained private reasoning budget:
 

@@ -1,0 +1,48 @@
+{
+  "model_key": "qwen/qwen3.5-9b@q4_k_m",
+  "request": {
+    "model": "matrix-33556-12",
+    "messages": [
+      {
+        "role": "user",
+        "content": "/new /query Who are the Spice Girls (stage names in the form \"[adjective] Spice\" and real names) and what are their birthdays YYYY/MM/DD?"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    }
+  },
+  "response": {
+    "message": {
+      "content": "The Spice Girls consist of five members with their stage names, real names, and birthdays:\n\n| Stage Name | Real Name | Birthday (YYYY/MM/DD) |\n|------------|-----------|----------------------|\n| Scary Spice | Michelle Stephenson | 1977/01/03 |\n| Sporty Spice | Melanie Jayne Chisholm | 1974/01/12 |\n| Baby Spice | Emma Lee Bunton | 1976/01/21 |\n| Ginger Spice | Geraldine Estelle Halliwell-Horner (n\u00e9e Halliwell) | 1972/08/06 |\n| Posh Spice | Victoria Caroline Adams | 1974/04/17 |",
+      "thinking": "Perfect! I now have all the information needed to answer the user's question. The research has provided:\n\n1. Stage names in \"[adjective] Spice\" format:\n   - Mel B = \"Scary Spice\"\n   - Melanie C = \"Sporty Spice\"\n   - Emma Bunton = \"Baby Spice\"\n   - Geri Halliwell = \"Ginger Spice\"\n   - Victoria Beckham = \"Posh Spice\"\n\n2. Real names:\n   - Mel B = Michelle Stephenson\n   - Melanie C = Melanie Jayne Chisholm\n   - Emma Bunton = Emma Lee Bunton\n   - Geri Halliwell = Geraldine Estelle Halliwell-Horner (n\u00e9e Halliwell)\n   - Victoria Beckham = Victoria Caroline Adams\n\n3. Birthdays in YYYY/MM/DD format:\n   - Mel B = 1977/01/03\n   - Melanie C = 1974/01/12\n   - Emma Bunton = 1976/01/21\n   - Geri Halliwell = 1972/08/06\n   - Victoria Beckham = 1974/04/17\n\nNow I can compile this into a clear, concise answer for the user.",
+      "role": "assistant"
+    },
+    "done_reason": "stop",
+    "prompt_eval_count": 8223,
+    "eval_count": 812,
+    "model": "matrix-33556-12",
+    "created_at": "2026-11-03T11:20:23.175Z",
+    "done": true,
+    "total_duration": 847002689994
+  },
+  "output": {
+    "model": "matrix-33556-12",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 200,
+    "wall_seconds": 847,
+    "answer": "The Spice Girls consist of five members with their stage names, real names, and birthdays:\n\n| Stage Name | Real Name | Birthday (YYYY/MM/DD) |\n|------------|-----------|----------------------|\n| Scary Spice | Michelle Stephenson | 1977/01/03 |\n| Sporty Spice | Melanie Jayne Chisholm | 1974/01/12 |\n| Baby Spice | Emma Lee Bunton | 1976/01/21 |\n| Ginger Spice | Geraldine Estelle Halliwell-Horner (n\u00e9e Halliwell) | 1972/08/06 |\n| Posh Spice | Victoria Caroline Adams | 1974/04/17 |",
+    "thinking": "Perfect! I now have all the information needed to answer the user's question. The research has provided:\n\n1. Stage names in \"[adjective] Spice\" format:\n   - Mel B = \"Scary Spice\"\n   - Melanie C = \"Sporty Spice\"\n   - Emma Bunton = \"Baby Spice\"\n   - Geri Halliwell = \"Ginger Spice\"\n   - Victoria Beckham = \"Posh Spice\"\n\n2. Real names:\n   - Mel B = Michelle Stephenson\n   - Melanie C = Melanie Jayne Chisholm\n   - Emma Bunton = Emma Lee Bunton\n   - Geri Halliwell = Geraldine Estelle Halliwell-Horner (n\u00e9e Halliwell)\n   - Victoria Beckham = Victoria Caroline Adams\n\n3. Birthdays in YYYY/MM/DD format:\n   - Mel B = 1977/01/03\n   - Melanie C = 1974/01/12\n   - Emma Bunton = 1976/01/21\n   - Geri Halliwell = 1972/08/06\n   - Victoria Beckham = 1974/04/17\n\nNow I can compile this into a clear, concise answer for the user.",
+    "done_reason": "stop",
+    "prompt_eval_count": 8223,
+    "eval_count": 812
+  },
+  "grade": {
+    "status": "needs_review"
+  }
+}

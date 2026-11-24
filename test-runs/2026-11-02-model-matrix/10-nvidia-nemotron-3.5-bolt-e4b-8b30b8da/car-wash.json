@@ -1,0 +1,48 @@
+{
+  "model_key": "nvidia-nemotron-3.5-bolt-e4b",
+  "request": {
+    "model": "matrix-33556-10",
+    "messages": [
+      {
+        "role": "user",
+        "content": "/new /query should i drive or walk to the car wash?"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    }
+  },
+  "response": {
+    "message": {
+      "content": "I cannot tell you whether you should drive or walk because I don't know how far the car wash is from your current location, what the weather is like, or how much time you have.\n\n**To help you decide, consider these factors:**\n\n*   **Distance:** If it's a short distance (e.g., under 1 mile), walking might be pleasant and healthy. If it's far, driving is more practical.\n*   **Time:** How quickly do you need to get there? Driving is usually faster for longer distances.\n*   **Weather:** Is it raining, extremely hot, or very cold? Bad weather makes walking less appealing.\n*   **Fitness/Mood:** Do you want a quick errand or a short walk?\n*   **Convenience:** Do you have parking nearby?\n\nIf you can provide the distance and any relevant context (like time constraints or weather), I can give you more tailored advice!",
+      "thinking": "The user is asking for advice on whether to drive or walk to a car wash. This is a personal decision that depends on various factors like distance, weather, time constraints, physical fitness, and preference, none of which are provided. I do not have access to the user's location or the car wash's location. Therefore, I cannot provide a definitive answer. I must inform the user that more information is needed to give helpful advice.",
+      "role": "assistant"
+    },
+    "done_reason": "stop",
+    "prompt_eval_count": 622,
+    "eval_count": 292,
+    "model": "matrix-33556-10",
+    "created_at": "2026-11-03T10:13:51.504Z",
+    "done": true,
+    "total_duration": 14289316012
+  },
+  "output": {
+    "model": "matrix-33556-10",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 200,
+    "wall_seconds": 14,
+    "answer": "I cannot tell you whether you should drive or walk because I don't know how far the car wash is from your current location, what the weather is like, or how much time you have.\n\n**To help you decide, consider these factors:**\n\n*   **Distance:** If it's a short distance (e.g., under 1 mile), walking might be pleasant and healthy. If it's far, driving is more practical.\n*   **Time:** How quickly do you need to get there? Driving is usually faster for longer distances.\n*   **Weather:** Is it raining, extremely hot, or very cold? Bad weather makes walking less appealing.\n*   **Fitness/Mood:** Do you want a quick errand or a short walk?\n*   **Convenience:** Do you have parking nearby?\n\nIf you can provide the distance and any relevant context (like time constraints or weather), I can give you more tailored advice!",
+    "thinking": "The user is asking for advice on whether to drive or walk to a car wash. This is a personal decision that depends on various factors like distance, weather, time constraints, physical fitness, and preference, none of which are provided. I do not have access to the user's location or the car wash's location. Therefore, I cannot provide a definitive answer. I must inform the user that more information is needed to give helpful advice.",
+    "done_reason": "stop",
+    "prompt_eval_count": 622,
+    "eval_count": 292
+  },
+  "grade": {
+    "status": "needs_review"
+  }
+}

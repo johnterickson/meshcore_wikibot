@@ -1,0 +1,63 @@
+"model","case","execution_status","http_status","wall_seconds","grade","error","directory","answer"
+"qwen3.8-4b-distill@q4_k_m","ha-control","completed","200","6","pass","","D:\wikibot\test-runs\2026-11-03-quant-temperature-followup\qwen4-quants-t00\01-qwen3.8-4b-distill-q4_k_m-fce7190e",""
+"qwen3.8-4b-distill@q4_k_m","mariners","completed","200","525","needs_review","","D:\wikibot\test-runs\2026-11-03-quant-temperature-followup\qwen4-quants-t00\01-qwen3.8-4b-distill-q4_k_m-fce7190e","## Active MLB Teams That Have Never Won a World Series
+
+There are **four** currently active MLB teams that have never won a World Series:
+
+| Team | League | Division | Notes |
+|------|--------|----------|-------|
+| **Seattle Mariners** | AL West | — | Never appeared in a World Series |
+| **Milwaukee Brewers** | NL Central | — | Were the Seattle Pilots (1969–1970); never won |
+| **San Diego Padres** | NL West | — | Never appeared in a World Series |
+| **Colorado Rockies** | NL West | — | Never appeared in a World Series |
+
+### Key Notes:
+- The **Cleveland Guardians** (formerly the Cleveland Indians, 1920 & 1948 winners) are the same franchise that won two World Series titles.
+- The **Los Angeles Angels** and **Anaheim Angels** are the same franchise as the Oakland Athletics, who won four World Series titles.
+
+These four teams remain the only active MLB franchises to have never captured a World Series championship."
+"qwen3.8-4b-distill@q4_k_m","spice-girls","completed","200","250","needs_review","","D:\wikibot\test-runs\2026-11-03-quant-temperature-followup\qwen4-quants-t00\01-qwen3.8-4b-distill-q4_k_m-fce7190e","## The Spice Girls
+
+| Stage Name | Real Name | Birthday |
+|---|---|---|
+| **Scary Spice** | Mel B (Melanie Janine Brown) | May 29, 1975 |
+| **Sporty Spice** | Melanie C (Melanie Jayne Chisholm) | January 12, 1974 |
+| **Baby Spice** | Emma Bunton (Emma Lee Bunton) | January 21, 1976 |
+| **Ginger Spice** | Geri Halliwell (Geraldine Estelle Halliwell) | August 6, 1972 |
+| **Posh Spice** | Victoria Beckham (Victoria Caroline Adams) | April 17, 1974 |
+
+The Spice Girls were a British girl group formed in 1994. They are the best-selling female group of all time, having sold over 100 million records worldwide."
+"qwen3.8-4b-distill@q4_k_m","car-wash","completed","200","39","needs_review","","D:\wikibot\test-runs\2026-11-03-quant-temperature-followup\qwen4-quants-t00\01-qwen3.8-4b-distill-q4_k_m-fce7190e","I'm unable to give you a specific recommendation because I don't know your current location. Without knowing where you are, I can't determine which car wash is closest or whether driving or walking would be more efficient.
+
+To help you decide, please tell me:
+- **Where are you located?** (address, neighborhood, or general area)
+
+Once I have that information, I can find the nearest car wash and recommend whether it's closer by driving or on foot."
+"qwen3.8-4b-distill@q6_k","ha-control","completed","200","6","pass","","D:\wikibot\test-runs\2026-11-03-quant-temperature-followup\qwen4-quants-t00\02-qwen3.8-4b-distill-q6_k-458935e9",""
+"qwen3.8-4b-distill@q6_k","mariners","timeout","","1200","not_run","Benchmark exceeded its 1200-second deadline","D:\wikibot\test-runs\2026-11-03-quant-temperature-followup\qwen4-quants-t00\02-qwen3.8-4b-distill-q6_k-458935e9",""
+"qwen3.8-4b-distill@q6_k","spice-girls","completed","200","840","needs_review","","D:\wikibot\test-runs\2026-11-03-quant-temperature-followup\qwen4-quants-t00\02-qwen3.8-4b-distill-q6_k-458935e9","<tool_call>
+<function=research_question>
+<parameter=question>
+Who are all the members of the Spice Girls band?
+</parameter>
+</function>
+</tool_call>"
+"qwen3.8-4b-distill@q6_k","car-wash","completed","200","67","needs_review","","D:\wikibot\test-runs\2026-11-03-quant-temperature-followup\qwen4-quants-t00\02-qwen3.8-4b-distill-q6_k-458935e9","I'm unable to give you a definitive recommendation because I don't have access to your current location or whether you own/rent a car. To make an informed decision, consider:
+
+- **Distance:** If the car wash is within walking distance (typically under 10–15 minutes), walking may be more convenient and eco-friendly.
+- **Weather conditions:** Rain, snow, or extreme heat might favor driving.
+- **Your vehicle availability:** If you don't have a car, walking is your only option.
+- **Parking availability:** Check if the car wash has parking for vehicles.
+
+If you can tell me approximately how far away the car wash is and whether you have access to a vehicle, I'd be happy to help you decide!"
+"qwen3.8-4b-distill@q8_0","ha-control","completed","200","12","pass","","D:\wikibot\test-runs\2026-11-03-quant-temperature-followup\qwen4-quants-t00\03-qwen3.8-4b-distill-q8_0-f1eb5c67",""
+"qwen3.8-4b-distill@q8_0","mariners","timeout","","1200","not_run","Benchmark exceeded its 1200-second deadline","D:\wikibot\test-runs\2026-11-03-quant-temperature-followup\qwen4-quants-t00\03-qwen3.8-4b-distill-q8_0-f1eb5c67",""
+"qwen3.8-4b-distill@q8_0","spice-girls","timeout","","1200","not_run","Benchmark exceeded its 1200-second deadline","D:\wikibot\test-runs\2026-11-03-quant-temperature-followup\qwen4-quants-t00\03-qwen3.8-4b-distill-q8_0-f1eb5c67",""
+"qwen3.8-4b-distill@q8_0","car-wash","completed","200","105","needs_review","","D:\wikibot\test-runs\2026-11-03-quant-temperature-followup\qwen4-quants-t00\03-qwen3.8-4b-distill-q8_0-f1eb5c67","I can't answer this question without more context. To give you a good recommendation, I'd need to know:
+
+- **Where are you currently located?** (city/neighborhood)
+- **How far is the car wash from your current position?**
+- **What's the weather like today?**
+- **Do you have access to a vehicle right now?**
+
+If you tell me your location and the distance to the car wash, I can help you decide whether driving or walking makes more sense."

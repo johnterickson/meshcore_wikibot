@@ -1,0 +1,56 @@
+{
+  "model_key": "lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max",
+  "request": {
+    "model": "matrix-33556-8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use HassGetState to get the current state of \"Desk lamp\"."
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "HassGetState",
+          "description": "Get the current state of a Home Assistant entity by name.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "The entity name supplied by the user."
+              }
+            },
+            "required": [
+              "name"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "response": {
+    "error": "{\"error\":\"Engine protocol predict request returned 400: {\\\"error\\\":{\\\"code\\\":400,\\\"message\\\":\\\"Failed to initialize samplers: failed to parse grammar\\\",\\\"type\\\":\\\"invalid_request_error\\\"}}\"}"
+  },
+  "output": {
+    "model": "matrix-33556-8",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 400,
+    "wall_seconds": 0,
+    "answer": "",
+    "thinking": "",
+    "error": "{\"error\":\"Engine protocol predict request returned 400: {\\\"error\\\":{\\\"code\\\":400,\\\"message\\\":\\\"Failed to initialize samplers: failed to parse grammar\\\",\\\"type\\\":\\\"invalid_request_error\\\"}}\"}"
+  },
+  "grade": {
+    "status": "not_run"
+  }
+}

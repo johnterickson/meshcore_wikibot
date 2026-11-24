@@ -1,0 +1,62 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "zai-org/glm-4.7-flash@q4_k_m",
+    "path": "zai-org/glm-4.7-flash",
+    "indexedModelIdentifier": "zai-org/glm-4.7-flash@lmstudio-community/GLM-4.7-Flash-GGUF/GLM-4.7-Flash-Q4_K_M.gguf",
+    "sizeBytes": 18132739079,
+    "architecture": "deepseek2",
+    "paramsString": "30B",
+    "maxContextLength": 202752,
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits": 4
+    },
+    "deviceIdentifier": null
+  },
+  "info": {
+    "type": "llm",
+    "modelKey": "zai-org/glm-4.7-flash",
+    "format": "gguf",
+    "displayName": "Glm 4.7 Flash",
+    "publisher": "zai-org",
+    "path": "zai-org/glm-4.7-flash",
+    "sizeBytes": 18132739079,
+    "indexedModelIdentifier": "zai-org/glm-4.7-flash",
+    "deviceIdentifier": null,
+    "paramsString": "30B",
+    "architecture": "deepseek2",
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits": 4
+    },
+    "variants": [
+      "zai-org/glm-4.7-flash@q4_k_m"
+    ],
+    "selectedVariant": "zai-org/glm-4.7-flash@q4_k_m",
+    "identifier": "matrix-33556-21",
+    "instanceReference": "zlAm9LdhsoCO3vg28t94mzyL",
+    "ttlMs": 3600000,
+    "lastUsedTime": 1793721319828,
+    "vision": false,
+    "trainedForToolUse": true,
+    "maxContextLength": 202752,
+    "contextLength": 32768
+  },
+  "load_seconds": 36.88577060000226,
+  "profile": {
+    "contextLength": 32768,
+    "maxParallelPredictions": 1,
+    "gpu": {
+      "splitStrategy": "evenly",
+      "disabledGpus": [],
+      "ratio": 1,
+      "numCpuExpertLayersRatio": "off"
+    },
+    "gpuStrictVramCap": false,
+    "offloadKVCacheToGpu": false,
+    "flashAttention": true,
+    "speculativeDraftMtp": false,
+    "speculativeDraftSimple": false
+  }
+}

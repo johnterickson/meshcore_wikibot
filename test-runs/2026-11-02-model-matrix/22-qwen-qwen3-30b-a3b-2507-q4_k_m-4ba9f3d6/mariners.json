@@ -1,0 +1,48 @@
+{
+  "model_key": "qwen/qwen3-30b-a3b-2507@q4_k_m",
+  "request": {
+    "model": "matrix-33556-22",
+    "messages": [
+      {
+        "role": "user",
+        "content": "/new /query Which active MLB teams have never been to the World Series?"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    }
+  },
+  "response": {
+    "message": {
+      "content": "The query could not be resolved due to insufficient or conflicting evidence. No definitive list of active MLB teams that have never reached the World Series could be confirmed.",
+      "thinking": "",
+      "role": "assistant"
+    },
+    "done_reason": "stop",
+    "prompt_eval_count": 793,
+    "eval_count": 63,
+    "model": "matrix-33556-22",
+    "created_at": "2026-11-03T16:18:47.261Z",
+    "done": true,
+    "total_duration": 209635596967
+  },
+  "output": {
+    "model": "matrix-33556-22",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 200,
+    "wall_seconds": 210,
+    "answer": "The query could not be resolved due to insufficient or conflicting evidence. No definitive list of active MLB teams that have never reached the World Series could be confirmed.",
+    "thinking": "",
+    "done_reason": "stop",
+    "prompt_eval_count": 793,
+    "eval_count": 63
+  },
+  "grade": {
+    "status": "needs_review"
+  }
+}

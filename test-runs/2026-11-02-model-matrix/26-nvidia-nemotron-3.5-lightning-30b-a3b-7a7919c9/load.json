@@ -1,0 +1,58 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "nvidia-nemotron-3.5-lightning-30b-a3b",
+    "path": "unsloth/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-Q4_K_M.gguf",
+    "indexedModelIdentifier": "unsloth/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-Q4_K_M.gguf",
+    "sizeBytes": 25266255936,
+    "architecture": "nemotron_h_moe",
+    "paramsString": "30B-A3B",
+    "maxContextLength": 1048576,
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits": 4
+    },
+    "deviceIdentifier": null
+  },
+  "info": {
+    "type": "llm",
+    "modelKey": "nvidia-nemotron-3.5-lightning-30b-a3b",
+    "format": "gguf",
+    "displayName": "NVIDIA Nemotron 3.5 Lightning 30B A3B UD",
+    "publisher": "unsloth",
+    "path": "unsloth/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-Q4_K_M.gguf",
+    "sizeBytes": 25266255936,
+    "indexedModelIdentifier": "unsloth/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-Q4_K_M.gguf",
+    "deviceIdentifier": null,
+    "paramsString": "30B-A3B",
+    "architecture": "nemotron_h_moe",
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits": 4
+    },
+    "identifier": "matrix-33556-26",
+    "instanceReference": "54X41zB9YM8S/cA5KzyfDOxw",
+    "ttlMs": 3600000,
+    "lastUsedTime": 1793726367631,
+    "vision": false,
+    "trainedForToolUse": true,
+    "maxContextLength": 1048576,
+    "contextLength": 32768
+  },
+  "load_seconds": 80.94730950000137,
+  "profile": {
+    "contextLength": 32768,
+    "maxParallelPredictions": 1,
+    "gpu": {
+      "splitStrategy": "evenly",
+      "disabledGpus": [],
+      "ratio": 1,
+      "numCpuExpertLayersRatio": "off"
+    },
+    "gpuStrictVramCap": false,
+    "offloadKVCacheToGpu": false,
+    "flashAttention": true,
+    "speculativeDraftMtp": false,
+    "speculativeDraftSimple": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "qwen3.8-flash-next-99b-a5b-niwaki",
+    "path": "neopolita/Qwen3.8-Flash-Next-99B-A5B-Niwaki-3bit-gguf/Qwen3.8-Flash-Next-99B-A5B-Niwaki-3bit-UD-Q3K.gguf",
+    "indexedModelIdentifier": "neopolita/Qwen3.8-Flash-Next-99B-A5B-Niwaki-3bit-gguf/Qwen3.8-Flash-Next-99B-A5B-Niwaki-3bit-UD-Q3K.gguf",
+    "sizeBytes": 42457159040,
+    "architecture": "qwen4exp",
+    "paramsString": "512x57B",
+    "maxContextLength": 262144,
+    "deviceIdentifier": null
+  },
+  "error": "Command failed: lms.exe load qwen3.8-flash-next-99b-a5b-niwaki --identifier matrix-33556-27 --context-length 32768 --parallel 1 --gpu max --ttl 3600 -y --no-speculative-draft-mtp\nError: Failed to load model. \n\n\n   (X) CAUSE  \n\nerror loading model: per_layer_token_embd.weight has 40000192 rows, too few for the PLE head ranges (320001446)\n"
+}

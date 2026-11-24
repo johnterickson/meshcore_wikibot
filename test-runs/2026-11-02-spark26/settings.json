@@ -1,0 +1,65 @@
+{
+  "start_utc": "2026-11-02T19:13:01.3090966Z",
+  "git_head": "316367e1650d67d7db17f2bae1f75fe57ec1bb73",
+  "sdk_version": "2.1.0",
+  "model": {
+    "type": "llm",
+    "publisher": "XHToken",
+    "key": "spark-x2.6-4b",
+    "display_name": "Spark X2.6 4B",
+    "architecture": "spark2_5",
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits_per_weight": 4
+    },
+    "size_bytes": 3543441312,
+    "params_string": "4.4B",
+    "loaded_instances": [
+      {
+        "id": "spark-x2.6-4b",
+        "config": {
+          "context_length": 32768,
+          "eval_batch_size": 2048,
+          "physical_batch_size": 512,
+          "parallel": 1,
+          "flash_attention": true,
+          "lazy_mode": "auto",
+          "context_checkpoints": 32,
+          "reasoning_budget_message": "",
+          "speculative_draft_mtp": false,
+          "speculative_draft_simple": false,
+          "speculative_draft_model": "",
+          "speculative_draft_max_tokens": 3,
+          "speculative_draft_min_tokens": 0,
+          "speculative_draft_min_continue_probability": 0,
+          "offload_kv_cache_to_gpu": true
+        },
+        "remaining_ttl_seconds": 3476
+      }
+    ],
+    "max_context_length": 1048576,
+    "format": "gguf",
+    "capabilities": {
+      "vision": false,
+      "trained_for_tool_use": true,
+      "reasoning": {
+        "allowed_options": [
+          "off",
+          "on"
+        ],
+        "default": "on"
+      }
+    },
+    "description": null
+  },
+  "gpu": [
+    "Quadro K1200, 4096 MiB, 1337 MiB",
+    "NVIDIA GeForce GTX 1650 SUPER, 4096 MiB, 3880 MiB"
+  ],
+  "lms_ps": "IDENTIFIER       MODEL            STATUS    SIZE       CONTEXT    PARALLEL    LOAD CONFIG    DEVICE    TTL     \r\nspark-x2.6-4b    spark-x2.6-4b    IDLE      3.54 GB    32768      1           LM Studio      Local     58m / 1h",
+  "temperature": 0.2,
+  "num_predict": 2048,
+  "reasoning_budget": null,
+  "production_model_changed": false,
+  "ha_scope": "Synthetic tool emission only; no Home Assistant or device actions executed"
+}

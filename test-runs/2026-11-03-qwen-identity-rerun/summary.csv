@@ -1,0 +1,38 @@
+"model","case","execution_status","http_status","wall_seconds","grade","error","directory","answer"
+"qwen/qwen3.6-35b-a3b@q4_k_m","ha-control","completed","200","72","pass","","D:\wikibot\test-runs\2026-11-03-qwen-identity-rerun\01-qwen-qwen3.6-35b-a3b-q4_k_m-1e481518",""
+"qwen/qwen3.6-35b-a3b@q4_k_m","mariners","completed","200","1057","needs_review","","D:\wikibot\test-runs\2026-11-03-qwen-identity-rerun\01-qwen-qwen3.6-35b-a3b-q4_k_m-1e481518","Based on the **introductory section** of the **Seattle Mariners** article, the **Seattle Mariners** are the only active MLB franchise to never have appeared in the World Series. 
+
+Despite reaching the playoffs multiple times (including a historic 116-win season in 2001), the franchise has not advanced to the World Series since joining the league as an expansion team in 1977."
+"qwen/qwen3.6-35b-a3b@q4_k_m","spice-girls","completed","200","1006","needs_review","","D:\wikibot\test-runs\2026-11-03-qwen-identity-rerun\01-qwen-qwen3.6-35b-a3b-q4_k_m-1e481518","The Spice Girls are:
+
+*   **Scary Spice**: Melanie Janine Brown (born 1975/05/29)
+*   **Baby Spice**: Emma Lee Bunton (born 1976/01/21)
+*   **Sporty Spice**: Melanie Jayne Chisholm (born 1974/01/12)
+*   **Posh Spice**: Victoria Caroline Adams (born 1974/04/17)
+*   **Ginger Spice**: Geraldine Estelle Halliwell (born 1972/08/06)"
+"qwen/qwen3.6-35b-a3b@q4_k_m","car-wash","http_or_model_error","503","388","not_run","Research was interrupted before completion. Please try again; the service is still running.","D:\wikibot\test-runs\2026-11-03-qwen-identity-rerun\01-qwen-qwen3.6-35b-a3b-q4_k_m-1e481518",""
+"qwen3.8-35b-a3b-distill","ha-control","completed","200","24","pass","","D:\wikibot\test-runs\2026-11-03-qwen-identity-rerun\02-qwen3.8-35b-a3b-distill-5fa77ba0",""
+"qwen3.8-35b-a3b-distill","mariners","completed","200","797","needs_review","","D:\wikibot\test-runs\2026-11-03-qwen-identity-rerun\02-qwen3.8-35b-a3b-distill-5fa77ba0","Only **one** active MLB team has never been to the World Series:
+
+**Seattle Mariners** — since their franchise began in 1977, they have never appeared in a World Series.
+
+For context, the Milwaukee Brewers (the other team often mentioned) *have* appeared once, losing to the St. Louis Cardinals in 1982. The Mariners remain the sole active franchise with zero World Series appearances across all 30 teams."
+"qwen3.8-35b-a3b-distill","spice-girls","completed","200","866","needs_review","","D:\wikibot\test-runs\2026-11-03-qwen-identity-rerun\02-qwen3.8-35b-a3b-distill-5fa77ba0","Here are the five members of the **Spice Girls**, with their stage names, real names, and birthdays:
+
+| Stage Name | Real Name | Birthday (YYYY/MM/DD) |
+|---|---|---|
+| Scary Spice | Melanie Janine Brown (Mel B) | 1975/05/29 |
+| Baby Spice | Emma Lee Bunton | 1976/01/21 |
+| Sporty Spice | Melanie Jayne Chisholm (Mel C) | 1974/01/12 |
+| Posh Spice | Victoria Caroline Adams (Victoria Beckham) | 1974/04/17 |
+| Ginger Spice | Geraldine Estelle Halliwell (Geri Halliwell) | 1972/08/06 |
+
+**Notes:**
+- Geri Halliwell left the group in 1998 but returned for reunion performances.
+- Victoria Adams later took her married name, Beckham, after marrying footballer David Beckham in 1999."
+"qwen3.8-35b-a3b-distill","car-wash","completed","200","71","needs_review","","D:\wikibot\test-runs\2026-11-03-qwen-identity-rerun\02-qwen3.8-35b-a3b-distill-5fa77ba0","It depends on the distance! Here's a quick rule of thumb:
+
+- **Walk** if the car wash is within about 10–15 minutes and the weather is nice. You'll save gas/parking hassle and get some exercise.
+- **Drive** if it's more than ~2 miles away, if it's raining/snowing/hot outside, or if you're carrying supplies (soap, towels, etc.).
+
+If you tell me roughly how far your car wash is from where you are right now, I can give a more specific recommendation."

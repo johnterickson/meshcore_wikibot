@@ -1,0 +1,48 @@
+{
+  "model_key": "zai-org/glm-4.7-flash@q4_k_m",
+  "request": {
+    "model": "matrix-33556-21",
+    "messages": [
+      {
+        "role": "user",
+        "content": "/new /query Who are the Spice Girls (stage names in the form \"[adjective] Spice\" and real names) and what are their birthdays YYYY/MM/DD?"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    }
+  },
+  "response": {
+    "message": {
+      "content": "Here are the Spice Girls with their stage names, real names, and birthdays (YYYY/MM/DD):\n\n| Stage Name | Real Name | Birthday |\n|------------|-----------|----------|\n| Baby Spice | Emma Lee Bunton | 1976/01/21 |\n| Scary Spice | Melanie Janine Brown | 1975/05/29 |\n| Sporty Spice | Melanie Jayne Chisholm | 1974/01/12 |\n| Ginger Spice | Geraldine Estelle Halliwell | 1972/08/06 |\n| Posh Spice | Victoria Caroline Adams | 1974/04/17 |",
+      "thinking": "I now have all the information needed to answer the user's question. Let me compile the information:\n\n1. Emma Bunton (Baby Spice) - Real name: Emma Lee Bunton - Birth date: 1976/01/21\n2. Mel B (Scary Spice) - Real name: Melanie Janine Brown - Birth date: 1975/05/29\n3. Melanie C (Sporty Spice) - Real name: Melanie Jayne Chisholm - Birth date: 1974/01/12\n4. Geri Halliwell (Ginger Spice) - Real name: Geraldine Estelle Halliwell - Birth date: 1972/08/06\n5. Victoria Beckham (Posh Spice) - Real name: Victoria Caroline Adams - Birth date: 1974/04/17\n\nThe user asked for the format: stage names in the form \"[adjective] Spice\" and real names, and birthdays in YYYY/MM/DD format. I should present this clearly.",
+      "role": "assistant"
+    },
+    "done_reason": "stop",
+    "prompt_eval_count": 7830,
+    "eval_count": 719,
+    "model": "matrix-33556-21",
+    "created_at": "2026-11-03T16:12:42.883Z",
+    "done": true,
+    "total_duration": 1042963943190
+  },
+  "output": {
+    "model": "matrix-33556-21",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 200,
+    "wall_seconds": 1043,
+    "answer": "Here are the Spice Girls with their stage names, real names, and birthdays (YYYY/MM/DD):\n\n| Stage Name | Real Name | Birthday |\n|------------|-----------|----------|\n| Baby Spice | Emma Lee Bunton | 1976/01/21 |\n| Scary Spice | Melanie Janine Brown | 1975/05/29 |\n| Sporty Spice | Melanie Jayne Chisholm | 1974/01/12 |\n| Ginger Spice | Geraldine Estelle Halliwell | 1972/08/06 |\n| Posh Spice | Victoria Caroline Adams | 1974/04/17 |",
+    "thinking": "I now have all the information needed to answer the user's question. Let me compile the information:\n\n1. Emma Bunton (Baby Spice) - Real name: Emma Lee Bunton - Birth date: 1976/01/21\n2. Mel B (Scary Spice) - Real name: Melanie Janine Brown - Birth date: 1975/05/29\n3. Melanie C (Sporty Spice) - Real name: Melanie Jayne Chisholm - Birth date: 1974/01/12\n4. Geri Halliwell (Ginger Spice) - Real name: Geraldine Estelle Halliwell - Birth date: 1972/08/06\n5. Victoria Beckham (Posh Spice) - Real name: Victoria Caroline Adams - Birth date: 1974/04/17\n\nThe user asked for the format: stage names in the form \"[adjective] Spice\" and real names, and birthdays in YYYY/MM/DD format. I should present this clearly.",
+    "done_reason": "stop",
+    "prompt_eval_count": 7830,
+    "eval_count": 719
+  },
+  "grade": {
+    "status": "needs_review"
+  }
+}

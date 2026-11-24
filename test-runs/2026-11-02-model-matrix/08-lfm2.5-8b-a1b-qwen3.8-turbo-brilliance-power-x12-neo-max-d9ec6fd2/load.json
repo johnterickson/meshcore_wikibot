@@ -1,0 +1,58 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max",
+    "path": "DavidAU/LFM2.5-8B-A1B-Qwen3.8-Turbo-Brilliance-Power-X12-NEO-MAX-GGUF/LFM2.5-8B-A1B-Q3.8-TBrilliance-NEO-MAX-IQ4_XS.gguf",
+    "indexedModelIdentifier": "DavidAU/LFM2.5-8B-A1B-Qwen3.8-Turbo-Brilliance-Power-X12-NEO-MAX-GGUF/LFM2.5-8B-A1B-Q3.8-TBrilliance-NEO-MAX-IQ4_XS.gguf",
+    "sizeBytes": 4897581760,
+    "architecture": "lfm2moe",
+    "paramsString": "8B-A1B",
+    "maxContextLength": 128000,
+    "quantization": {
+      "name": "IQ4_XS",
+      "bits": 4
+    },
+    "deviceIdentifier": null
+  },
+  "info": {
+    "type": "llm",
+    "modelKey": "lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max",
+    "format": "gguf",
+    "displayName": "LFM2.5 8B A1B 8 TBrilliance NEO MAX",
+    "publisher": "DavidAU",
+    "path": "DavidAU/LFM2.5-8B-A1B-Qwen3.8-Turbo-Brilliance-Power-X12-NEO-MAX-GGUF/LFM2.5-8B-A1B-Q3.8-TBrilliance-NEO-MAX-IQ4_XS.gguf",
+    "sizeBytes": 4897581760,
+    "indexedModelIdentifier": "DavidAU/LFM2.5-8B-A1B-Qwen3.8-Turbo-Brilliance-Power-X12-NEO-MAX-GGUF/LFM2.5-8B-A1B-Q3.8-TBrilliance-NEO-MAX-IQ4_XS.gguf",
+    "deviceIdentifier": null,
+    "paramsString": "8B-A1B",
+    "architecture": "lfm2moe",
+    "quantization": {
+      "name": "IQ4_XS",
+      "bits": 4
+    },
+    "identifier": "matrix-33556-8",
+    "instanceReference": "xJJd7espjfzYf45ZZQT3HYbN",
+    "ttlMs": 3600000,
+    "lastUsedTime": 1793696008695,
+    "vision": false,
+    "trainedForToolUse": false,
+    "maxContextLength": 128000,
+    "contextLength": 32768
+  },
+  "load_seconds": 9.766524399999529,
+  "profile": {
+    "contextLength": 32768,
+    "maxParallelPredictions": 1,
+    "gpu": {
+      "splitStrategy": "evenly",
+      "disabledGpus": [],
+      "ratio": 1,
+      "numCpuExpertLayersRatio": "off"
+    },
+    "gpuStrictVramCap": false,
+    "offloadKVCacheToGpu": false,
+    "flashAttention": true,
+    "speculativeDraftMtp": false,
+    "speculativeDraftSimple": false
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "nvidia/nemotron-3-nano-4b@q6_k",
+    "path": "nvidia/nemotron-3-nano-4b",
+    "indexedModelIdentifier": "nvidia/nemotron-3-nano-4b@lmstudio-community/NVIDIA-Nemotron-3-Nano-4B-GGUF/NVIDIA-Nemotron-3-Nano-4B-Q6_K.gguf",
+    "sizeBytes": 3933769989,
+    "architecture": "nemotron_h",
+    "paramsString": "4.0B",
+    "maxContextLength": 1048576,
+    "quantization": {
+      "name": "Q6_K",
+      "bits": 6
+    },
+    "deviceIdentifier": null
+  },
+  "info": {
+    "type": "llm",
+    "modelKey": "nvidia/nemotron-3-nano-4b",
+    "format": "gguf",
+    "displayName": "Nemotron 3 Nano 4B",
+    "publisher": "nvidia",
+    "path": "nvidia/nemotron-3-nano-4b",
+    "sizeBytes": 3933769989,
+    "indexedModelIdentifier": "nvidia/nemotron-3-nano-4b",
+    "deviceIdentifier": null,
+    "paramsString": "4.0B",
+    "architecture": "nemotron_h",
+    "quantization": {
+      "name": "Q6_K",
+      "bits": 6
+    },
+    "variants": [
+      "nvidia/nemotron-3-nano-4b@q4_k_m",
+      "nvidia/nemotron-3-nano-4b@q6_k",
+      "nvidia/nemotron-3-nano-4b@q8_0"
+    ],
+    "selectedVariant": "nvidia/nemotron-3-nano-4b@q6_k",
+    "identifier": "matrix-35928-1",
+    "instanceReference": "DeoriAorza+WrcxiclTJcnlV",
+    "ttlMs": 3600000,
+    "lastUsedTime": 1793741071214,
+    "vision": false,
+    "trainedForToolUse": true,
+    "maxContextLength": 1048576,
+    "contextLength": 32768
+  },
+  "load_seconds": 14.362999199999999,
+  "profile": {
+    "contextLength": 32768,
+    "maxParallelPredictions": 1,
+    "gpu": {
+      "splitStrategy": "evenly",
+      "disabledGpus": [],
+      "ratio": 1,
+      "numCpuExpertLayersRatio": "off"
+    },
+    "gpuStrictVramCap": false,
+    "offloadKVCacheToGpu": false,
+    "flashAttention": true,
+    "speculativeDraftMtp": false,
+    "speculativeDraftSimple": false
+  }
+}

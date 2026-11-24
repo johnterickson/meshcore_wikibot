@@ -489,6 +489,39 @@ For this model, the operational profile is 8K context, parallel 1, GPU KV enable
 
 The Mariners trace exposed a stale LM Studio plugin bundle: its advertised schema accepted section `1` as intro, but the executing implementation rejected it and `wiki_sections` still returned `lead`. The model recovered by selecting the exact descriptive section. Its final aside incorrectly described the Seattle Pilots as the Mariners' predecessor; that unsupported claim does not affect the graded answer but means the response was not entirely error-free. Spark is therefore a strong Wikipedia candidate, not yet the shared default. It still needs the private Home Assistant tool-call discriminator and a controlled runtime/resource measurement. Raw traces are in `manual_runs/spark.mariners.txt` and `manual_runs/spark.spicegirls.txt`.
 
+### Spark X2.6 4B (2026-11-02)
+
+Tested the installed `XHToken/Spark-X2.6-4B-GGUF/Spark-X2.6-4B-Q4_K_M.gguf`, exposed as `spark-x2.6-4b` (4.4B parameters, 3.54 GB). The model was already loaded at 32,768 context and parallel 4; it was explicitly reloaded at the same context with parallel 1 and full GPU offload for sequential benchmarking. GPU KV and flash attention were enabled. Both the GTX 1650 SUPER and Quadro K1200 were in use; this was not the earlier GTX-only configuration. Temperature was 0.2, prediction limit 2,048, and reasoning budget was unset.
+
+The existing gateway was unhealthy before testing. Its SDK 1.4.0 emitted invalid-discriminator protocol warnings against the installed LM Studio server, and its health endpoint timed out. Updating the gateway dependency and version response to SDK 2.1.0, rebuilding, and redeploying restored health. All 35 gateway regression tests passed. No research prompts or grading thresholds were changed.
+
+| Test | Result | Wall time | Details |
+| --- | --- | ---: | --- |
+| Mariners, `/new /query` | Correct answer set, qualified wording | 233 seconds | Named only Seattle Mariners, but added an unnecessary completeness caveat |
+| Spice Girls, `/new /query` | Pass | 165 seconds | All five requested Spice names, full birth names, and dates in `YYYY/MM/DD` |
+| Synthetic private HA tool calling | Pass | 3.546 seconds | Exactly one `HassGetState` call with `{"name":"Desk lamp"}` |
+
+Mariners is an answer-set pass, not an entirely clean execution. The first child attempt returned no answer or evidence. The second fetched the franchise postseason droughts article introduction; a tool-free evidence synthesis recovered the answer after another empty prediction, and the parent also used grounded-evidence fallback. The response identified the correct team without false positives. It quoted the link between pennants and World Series appearances, but its own prose shifted to World Series wins and unnecessarily declined to claim completeness. The saved token counts are zero because this response came from the existing direct fallback response path, not because no inference occurred.
+
+Spice Girls completed in the first researcher attempt with six fetched evidence segments (the group and each member), without retry or evidence fallback. The HA case only tested model-emitted tool name and arguments; it did not execute Home Assistant tools or operate devices. Its complete synthetic request is saved for reproducibility; the historical HA request was not saved, so byte-for-byte prompt equivalence cannot be established.
+
+For comparison, the saved Spark X2.5 gateway runs took 421 seconds for Mariners, 265 seconds for Spice Girls, and 2.510 seconds for HA tool calling. The later Nemotron comparison took 57 seconds for an incorrect Mariners answer, 291 seconds for a correct Spice Girls answer, and 4.289 seconds for an HA call that incorrectly changed the entity name to `desk_lamp`. Spark X2.6's two research timings are lower than those historical Spark runs, but different SDK/runtime and hardware settings prevent attributing the difference solely to the model. One run per case does not establish reliability.
+
+The configured shared default remains Nemotron. Spark X2.6 was left loaded with the benchmark profile and a one-hour idle TTL; no `.env` model setting was changed. Raw responses, manual grades, timestamp-bounded logs, runtime settings, and the rerun script are in [test-runs/2026-11-02-spark26](test-runs/2026-11-02-spark26/).
+
+### Matrix Identity Verification Correction (2026-11-03)
+
+The all-model run under [test-runs/2026-11-02-model-matrix](test-runs/2026-11-02-model-matrix/) incorrectly rejected two successfully loaded Qwen entries by comparing inventory/package size with loaded-model size:
+
+- Qwen3.6 35B A3B Q4_K_M: inventory 22,069,769,172 bytes versus loaded metadata 21,166,947,156 bytes. The loaded metadata identified the requested `qwen/qwen3.6-35b-a3b@q4_k_m` selected variant and Q4_K_M quantization.
+- Empero Qwen3.8 35B A3B Distill Q4_K_M: inventory 22,612,746,464 bytes versus 21,713,462,944 bytes for both the loaded model and the actual requested main GGUF file. The source GGUF identifier matched.
+
+The matrix now verifies canonical GGUF identity, or explicit selected-variant identity, or a unique group-and-quantization match when the runtime exposes only a group alias. Byte counts remain diagnostic. Wrong quantizations, wrong source files, unknown selected variants, and ambiguous same-quant groups still fail verification; the Nemotron Q6_K/Q8_0-to-Q4_K_M substitutions remain invalid. New verification rejections are recorded separately as `verification_failed`, not `load_failed`.
+
+The two Qwen entries are rerun with the unchanged four-case matrix, 32,768 context, parallel 1, full GPU offload, MTP disabled, temperature 0.2, 2,048 prediction tokens, and 20-minute per-question deadlines. Rerun output is kept separate from the original results in [test-runs/2026-11-03-qwen-identity-rerun](test-runs/2026-11-03-qwen-identity-rerun/).
+
+Ternary Bonsai 2 27B was deleted locally because it requires its own runtime fork. Future inventory snapshots exclude it automatically; its original loader failure is not evidence of poor answer quality.
+
 ## Pending Baselines
 
 Still run under the exact baseline, sequentially and with a five-minute process bound:

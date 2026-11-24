@@ -1,0 +1,18 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "qwen3.8-35b-a3b-distill",
+    "path": "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF/Qwen3.8-35B-A3B-Q4_K_M.gguf",
+    "indexedModelIdentifier": "empero-ai/Qwen3.8-35B-A3B-Distill-GGUF/Qwen3.8-35B-A3B-Q4_K_M.gguf",
+    "sizeBytes": 22612746464,
+    "architecture": "qwen35moe",
+    "paramsString": "256x2.6B",
+    "maxContextLength": 262144,
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits": 4
+    },
+    "deviceIdentifier": null
+  },
+  "error": "CLI resolved qwen3.8-35b-a3b-distill to a different quantization (21713462944 bytes, expected 22612746464); no benchmarks were run on the substitute"
+}

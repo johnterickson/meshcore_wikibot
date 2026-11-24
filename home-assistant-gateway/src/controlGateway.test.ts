@@ -95,6 +95,21 @@ test("toOpenAiChatRequest forwards HA tools and compatible generation options", 
 	});
 });
 
+test("toOpenAiChatRequest preserves zero temperature instead of applying the default", () => {
+	const defaults = {
+		defaultModel: "default-model",
+		defaultTemperature: 0.2,
+		defaultMaxTokens: 2048,
+	};
+	assert.equal(toOpenAiChatRequest({
+		messages: [{ role: "user", content: "Use HassGetState for Desk lamp" }],
+		options: { temperature: 0 },
+	}, defaults).temperature, 0);
+	assert.equal(toOpenAiChatRequest({
+		messages: [{ role: "user", content: "Use HassGetState for Desk lamp" }],
+	}, defaults).temperature, 0.2);
+});
+
 test("OpenAiStreamAccumulator joins fragmented tool calls", () => {
 	const accumulator = new OpenAiStreamAccumulator("requested-model");
 	const [thinkingChunk] = accumulator.consume({

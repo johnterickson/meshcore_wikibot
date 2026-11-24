@@ -1,0 +1,82 @@
+{
+  "model_key": "qwen/qwen3.6-35b-a3b@q4_k_m",
+  "request": {
+    "model": "matrix-13236-1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use HassGetState to get the current state of \"Desk lamp\"."
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "HassGetState",
+          "description": "Get the current state of a Home Assistant entity by name.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "The entity name supplied by the user."
+              }
+            },
+            "required": [
+              "name"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "response": {
+    "message": {
+      "content": "",
+      "thinking": "The user wants to get the current state of the entity \"Desk lamp\".\nI need to use the `HassGetState` tool.\nThe parameter `name` should be \"Desk lamp\".\n\nPlan:\n1. Call `HassGetState` with `name=\"Desk lamp\"`.\n2. Return the result to the user.\n\nConstraint Checklist & Confidence Score:\n1. Match user's requested operation exactly? Yes.\n2. Never substitute operations? Yes.\n3. Claim success only for entities explicitly listed in data.success? Yes.\n4. Report every entity in data.failed? Yes.\n5. Use state-reading tool after state-changing action? N/A (this is a read-only action).\n6. Check cover actions? N/A.\n7. Claim final state only when explicitly reported? Yes.\n8. Report observed state if completion not confirmed? Yes.\n\nConfidence Score: 5/5\n\nMental Sandbox:\n- Input: \"Use HassGetState to get the current state of \"Desk lamp\".\"\n- Tool: HassGetState(name=\"Desk lamp\")\n- Output: State of the lamp.\n- Response: \"The current state of Desk lamp is [state].\"\n\nKey learnings from policy:\n- The user explicitly asked to use `HassGetState`.\n- The entity name is \"Desk lamp\".\n\nStrategizing complete. I will now call the tool.",
+      "tool_calls": [
+        {
+          "function": {
+            "name": "HassGetState",
+            "arguments": {
+              "name": "Desk lamp"
+            }
+          }
+        }
+      ],
+      "role": "assistant"
+    },
+    "done_reason": "stop",
+    "prompt_eval_count": 489,
+    "eval_count": 332,
+    "model": "matrix-13236-1",
+    "created_at": "2026-11-03T18:35:45.567Z",
+    "done": true
+  },
+  "output": {
+    "model": "matrix-13236-1",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 200,
+    "wall_seconds": 72,
+    "answer": "",
+    "thinking": "The user wants to get the current state of the entity \"Desk lamp\".\nI need to use the `HassGetState` tool.\nThe parameter `name` should be \"Desk lamp\".\n\nPlan:\n1. Call `HassGetState` with `name=\"Desk lamp\"`.\n2. Return the result to the user.\n\nConstraint Checklist & Confidence Score:\n1. Match user's requested operation exactly? Yes.\n2. Never substitute operations? Yes.\n3. Claim success only for entities explicitly listed in data.success? Yes.\n4. Report every entity in data.failed? Yes.\n5. Use state-reading tool after state-changing action? N/A (this is a read-only action).\n6. Check cover actions? N/A.\n7. Claim final state only when explicitly reported? Yes.\n8. Report observed state if completion not confirmed? Yes.\n\nConfidence Score: 5/5\n\nMental Sandbox:\n- Input: \"Use HassGetState to get the current state of \"Desk lamp\".\"\n- Tool: HassGetState(name=\"Desk lamp\")\n- Output: State of the lamp.\n- Response: \"The current state of Desk lamp is [state].\"\n\nKey learnings from policy:\n- The user explicitly asked to use `HassGetState`.\n- The entity name is \"Desk lamp\".\n\nStrategizing complete. I will now call the tool.",
+    "done_reason": "stop",
+    "prompt_eval_count": 489,
+    "eval_count": 332
+  },
+  "grade": {
+    "status": "pass",
+    "tool_call_count": 1,
+    "tool_name": "HassGetState",
+    "argument_name": "Desk lamp",
+    "scope": "Synthetic tool emission only; no Home Assistant tools or devices were operated"
+  }
+}

@@ -1,0 +1,11 @@
+"model","case","execution_status","http_status","wall_seconds","grade","error","directory","answer"
+"nvidia/nemotron-3-nano-4b@q6_k","ha-control","completed","200","14","pass","","D:\wikibot\test-runs\2026-11-03-quant-temperature-followup\nemotron-q6-t02\01-nvidia-nemotron-3-nano-4b-q6_k-d86cbe57",""
+"nvidia/nemotron-3-nano-4b@q6_k","mariners","completed","200","247","needs_review","","D:\wikibot\test-runs\2026-11-03-quant-temperature-followup\nemotron-q6-t02\01-nvidia-nemotron-3-nano-4b-q6_k-d86cbe57","The only active MLB franchise that has never played in a World Series is **the Seattle Mariners**."
+"nvidia/nemotron-3-nano-4b@q6_k","spice-girls","completed","200","458","needs_review","","D:\wikibot\test-runs\2026-11-03-quant-temperature-followup\nemotron-q6-t02\01-nvidia-nemotron-3-nano-4b-q6_k-d86cbe57","**Spice Girls – stage name, real name & birthday (YYYY/MM/DD)**  
+
+- **Scary Spice** – Melanie Brown (Mel B) – 1975/05/29  
+- **Baby Spice** – Emma Bunton – 1976/01/21  
+- **Sporty Spice** – Melanie Chisholm (Mel C) – 1974/01/12  
+- **Posh Spice** – Victoria Beckham – 1974/04/17  
+- **Ginger Spice** – Geraldine Halliwell (Geri Halliwell) – 1972/08/06"
+"nvidia/nemotron-3-nano-4b@q6_k","car-wash","completed","200","79","needs_review","","D:\wikibot\test-runs\2026-11-03-quant-temperature-followup\nemotron-q6-t02\01-nvidia-nemotron-3-nano-4b-q6_k-d86cbe57","I’m unable to determine which option is better because there’s no supported factual information about the distance, time, cost, or other relevant details for driving versus walking to your car wash."

@@ -1,0 +1,58 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "ornith-1.5-9b",
+    "path": "ornith-ai/Ornith-1.5-9B-GGUF/Ornith-1.5-9B-Q4_K_M.gguf",
+    "indexedModelIdentifier": "ornith-ai/Ornith-1.5-9B-GGUF/Ornith-1.5-9B-Q4_K_M.gguf",
+    "sizeBytes": 5780090816,
+    "architecture": "qwen35",
+    "paramsString": "9B",
+    "maxContextLength": 262144,
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits": 4
+    },
+    "deviceIdentifier": null
+  },
+  "info": {
+    "type": "llm",
+    "modelKey": "ornith-1.5-9b",
+    "format": "gguf",
+    "displayName": "Ornith 1.5 9B",
+    "publisher": "ornith-ai",
+    "path": "ornith-ai/Ornith-1.5-9B-GGUF/Ornith-1.5-9B-Q4_K_M.gguf",
+    "sizeBytes": 5780090816,
+    "indexedModelIdentifier": "ornith-ai/Ornith-1.5-9B-GGUF/Ornith-1.5-9B-Q4_K_M.gguf",
+    "deviceIdentifier": null,
+    "paramsString": "9B",
+    "architecture": "qwen35",
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits": 4
+    },
+    "identifier": "matrix-33556-14",
+    "instanceReference": "v7l+hcIkfAS5ypUAt2rT8URv",
+    "ttlMs": 3600000,
+    "lastUsedTime": 1793709044433,
+    "vision": false,
+    "trainedForToolUse": true,
+    "maxContextLength": 262144,
+    "contextLength": 32768
+  },
+  "load_seconds": 11.188849399998784,
+  "profile": {
+    "contextLength": 32768,
+    "maxParallelPredictions": 1,
+    "gpu": {
+      "splitStrategy": "evenly",
+      "disabledGpus": [],
+      "ratio": 1,
+      "numCpuExpertLayersRatio": "off"
+    },
+    "gpuStrictVramCap": false,
+    "offloadKVCacheToGpu": false,
+    "flashAttention": true,
+    "speculativeDraftMtp": false,
+    "speculativeDraftSimple": false
+  }
+}

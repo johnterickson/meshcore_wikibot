@@ -1,0 +1,55 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Benchmark all downloaded models",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-File",
+				"${workspaceFolder}\\scripts\\benchmark-all-models.ps1"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Rerun two Qwen models after identity verification fix",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-File",
+				"${workspaceFolder}\\scripts\\benchmark-all-models.ps1",
+				"-TimeoutSeconds",
+				"1200",
+				"-Models",
+				"qwen/qwen3.6-35b-a3b@q4_k_m,qwen3.8-35b-a3b-distill",
+				"-OutputDirectory",
+				"${workspaceFolder}\\test-runs\\2026-11-03-qwen-identity-rerun"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Nemotron Q6 retry then Qwen4 zero-temperature sweep",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-File",
+				"${workspaceFolder}\\scripts\\benchmark-quant-temperature.ps1",
+				"-OutputDirectory",
+				"${workspaceFolder}\\test-runs\\2026-11-03-quant-temperature-followup"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}

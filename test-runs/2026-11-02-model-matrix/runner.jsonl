@@ -1,0 +1,276 @@
+{"utc":"2026-11-03T07:14:52.169Z","event":"matrix_started","model_count":27,"outputDirectory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix"}
+{"utc":"2026-11-03T07:14:52.179Z","event":"model_loading","model":"qwen3.8-4b-distill@q4_k_m","identifier":"matrix-33556-1"}
+{"utc":"2026-11-03T07:14:59.667Z","event":"model_loaded","model":"qwen3.8-4b-distill@q4_k_m","load_seconds":7.486942099999999}
+{"utc":"2026-11-03T07:14:59.668Z","event":"case_started","model":"qwen3.8-4b-distill@q4_k_m","case":"ha-control"}
+{"utc":"2026-11-03T07:15:05.514Z","event":"case_completed","model":"qwen3.8-4b-distill@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\01-qwen3.8-4b-distill-q4_k_m-fce7190e","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":6}
+{"utc":"2026-11-03T07:15:05.918Z","event":"case_started","model":"qwen3.8-4b-distill@q4_k_m","case":"mariners"}
+{"utc":"2026-11-03T07:22:47.889Z","event":"case_completed","model":"qwen3.8-4b-distill@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\01-qwen3.8-4b-distill-q4_k_m-fce7190e","case":"mariners","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":462}
+{"utc":"2026-11-03T07:22:48.279Z","event":"case_started","model":"qwen3.8-4b-distill@q4_k_m","case":"spice-girls"}
+{"utc":"2026-11-03T07:27:10.954Z","event":"case_completed","model":"qwen3.8-4b-distill@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\01-qwen3.8-4b-distill-q4_k_m-fce7190e","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":263}
+{"utc":"2026-11-03T07:27:11.309Z","event":"case_started","model":"qwen3.8-4b-distill@q4_k_m","case":"car-wash"}
+{"utc":"2026-11-03T07:29:14.530Z","event":"case_completed","model":"qwen3.8-4b-distill@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\01-qwen3.8-4b-distill-q4_k_m-fce7190e","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":123}
+{"utc":"2026-11-03T07:29:17.276Z","event":"model_loading","model":"nvidia/nemotron-3-nano-4b@q4_k_m","identifier":"matrix-33556-2"}
+{"utc":"2026-11-03T07:29:17.946Z","event":"model_alias_resolution","model":"nvidia/nemotron-3-nano-4b@q4_k_m","cli_key":"nvidia/nemotron-3-nano-4b","verification":"Exact model byte size must match before any benchmark"}
+{"utc":"2026-11-03T07:29:26.528Z","event":"model_loaded","model":"nvidia/nemotron-3-nano-4b@q4_k_m","load_seconds":9.250911399999982}
+{"utc":"2026-11-03T07:29:26.529Z","event":"case_started","model":"nvidia/nemotron-3-nano-4b@q4_k_m","case":"ha-control"}
+{"utc":"2026-11-03T07:29:33.601Z","event":"case_completed","model":"nvidia/nemotron-3-nano-4b@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\02-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":7}
+{"utc":"2026-11-03T07:29:33.986Z","event":"case_started","model":"nvidia/nemotron-3-nano-4b@q4_k_m","case":"mariners"}
+{"utc":"2026-11-03T07:33:59.344Z","event":"case_completed","model":"nvidia/nemotron-3-nano-4b@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\02-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d","case":"mariners","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":265}
+{"utc":"2026-11-03T07:33:59.760Z","event":"case_started","model":"nvidia/nemotron-3-nano-4b@q4_k_m","case":"spice-girls"}
+{"utc":"2026-11-03T07:44:40.052Z","event":"case_completed","model":"nvidia/nemotron-3-nano-4b@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\02-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":640}
+{"utc":"2026-11-03T07:44:40.415Z","event":"case_started","model":"nvidia/nemotron-3-nano-4b@q4_k_m","case":"car-wash"}
+{"utc":"2026-11-03T07:45:07.708Z","event":"case_completed","model":"nvidia/nemotron-3-nano-4b@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\02-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":27}
+{"utc":"2026-11-03T07:45:10.284Z","event":"model_loading","model":"spark-x2.6-4b","identifier":"matrix-33556-3"}
+{"utc":"2026-11-03T07:45:19.790Z","event":"model_loaded","model":"spark-x2.6-4b","load_seconds":9.503914699999848}
+{"utc":"2026-11-03T07:45:19.791Z","event":"case_started","model":"spark-x2.6-4b","case":"ha-control"}
+{"utc":"2026-11-03T07:45:23.458Z","event":"case_completed","model":"spark-x2.6-4b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\03-spark-x2.6-4b-dc6052a7","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":4}
+{"utc":"2026-11-03T07:45:23.778Z","event":"case_started","model":"spark-x2.6-4b","case":"mariners"}
+{"utc":"2026-11-03T07:52:55.339Z","event":"case_completed","model":"spark-x2.6-4b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\03-spark-x2.6-4b-dc6052a7","case":"mariners","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":451}
+{"utc":"2026-11-03T07:52:55.733Z","event":"case_started","model":"spark-x2.6-4b","case":"spice-girls"}
+{"utc":"2026-11-03T07:56:42.331Z","event":"case_completed","model":"spark-x2.6-4b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\03-spark-x2.6-4b-dc6052a7","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":226}
+{"utc":"2026-11-03T07:56:42.765Z","event":"case_started","model":"spark-x2.6-4b","case":"car-wash"}
+{"utc":"2026-11-03T07:57:13.270Z","event":"case_completed","model":"spark-x2.6-4b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\03-spark-x2.6-4b-dc6052a7","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":30}
+{"utc":"2026-11-03T07:57:15.844Z","event":"model_loading","model":"qwen3.8-4b-distill@q6_k","identifier":"matrix-33556-4"}
+{"utc":"2026-11-03T07:57:26.957Z","event":"model_loaded","model":"qwen3.8-4b-distill@q6_k","load_seconds":11.110618699999991}
+{"utc":"2026-11-03T07:57:26.958Z","event":"case_started","model":"qwen3.8-4b-distill@q6_k","case":"ha-control"}
+{"utc":"2026-11-03T07:57:33.234Z","event":"case_completed","model":"qwen3.8-4b-distill@q6_k","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\04-qwen3.8-4b-distill-q6_k-458935e9","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":6}
+{"utc":"2026-11-03T07:57:33.606Z","event":"case_started","model":"qwen3.8-4b-distill@q6_k","case":"mariners"}
+{"utc":"2026-11-03T08:07:52.883Z","event":"case_completed","model":"qwen3.8-4b-distill@q6_k","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\04-qwen3.8-4b-distill-q6_k-458935e9","case":"mariners","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":619}
+{"utc":"2026-11-03T08:07:53.198Z","event":"case_started","model":"qwen3.8-4b-distill@q6_k","case":"spice-girls"}
+{"utc":"2026-11-03T08:11:31.445Z","event":"case_completed","model":"qwen3.8-4b-distill@q6_k","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\04-qwen3.8-4b-distill-q6_k-458935e9","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":218}
+{"utc":"2026-11-03T08:11:31.909Z","event":"case_started","model":"qwen3.8-4b-distill@q6_k","case":"car-wash"}
+{"utc":"2026-11-03T08:13:12.351Z","event":"case_completed","model":"qwen3.8-4b-distill@q6_k","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\04-qwen3.8-4b-distill-q6_k-458935e9","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":100}
+{"utc":"2026-11-03T08:13:15.464Z","event":"model_loading","model":"nvidia/nemotron-3-nano-4b@q6_k","identifier":"matrix-33556-5"}
+{"utc":"2026-11-03T08:13:16.137Z","event":"model_alias_resolution","model":"nvidia/nemotron-3-nano-4b@q6_k","cli_key":"nvidia/nemotron-3-nano-4b","verification":"Exact model byte size must match before any benchmark"}
+{"utc":"2026-11-03T08:13:23.600Z","event":"model_load_failed","model":"nvidia/nemotron-3-nano-4b@q6_k","error":"CLI resolved nvidia/nemotron-3-nano-4b@q6_k to a different quantization (2837173509 bytes, expected 3933769989); no benchmarks were run on the substitute"}
+{"utc":"2026-11-03T08:13:25.147Z","event":"model_loading","model":"nvidia/nemotron-3-nano-4b@q8_0","identifier":"matrix-33556-6"}
+{"utc":"2026-11-03T08:13:25.829Z","event":"model_alias_resolution","model":"nvidia/nemotron-3-nano-4b@q8_0","cli_key":"nvidia/nemotron-3-nano-4b","verification":"Exact model byte size must match before any benchmark"}
+{"utc":"2026-11-03T08:13:32.641Z","event":"model_load_failed","model":"nvidia/nemotron-3-nano-4b@q8_0","error":"CLI resolved nvidia/nemotron-3-nano-4b@q8_0 to a different quantization (2837173509 bytes, expected 4233778565); no benchmarks were run on the substitute"}
+{"utc":"2026-11-03T08:13:34.615Z","event":"model_loading","model":"qwen3.8-4b-distill@q8_0","identifier":"matrix-33556-7"}
+{"utc":"2026-11-03T08:13:48.624Z","event":"model_loaded","model":"qwen3.8-4b-distill@q8_0","load_seconds":14.008244599999859}
+{"utc":"2026-11-03T08:13:48.625Z","event":"case_started","model":"qwen3.8-4b-distill@q8_0","case":"ha-control"}
+{"utc":"2026-11-03T08:14:01.297Z","event":"case_completed","model":"qwen3.8-4b-distill@q8_0","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\07-qwen3.8-4b-distill-q8_0-f1eb5c67","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":12}
+{"utc":"2026-11-03T08:14:01.677Z","event":"case_started","model":"qwen3.8-4b-distill@q8_0","case":"mariners"}
+{"utc":"2026-11-03T08:34:01.925Z","event":"case_completed","model":"qwen3.8-4b-distill@q8_0","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\07-qwen3.8-4b-distill-q8_0-f1eb5c67","case":"mariners","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-03T08:34:04.534Z","event":"model_loading","model":"qwen3.8-4b-distill@q8_0","identifier":"matrix-33556-7"}
+{"utc":"2026-11-03T08:34:14.383Z","event":"model_loaded","model":"qwen3.8-4b-distill@q8_0","load_seconds":9.790288699999453}
+{"utc":"2026-11-03T08:34:14.384Z","event":"case_started","model":"qwen3.8-4b-distill@q8_0","case":"spice-girls"}
+{"utc":"2026-11-03T08:46:03.816Z","event":"case_completed","model":"qwen3.8-4b-distill@q8_0","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\07-qwen3.8-4b-distill-q8_0-f1eb5c67","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":709}
+{"utc":"2026-11-03T08:46:04.246Z","event":"case_started","model":"qwen3.8-4b-distill@q8_0","case":"car-wash"}
+{"utc":"2026-11-03T08:52:34.845Z","event":"case_completed","model":"qwen3.8-4b-distill@q8_0","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\07-qwen3.8-4b-distill-q8_0-f1eb5c67","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":390}
+{"utc":"2026-11-03T08:52:37.449Z","event":"model_loading","model":"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","identifier":"matrix-33556-8"}
+{"utc":"2026-11-03T08:52:51.319Z","event":"model_loaded","model":"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","load_seconds":13.869311800000258}
+{"utc":"2026-11-03T08:52:51.320Z","event":"case_started","model":"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","case":"ha-control"}
+{"utc":"2026-11-03T08:52:51.394Z","event":"case_completed","model":"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\08-lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max-d9ec6fd2","case":"ha-control","execution_status":"http_or_model_error","grade":"not_run","http_status":400,"wall_seconds":0,"error":"{\"error\":\"Engine protocol predict request returned 400: {\\\"error\\\":{\\\"code\\\":400,\\\"message\\\":\\\"Failed to initialize samplers: failed to parse grammar\\\",\\\"type\\\":\\\"invalid_request_error\\\"}}\"}"}
+{"utc":"2026-11-03T08:52:53.701Z","event":"model_loading","model":"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","identifier":"matrix-33556-8"}
+{"utc":"2026-11-03T08:53:04.147Z","event":"model_loaded","model":"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","load_seconds":10.445222099999897}
+{"utc":"2026-11-03T08:53:04.148Z","event":"case_started","model":"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","case":"mariners"}
+{"utc":"2026-11-03T08:53:04.655Z","event":"case_completed","model":"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\08-lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max-d9ec6fd2","case":"mariners","execution_status":"http_or_model_error","grade":"not_run","http_status":503,"wall_seconds":0,"error":"Research was interrupted before completion. Please try again; the service is still running."}
+{"utc":"2026-11-03T08:53:06.949Z","event":"model_loading","model":"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","identifier":"matrix-33556-8"}
+{"utc":"2026-11-03T08:53:16.790Z","event":"model_loaded","model":"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","load_seconds":9.840128599999472}
+{"utc":"2026-11-03T08:53:16.790Z","event":"case_started","model":"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","case":"spice-girls"}
+{"utc":"2026-11-03T08:53:16.887Z","event":"case_completed","model":"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\08-lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max-d9ec6fd2","case":"spice-girls","execution_status":"http_or_model_error","grade":"not_run","http_status":503,"wall_seconds":0,"error":"Research was interrupted before completion. Please try again; the service is still running."}
+{"utc":"2026-11-03T08:53:19.076Z","event":"model_loading","model":"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","identifier":"matrix-33556-8"}
+{"utc":"2026-11-03T08:53:28.862Z","event":"model_loaded","model":"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","load_seconds":9.785065499999561}
+{"utc":"2026-11-03T08:53:28.863Z","event":"case_started","model":"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","case":"car-wash"}
+{"utc":"2026-11-03T08:53:28.960Z","event":"case_completed","model":"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\08-lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max-d9ec6fd2","case":"car-wash","execution_status":"http_or_model_error","grade":"not_run","http_status":503,"wall_seconds":0,"error":"Research was interrupted before completion. Please try again; the service is still running."}
+{"utc":"2026-11-03T08:53:31.417Z","event":"model_loading","model":"qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp","identifier":"matrix-33556-9"}
+{"utc":"2026-11-03T08:53:47.480Z","event":"model_loaded","model":"qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp","load_seconds":16.061888799999842}
+{"utc":"2026-11-03T08:53:47.481Z","event":"case_started","model":"qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp","case":"ha-control"}
+{"utc":"2026-11-03T08:54:04.085Z","event":"case_completed","model":"qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\09-qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-86d98b35","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":16}
+{"utc":"2026-11-03T08:54:04.506Z","event":"case_started","model":"qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp","case":"mariners"}
+{"utc":"2026-11-03T09:14:04.538Z","event":"case_completed","model":"qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\09-qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-86d98b35","case":"mariners","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-03T09:14:07.878Z","event":"model_loading","model":"qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp","identifier":"matrix-33556-9"}
+{"utc":"2026-11-03T09:14:18.780Z","event":"model_loaded","model":"qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp","load_seconds":10.900931100000628}
+{"utc":"2026-11-03T09:14:18.781Z","event":"case_started","model":"qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp","case":"spice-girls"}
+{"utc":"2026-11-03T09:25:27.104Z","event":"case_completed","model":"qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\09-qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-86d98b35","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":668}
+{"utc":"2026-11-03T09:25:28.046Z","event":"case_started","model":"qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp","case":"car-wash"}
+{"utc":"2026-11-03T09:45:28.312Z","event":"case_completed","model":"qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\09-qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-86d98b35","case":"car-wash","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-03T09:45:31.962Z","event":"model_loading","model":"nvidia-nemotron-3.5-bolt-e4b","identifier":"matrix-33556-10"}
+{"utc":"2026-11-03T09:45:46.380Z","event":"model_loaded","model":"nvidia-nemotron-3.5-bolt-e4b","load_seconds":14.417023299999535}
+{"utc":"2026-11-03T09:45:46.382Z","event":"case_started","model":"nvidia-nemotron-3.5-bolt-e4b","case":"ha-control"}
+{"utc":"2026-11-03T09:45:50.897Z","event":"case_completed","model":"nvidia-nemotron-3.5-bolt-e4b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\10-nvidia-nemotron-3.5-bolt-e4b-8b30b8da","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":4}
+{"utc":"2026-11-03T09:45:51.234Z","event":"case_started","model":"nvidia-nemotron-3.5-bolt-e4b","case":"mariners"}
+{"utc":"2026-11-03T10:05:51.484Z","event":"case_completed","model":"nvidia-nemotron-3.5-bolt-e4b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\10-nvidia-nemotron-3.5-bolt-e4b-8b30b8da","case":"mariners","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-03T10:05:54.050Z","event":"model_loading","model":"nvidia-nemotron-3.5-bolt-e4b","identifier":"matrix-33556-10"}
+{"utc":"2026-11-03T10:06:06.789Z","event":"model_loaded","model":"nvidia-nemotron-3.5-bolt-e4b","load_seconds":12.50294270000048}
+{"utc":"2026-11-03T10:06:06.790Z","event":"case_started","model":"nvidia-nemotron-3.5-bolt-e4b","case":"spice-girls"}
+{"utc":"2026-11-03T10:13:36.838Z","event":"case_completed","model":"nvidia-nemotron-3.5-bolt-e4b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\10-nvidia-nemotron-3.5-bolt-e4b-8b30b8da","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":450}
+{"utc":"2026-11-03T10:13:37.206Z","event":"case_started","model":"nvidia-nemotron-3.5-bolt-e4b","case":"car-wash"}
+{"utc":"2026-11-03T10:13:51.516Z","event":"case_completed","model":"nvidia-nemotron-3.5-bolt-e4b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\10-nvidia-nemotron-3.5-bolt-e4b-8b30b8da","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":14}
+{"utc":"2026-11-03T10:13:54.011Z","event":"model_loading","model":"granite-4.2-8b","identifier":"matrix-33556-11"}
+{"utc":"2026-11-03T10:14:10.865Z","event":"model_loaded","model":"granite-4.2-8b","load_seconds":16.852629499999807}
+{"utc":"2026-11-03T10:14:10.866Z","event":"case_started","model":"granite-4.2-8b","case":"ha-control"}
+{"utc":"2026-11-03T10:14:36.974Z","event":"case_completed","model":"granite-4.2-8b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\11-granite-4.2-8b-d7c8e458","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":26}
+{"utc":"2026-11-03T10:14:37.323Z","event":"case_started","model":"granite-4.2-8b","case":"mariners"}
+{"utc":"2026-11-03T10:34:37.570Z","event":"case_completed","model":"granite-4.2-8b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\11-granite-4.2-8b-d7c8e458","case":"mariners","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-03T10:34:40.862Z","event":"model_loading","model":"granite-4.2-8b","identifier":"matrix-33556-11"}
+{"utc":"2026-11-03T10:34:54.353Z","event":"model_loaded","model":"granite-4.2-8b","load_seconds":13.4897938000001}
+{"utc":"2026-11-03T10:34:54.354Z","event":"case_started","model":"granite-4.2-8b","case":"spice-girls"}
+{"utc":"2026-11-03T10:42:53.641Z","event":"case_completed","model":"granite-4.2-8b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\11-granite-4.2-8b-d7c8e458","case":"spice-girls","execution_status":"http_or_model_error","grade":"not_run","http_status":503,"wall_seconds":479,"error":"Research was interrupted before completion. Please try again; the service is still running."}
+{"utc":"2026-11-03T10:42:56.789Z","event":"model_loading","model":"granite-4.2-8b","identifier":"matrix-33556-11"}
+{"utc":"2026-11-03T10:43:10.007Z","event":"model_loaded","model":"granite-4.2-8b","load_seconds":13.217321200000121}
+{"utc":"2026-11-03T10:43:10.008Z","event":"case_started","model":"granite-4.2-8b","case":"car-wash"}
+{"utc":"2026-11-03T10:45:18.846Z","event":"case_completed","model":"granite-4.2-8b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\11-granite-4.2-8b-d7c8e458","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":129}
+{"utc":"2026-11-03T10:45:21.917Z","event":"model_loading","model":"qwen/qwen3.5-9b@q4_k_m","identifier":"matrix-33556-12"}
+{"utc":"2026-11-03T10:45:22.587Z","event":"model_alias_resolution","model":"qwen/qwen3.5-9b@q4_k_m","cli_key":"qwen/qwen3.5-9b","verification":"Exact model byte size must match before any benchmark"}
+{"utc":"2026-11-03T10:45:39.840Z","event":"model_loaded","model":"qwen/qwen3.5-9b@q4_k_m","load_seconds":17.92265150000155}
+{"utc":"2026-11-03T10:45:39.841Z","event":"case_started","model":"qwen/qwen3.5-9b@q4_k_m","case":"ha-control"}
+{"utc":"2026-11-03T10:45:58.302Z","event":"case_completed","model":"qwen/qwen3.5-9b@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\12-qwen-qwen3.5-9b-q4_k_m-1f304d77","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":18}
+{"utc":"2026-11-03T10:45:58.672Z","event":"case_started","model":"qwen/qwen3.5-9b@q4_k_m","case":"mariners"}
+{"utc":"2026-11-03T11:05:58.913Z","event":"case_completed","model":"qwen/qwen3.5-9b@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\12-qwen-qwen3.5-9b-q4_k_m-1f304d77","case":"mariners","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-03T11:06:03.282Z","event":"model_loading","model":"qwen/qwen3.5-9b@q4_k_m","identifier":"matrix-33556-12"}
+{"utc":"2026-11-03T11:06:04.070Z","event":"model_alias_resolution","model":"qwen/qwen3.5-9b@q4_k_m","cli_key":"qwen/qwen3.5-9b","verification":"Exact model byte size must match before any benchmark"}
+{"utc":"2026-11-03T11:06:16.198Z","event":"model_loaded","model":"qwen/qwen3.5-9b@q4_k_m","load_seconds":12.915505099998787}
+{"utc":"2026-11-03T11:06:16.199Z","event":"case_started","model":"qwen/qwen3.5-9b@q4_k_m","case":"spice-girls"}
+{"utc":"2026-11-03T11:20:23.186Z","event":"case_completed","model":"qwen/qwen3.5-9b@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\12-qwen-qwen3.5-9b-q4_k_m-1f304d77","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":847}
+{"utc":"2026-11-03T11:20:24.224Z","event":"case_started","model":"qwen/qwen3.5-9b@q4_k_m","case":"car-wash"}
+{"utc":"2026-11-03T11:21:43.707Z","event":"case_completed","model":"qwen/qwen3.5-9b@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\12-qwen-qwen3.5-9b-q4_k_m-1f304d77","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":79}
+{"utc":"2026-11-03T11:21:46.790Z","event":"model_loading","model":"qwen3.8-9b-distill","identifier":"matrix-33556-13"}
+{"utc":"2026-11-03T11:22:02.298Z","event":"model_loaded","model":"qwen3.8-9b-distill","load_seconds":15.506685800001025}
+{"utc":"2026-11-03T11:22:02.300Z","event":"case_started","model":"qwen3.8-9b-distill","case":"ha-control"}
+{"utc":"2026-11-03T11:22:21.111Z","event":"case_completed","model":"qwen3.8-9b-distill","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\13-qwen3.8-9b-distill-aa52e32d","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":19}
+{"utc":"2026-11-03T11:22:21.463Z","event":"case_started","model":"qwen3.8-9b-distill","case":"mariners"}
+{"utc":"2026-11-03T11:42:21.945Z","event":"case_completed","model":"qwen3.8-9b-distill","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\13-qwen3.8-9b-distill-aa52e32d","case":"mariners","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-03T11:42:25.694Z","event":"model_loading","model":"qwen3.8-9b-distill","identifier":"matrix-33556-13"}
+{"utc":"2026-11-03T11:42:38.419Z","event":"model_loaded","model":"qwen3.8-9b-distill","load_seconds":12.724550099998712}
+{"utc":"2026-11-03T11:42:38.420Z","event":"case_started","model":"qwen3.8-9b-distill","case":"spice-girls"}
+{"utc":"2026-11-03T11:53:09.605Z","event":"case_completed","model":"qwen3.8-9b-distill","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\13-qwen3.8-9b-distill-aa52e32d","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":631}
+{"utc":"2026-11-03T11:53:10.463Z","event":"case_started","model":"qwen3.8-9b-distill","case":"car-wash"}
+{"utc":"2026-11-03T12:09:53.676Z","event":"case_completed","model":"qwen3.8-9b-distill","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\13-qwen3.8-9b-distill-aa52e32d","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":1003}
+{"utc":"2026-11-03T12:09:57.099Z","event":"model_loading","model":"ornith-1.5-9b","identifier":"matrix-33556-14"}
+{"utc":"2026-11-03T12:10:12.117Z","event":"model_loaded","model":"ornith-1.5-9b","load_seconds":15.017184800002724}
+{"utc":"2026-11-03T12:10:12.118Z","event":"case_started","model":"ornith-1.5-9b","case":"ha-control"}
+{"utc":"2026-11-03T12:10:29.144Z","event":"case_completed","model":"ornith-1.5-9b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\14-ornith-1.5-9b-a5e301e8","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":17}
+{"utc":"2026-11-03T12:10:29.586Z","event":"case_started","model":"ornith-1.5-9b","case":"mariners"}
+{"utc":"2026-11-03T12:30:29.835Z","event":"case_completed","model":"ornith-1.5-9b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\14-ornith-1.5-9b-a5e301e8","case":"mariners","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-03T12:30:33.373Z","event":"model_loading","model":"ornith-1.5-9b","identifier":"matrix-33556-14"}
+{"utc":"2026-11-03T12:30:44.573Z","event":"model_loaded","model":"ornith-1.5-9b","load_seconds":11.198440999999642}
+{"utc":"2026-11-03T12:30:44.574Z","event":"case_started","model":"ornith-1.5-9b","case":"spice-girls"}
+{"utc":"2026-11-03T12:42:23.073Z","event":"case_completed","model":"ornith-1.5-9b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\14-ornith-1.5-9b-a5e301e8","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":698}
+{"utc":"2026-11-03T12:42:24.081Z","event":"case_started","model":"ornith-1.5-9b","case":"car-wash"}
+{"utc":"2026-11-03T12:44:21.659Z","event":"case_completed","model":"ornith-1.5-9b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\14-ornith-1.5-9b-a5e301e8","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":118}
+{"utc":"2026-11-03T12:44:24.377Z","event":"model_loading","model":"ternary-bonsai-2-27b","identifier":"matrix-33556-15"}
+{"utc":"2026-11-03T12:44:26.787Z","event":"model_load_failed","model":"ternary-bonsai-2-27b","error":"Command failed: lms.exe load ternary-bonsai-2-27b --identifier matrix-33556-15 --context-length 32768 --parallel 1 --gpu max --ttl 3600 -y --no-speculative-draft-mtp\nError: Failed to load model. \n\n\n   (X) CAUSE  \n\nerror loading model: llama_model_loader: failed to load model from D:\\.lmstudio\\prism-ml\\Ternary-Bonsai-2-27B-gguf\\Ternary-Bonsai-2-27B-PTQ1_0.gguf\n"}
+{"utc":"2026-11-03T12:44:26.804Z","event":"model_loading","model":"openai/gpt-oss-20b@mxfp4","identifier":"matrix-33556-16"}
+{"utc":"2026-11-03T12:44:27.555Z","event":"model_alias_resolution","model":"openai/gpt-oss-20b@mxfp4","cli_key":"openai/gpt-oss-20b","verification":"Exact model byte size must match before any benchmark"}
+{"utc":"2026-11-03T12:45:04.700Z","event":"model_loaded","model":"openai/gpt-oss-20b@mxfp4","load_seconds":37.894949900001286}
+{"utc":"2026-11-03T12:45:04.701Z","event":"case_started","model":"openai/gpt-oss-20b@mxfp4","case":"ha-control"}
+{"utc":"2026-11-03T12:45:15.106Z","event":"case_completed","model":"openai/gpt-oss-20b@mxfp4","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\16-openai-gpt-oss-20b-mxfp4-fcd2e847","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":10}
+{"utc":"2026-11-03T12:45:15.463Z","event":"case_started","model":"openai/gpt-oss-20b@mxfp4","case":"mariners"}
+{"utc":"2026-11-03T12:49:15.710Z","event":"case_completed","model":"openai/gpt-oss-20b@mxfp4","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\16-openai-gpt-oss-20b-mxfp4-fcd2e847","case":"mariners","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":240}
+{"utc":"2026-11-03T12:49:16.143Z","event":"case_started","model":"openai/gpt-oss-20b@mxfp4","case":"spice-girls"}
+{"utc":"2026-11-03T12:56:04.374Z","event":"case_completed","model":"openai/gpt-oss-20b@mxfp4","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\16-openai-gpt-oss-20b-mxfp4-fcd2e847","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":408}
+{"utc":"2026-11-03T12:56:04.719Z","event":"case_started","model":"openai/gpt-oss-20b@mxfp4","case":"car-wash"}
+{"utc":"2026-11-03T12:56:25.479Z","event":"case_completed","model":"openai/gpt-oss-20b@mxfp4","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\16-openai-gpt-oss-20b-mxfp4-fcd2e847","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":21}
+{"utc":"2026-11-03T12:56:30.600Z","event":"model_loading","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs","identifier":"matrix-33556-17"}
+{"utc":"2026-11-03T12:57:11.525Z","event":"model_loaded","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs","load_seconds":40.92348090000078}
+{"utc":"2026-11-03T12:57:11.526Z","event":"case_started","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs","case":"ha-control"}
+{"utc":"2026-11-03T12:57:30.240Z","event":"case_completed","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\17-lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix-iq4_xs-3b72b352","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":18}
+{"utc":"2026-11-03T12:57:30.984Z","event":"case_started","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs","case":"mariners"}
+{"utc":"2026-11-03T13:17:31.255Z","event":"case_completed","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\17-lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix-iq4_xs-3b72b352","case":"mariners","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-03T13:17:36.039Z","event":"model_loading","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs","identifier":"matrix-33556-17"}
+{"utc":"2026-11-03T13:17:59.708Z","event":"model_loaded","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs","load_seconds":23.66711969999969}
+{"utc":"2026-11-03T13:17:59.708Z","event":"case_started","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs","case":"spice-girls"}
+{"utc":"2026-11-03T13:26:17.931Z","event":"case_completed","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\17-lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix-iq4_xs-3b72b352","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":498}
+{"utc":"2026-11-03T13:26:18.307Z","event":"case_started","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs","case":"car-wash"}
+{"utc":"2026-11-03T13:32:57.782Z","event":"case_completed","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\17-lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix-iq4_xs-3b72b352","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":399}
+{"utc":"2026-11-03T13:33:02.990Z","event":"model_loading","model":"qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1","identifier":"matrix-33556-18"}
+{"utc":"2026-11-03T13:34:01.812Z","event":"model_loaded","model":"qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1","load_seconds":58.817914299998435}
+{"utc":"2026-11-03T13:34:01.813Z","event":"case_started","model":"qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1","case":"ha-control"}
+{"utc":"2026-11-03T13:34:25.187Z","event":"case_completed","model":"qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\18-qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1-2f98d172","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":23}
+{"utc":"2026-11-03T13:34:25.537Z","event":"case_started","model":"qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1","case":"mariners"}
+{"utc":"2026-11-03T13:42:05.806Z","event":"case_completed","model":"qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\18-qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1-2f98d172","case":"mariners","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":460}
+{"utc":"2026-11-03T13:42:06.714Z","event":"case_started","model":"qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1","case":"spice-girls"}
+{"utc":"2026-11-03T13:56:11.833Z","event":"case_completed","model":"qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\18-qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1-2f98d172","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":845}
+{"utc":"2026-11-03T13:56:12.855Z","event":"case_started","model":"qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1","case":"car-wash"}
+{"utc":"2026-11-03T13:56:59.051Z","event":"case_completed","model":"qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\18-qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1-2f98d172","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":46}
+{"utc":"2026-11-03T13:57:05.656Z","event":"model_loading","model":"google/gemma-4-26b-a4b-qat@q4_0","identifier":"matrix-33556-19"}
+{"utc":"2026-11-03T13:57:06.352Z","event":"model_alias_resolution","model":"google/gemma-4-26b-a4b-qat@q4_0","cli_key":"google/gemma-4-26b-a4b-qat","verification":"Exact model byte size must match before any benchmark"}
+{"utc":"2026-11-03T13:58:01.057Z","event":"model_loaded","model":"google/gemma-4-26b-a4b-qat@q4_0","load_seconds":55.39941600000113}
+{"utc":"2026-11-03T13:58:01.058Z","event":"case_started","model":"google/gemma-4-26b-a4b-qat@q4_0","case":"ha-control"}
+{"utc":"2026-11-03T13:58:23.932Z","event":"case_completed","model":"google/gemma-4-26b-a4b-qat@q4_0","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\19-google-gemma-4-26b-a4b-qat-q4_0-b9272e5d","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":23}
+{"utc":"2026-11-03T13:58:24.313Z","event":"case_started","model":"google/gemma-4-26b-a4b-qat@q4_0","case":"mariners"}
+{"utc":"2026-11-03T14:18:24.555Z","event":"case_completed","model":"google/gemma-4-26b-a4b-qat@q4_0","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\19-google-gemma-4-26b-a4b-qat-q4_0-b9272e5d","case":"mariners","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-03T14:18:33.568Z","event":"model_loading","model":"google/gemma-4-26b-a4b-qat@q4_0","identifier":"matrix-33556-19"}
+{"utc":"2026-11-03T14:18:34.242Z","event":"model_alias_resolution","model":"google/gemma-4-26b-a4b-qat@q4_0","cli_key":"google/gemma-4-26b-a4b-qat","verification":"Exact model byte size must match before any benchmark"}
+{"utc":"2026-11-03T14:19:08.780Z","event":"model_loaded","model":"google/gemma-4-26b-a4b-qat@q4_0","load_seconds":35.210753800000994}
+{"utc":"2026-11-03T14:19:08.781Z","event":"case_started","model":"google/gemma-4-26b-a4b-qat@q4_0","case":"spice-girls"}
+{"utc":"2026-11-03T14:39:09.055Z","event":"case_completed","model":"google/gemma-4-26b-a4b-qat@q4_0","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\19-google-gemma-4-26b-a4b-qat-q4_0-b9272e5d","case":"spice-girls","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-03T14:39:16.075Z","event":"model_loading","model":"google/gemma-4-26b-a4b-qat@q4_0","identifier":"matrix-33556-19"}
+{"utc":"2026-11-03T14:39:16.800Z","event":"model_alias_resolution","model":"google/gemma-4-26b-a4b-qat@q4_0","cli_key":"google/gemma-4-26b-a4b-qat","verification":"Exact model byte size must match before any benchmark"}
+{"utc":"2026-11-03T14:39:50.264Z","event":"model_loaded","model":"google/gemma-4-26b-a4b-qat@q4_0","load_seconds":34.18715190000087}
+{"utc":"2026-11-03T14:39:50.265Z","event":"case_started","model":"google/gemma-4-26b-a4b-qat@q4_0","case":"car-wash"}
+{"utc":"2026-11-03T14:42:29.895Z","event":"case_completed","model":"google/gemma-4-26b-a4b-qat@q4_0","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\19-google-gemma-4-26b-a4b-qat-q4_0-b9272e5d","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":160}
+{"utc":"2026-11-03T14:42:36.748Z","event":"model_loading","model":"qwen/qwen3.8-27b@q4_k_m","identifier":"matrix-33556-20"}
+{"utc":"2026-11-03T14:42:37.434Z","event":"model_alias_resolution","model":"qwen/qwen3.8-27b@q4_k_m","cli_key":"qwen/qwen3.8-27b","verification":"Exact model byte size must match before any benchmark"}
+{"utc":"2026-11-03T14:43:23.932Z","event":"model_loaded","model":"qwen/qwen3.8-27b@q4_k_m","load_seconds":47.182422699999066}
+{"utc":"2026-11-03T14:43:23.934Z","event":"case_started","model":"qwen/qwen3.8-27b@q4_k_m","case":"ha-control"}
+{"utc":"2026-11-03T14:45:09.440Z","event":"case_completed","model":"qwen/qwen3.8-27b@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\20-qwen-qwen3.8-27b-q4_k_m-4d1e366b","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":105}
+{"utc":"2026-11-03T14:45:10.332Z","event":"case_started","model":"qwen/qwen3.8-27b@q4_k_m","case":"mariners"}
+{"utc":"2026-11-03T15:05:10.811Z","event":"case_completed","model":"qwen/qwen3.8-27b@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\20-qwen-qwen3.8-27b-q4_k_m-4d1e366b","case":"mariners","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-03T15:05:18.734Z","event":"model_loading","model":"qwen/qwen3.8-27b@q4_k_m","identifier":"matrix-33556-20"}
+{"utc":"2026-11-03T15:05:19.471Z","event":"model_alias_resolution","model":"qwen/qwen3.8-27b@q4_k_m","cli_key":"qwen/qwen3.8-27b","verification":"Exact model byte size must match before any benchmark"}
+{"utc":"2026-11-03T15:05:52.468Z","event":"model_loaded","model":"qwen/qwen3.8-27b@q4_k_m","load_seconds":33.73250959999859}
+{"utc":"2026-11-03T15:05:52.469Z","event":"case_started","model":"qwen/qwen3.8-27b@q4_k_m","case":"spice-girls"}
+{"utc":"2026-11-03T15:25:52.734Z","event":"case_completed","model":"qwen/qwen3.8-27b@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\20-qwen-qwen3.8-27b-q4_k_m-4d1e366b","case":"spice-girls","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-03T15:25:59.643Z","event":"model_loading","model":"qwen/qwen3.8-27b@q4_k_m","identifier":"matrix-33556-20"}
+{"utc":"2026-11-03T15:26:00.343Z","event":"model_alias_resolution","model":"qwen/qwen3.8-27b@q4_k_m","cli_key":"qwen/qwen3.8-27b","verification":"Exact model byte size must match before any benchmark"}
+{"utc":"2026-11-03T15:26:32.891Z","event":"model_loaded","model":"qwen/qwen3.8-27b@q4_k_m","load_seconds":33.246546999998394}
+{"utc":"2026-11-03T15:26:32.892Z","event":"case_started","model":"qwen/qwen3.8-27b@q4_k_m","case":"car-wash"}
+{"utc":"2026-11-03T15:33:05.404Z","event":"case_completed","model":"qwen/qwen3.8-27b@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\20-qwen-qwen3.8-27b-q4_k_m-4d1e366b","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":392}
+{"utc":"2026-11-03T15:33:12.613Z","event":"model_loading","model":"zai-org/glm-4.7-flash@q4_k_m","identifier":"matrix-33556-21"}
+{"utc":"2026-11-03T15:33:13.291Z","event":"model_alias_resolution","model":"zai-org/glm-4.7-flash@q4_k_m","cli_key":"zai-org/glm-4.7-flash","verification":"Exact model byte size must match before any benchmark"}
+{"utc":"2026-11-03T15:34:12.009Z","event":"model_loaded","model":"zai-org/glm-4.7-flash@q4_k_m","load_seconds":59.402569099999965}
+{"utc":"2026-11-03T15:34:12.010Z","event":"case_started","model":"zai-org/glm-4.7-flash@q4_k_m","case":"ha-control"}
+{"utc":"2026-11-03T15:34:34.057Z","event":"case_completed","model":"zai-org/glm-4.7-flash@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\21-zai-org-glm-4.7-flash-q4_k_m-4fadd510","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":22}
+{"utc":"2026-11-03T15:34:35.104Z","event":"case_started","model":"zai-org/glm-4.7-flash@q4_k_m","case":"mariners"}
+{"utc":"2026-11-03T15:54:35.353Z","event":"case_completed","model":"zai-org/glm-4.7-flash@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\21-zai-org-glm-4.7-flash-q4_k_m-4fadd510","case":"mariners","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-03T15:54:43.079Z","event":"model_loading","model":"zai-org/glm-4.7-flash@q4_k_m","identifier":"matrix-33556-21"}
+{"utc":"2026-11-03T15:54:43.869Z","event":"model_alias_resolution","model":"zai-org/glm-4.7-flash@q4_k_m","cli_key":"zai-org/glm-4.7-flash","verification":"Exact model byte size must match before any benchmark"}
+{"utc":"2026-11-03T15:55:19.976Z","event":"model_loaded","model":"zai-org/glm-4.7-flash@q4_k_m","load_seconds":36.89612710000202}
+{"utc":"2026-11-03T15:55:19.977Z","event":"case_started","model":"zai-org/glm-4.7-flash@q4_k_m","case":"spice-girls"}
+{"utc":"2026-11-03T16:12:43.126Z","event":"case_completed","model":"zai-org/glm-4.7-flash@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\21-zai-org-glm-4.7-flash-q4_k_m-4fadd510","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":1043}
+{"utc":"2026-11-03T16:12:43.981Z","event":"case_started","model":"zai-org/glm-4.7-flash@q4_k_m","case":"car-wash"}
+{"utc":"2026-11-03T16:13:57.870Z","event":"case_completed","model":"zai-org/glm-4.7-flash@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\21-zai-org-glm-4.7-flash-q4_k_m-4fadd510","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":74}
+{"utc":"2026-11-03T16:14:06.046Z","event":"model_loading","model":"qwen/qwen3-30b-a3b-2507@q4_k_m","identifier":"matrix-33556-22"}
+{"utc":"2026-11-03T16:14:06.776Z","event":"model_alias_resolution","model":"qwen/qwen3-30b-a3b-2507@q4_k_m","cli_key":"qwen/qwen3-30b-a3b-2507","verification":"Exact model byte size must match before any benchmark"}
+{"utc":"2026-11-03T16:15:08.548Z","event":"model_loaded","model":"qwen/qwen3-30b-a3b-2507@q4_k_m","load_seconds":62.49217299999669}
+{"utc":"2026-11-03T16:15:08.549Z","event":"case_started","model":"qwen/qwen3-30b-a3b-2507@q4_k_m","case":"ha-control"}
+{"utc":"2026-11-03T16:15:17.080Z","event":"case_completed","model":"qwen/qwen3-30b-a3b-2507@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\22-qwen-qwen3-30b-a3b-2507-q4_k_m-4ba9f3d6","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":9}
+{"utc":"2026-11-03T16:15:17.614Z","event":"case_started","model":"qwen/qwen3-30b-a3b-2507@q4_k_m","case":"mariners"}
+{"utc":"2026-11-03T16:18:47.274Z","event":"case_completed","model":"qwen/qwen3-30b-a3b-2507@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\22-qwen-qwen3-30b-a3b-2507-q4_k_m-4ba9f3d6","case":"mariners","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":210}
+{"utc":"2026-11-03T16:18:47.623Z","event":"case_started","model":"qwen/qwen3-30b-a3b-2507@q4_k_m","case":"spice-girls"}
+{"utc":"2026-11-03T16:25:34.869Z","event":"case_completed","model":"qwen/qwen3-30b-a3b-2507@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\22-qwen-qwen3-30b-a3b-2507-q4_k_m-4ba9f3d6","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":407}
+{"utc":"2026-11-03T16:25:35.453Z","event":"case_started","model":"qwen/qwen3-30b-a3b-2507@q4_k_m","case":"car-wash"}
+{"utc":"2026-11-03T16:26:11.716Z","event":"case_completed","model":"qwen/qwen3-30b-a3b-2507@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\22-qwen-qwen3-30b-a3b-2507-q4_k_m-4ba9f3d6","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":36}
+{"utc":"2026-11-03T16:26:19.139Z","event":"model_loading","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@q6_k","identifier":"matrix-33556-23"}
+{"utc":"2026-11-03T16:27:23.711Z","event":"model_loaded","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@q6_k","load_seconds":64.58086840000004}
+{"utc":"2026-11-03T16:27:23.712Z","event":"case_started","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@q6_k","case":"ha-control"}
+{"utc":"2026-11-03T16:27:50.289Z","event":"case_completed","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@q6_k","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\23-lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix-q6_k-d1cf2717","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":26}
+{"utc":"2026-11-03T16:27:50.920Z","event":"case_started","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@q6_k","case":"mariners"}
+{"utc":"2026-11-03T16:47:51.192Z","event":"case_completed","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@q6_k","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\23-lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix-q6_k-d1cf2717","case":"mariners","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-03T16:47:58.110Z","event":"model_loading","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@q6_k","identifier":"matrix-33556-23"}
+{"utc":"2026-11-03T16:48:34.123Z","event":"model_loaded","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@q6_k","load_seconds":36.011329499997196}
+{"utc":"2026-11-03T16:48:34.124Z","event":"case_started","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@q6_k","case":"spice-girls"}
+{"utc":"2026-11-03T17:00:11.545Z","event":"case_completed","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@q6_k","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\23-lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix-q6_k-d1cf2717","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":697}
+{"utc":"2026-11-03T17:00:12.049Z","event":"case_started","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@q6_k","case":"car-wash"}
+{"utc":"2026-11-03T17:15:20.856Z","event":"case_completed","model":"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@q6_k","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\23-lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix-q6_k-d1cf2717","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":908}
+{"utc":"2026-11-03T17:15:28.755Z","event":"model_loading","model":"qwen/qwen3.6-35b-a3b@q4_k_m","identifier":"matrix-33556-24"}
+{"utc":"2026-11-03T17:15:29.493Z","event":"model_alias_resolution","model":"qwen/qwen3.6-35b-a3b@q4_k_m","cli_key":"qwen/qwen3.6-35b-a3b","verification":"Exact model byte size must match before any benchmark"}
+{"utc":"2026-11-03T17:16:41.077Z","event":"model_load_failed","model":"qwen/qwen3.6-35b-a3b@q4_k_m","error":"CLI resolved qwen/qwen3.6-35b-a3b@q4_k_m to a different quantization (21166947156 bytes, expected 22069769172); no benchmarks were run on the substitute"}
+{"utc":"2026-11-03T17:16:49.157Z","event":"model_loading","model":"qwen3.8-35b-a3b-distill","identifier":"matrix-33556-25"}
+{"utc":"2026-11-03T17:17:58.221Z","event":"model_load_failed","model":"qwen3.8-35b-a3b-distill","error":"CLI resolved qwen3.8-35b-a3b-distill to a different quantization (21713462944 bytes, expected 22612746464); no benchmarks were run on the substitute"}
+{"utc":"2026-11-03T17:18:06.769Z","event":"model_loading","model":"nvidia-nemotron-3.5-lightning-30b-a3b","identifier":"matrix-33556-26"}
+{"utc":"2026-11-03T17:19:27.734Z","event":"model_loaded","model":"nvidia-nemotron-3.5-lightning-30b-a3b","load_seconds":80.95891880000383}
+{"utc":"2026-11-03T17:19:27.735Z","event":"case_started","model":"nvidia-nemotron-3.5-lightning-30b-a3b","case":"ha-control"}
+{"utc":"2026-11-03T17:19:48.717Z","event":"case_completed","model":"nvidia-nemotron-3.5-lightning-30b-a3b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\26-nvidia-nemotron-3.5-lightning-30b-a3b-7a7919c9","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":21}
+{"utc":"2026-11-03T17:19:49.516Z","event":"case_started","model":"nvidia-nemotron-3.5-lightning-30b-a3b","case":"mariners"}
+{"utc":"2026-11-03T17:27:01.064Z","event":"case_completed","model":"nvidia-nemotron-3.5-lightning-30b-a3b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\26-nvidia-nemotron-3.5-lightning-30b-a3b-7a7919c9","case":"mariners","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":431}
+{"utc":"2026-11-03T17:27:01.612Z","event":"case_started","model":"nvidia-nemotron-3.5-lightning-30b-a3b","case":"spice-girls"}
+{"utc":"2026-11-03T17:42:34.209Z","event":"case_completed","model":"nvidia-nemotron-3.5-lightning-30b-a3b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\26-nvidia-nemotron-3.5-lightning-30b-a3b-7a7919c9","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":933}
+{"utc":"2026-11-03T17:42:34.884Z","event":"case_started","model":"nvidia-nemotron-3.5-lightning-30b-a3b","case":"car-wash"}
+{"utc":"2026-11-03T17:57:44.705Z","event":"case_completed","model":"nvidia-nemotron-3.5-lightning-30b-a3b","directory":"D:\\wikibot\\test-runs\\2026-11-02-model-matrix\\26-nvidia-nemotron-3.5-lightning-30b-a3b-7a7919c9","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":910}
+{"utc":"2026-11-03T17:57:54.670Z","event":"model_loading","model":"qwen3.8-flash-next-99b-a5b-niwaki","identifier":"matrix-33556-27"}
+{"utc":"2026-11-03T17:57:59.137Z","event":"model_load_failed","model":"qwen3.8-flash-next-99b-a5b-niwaki","error":"Command failed: lms.exe load qwen3.8-flash-next-99b-a5b-niwaki --identifier matrix-33556-27 --context-length 32768 --parallel 1 --gpu max --ttl 3600 -y --no-speculative-draft-mtp\nError: Failed to load model. \n\n\n   (X) CAUSE  \n\nerror loading model: per_layer_token_embd.weight has 40000192 rows, too few for the PLE head ranges (320001446)\n"}
+{"utc":"2026-11-03T17:57:59.160Z","event":"matrix_finished","state":"completed_with_errors","restored_models":[]}

@@ -1,0 +1,38 @@
+{"utc":"2026-11-03T21:38:00.355Z","event":"matrix_started","model_count":3,"outputDirectory":"D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00"}
+{"utc":"2026-11-03T21:38:00.367Z","event":"model_loading","model":"qwen3.8-4b-distill@q4_k_m","identifier":"matrix-24992-1"}
+{"utc":"2026-11-03T21:38:09.290Z","event":"model_loaded","model":"qwen3.8-4b-distill@q4_k_m","load_seconds":8.922501700000002}
+{"utc":"2026-11-03T21:38:09.292Z","event":"case_started","model":"qwen3.8-4b-distill@q4_k_m","case":"ha-control"}
+{"utc":"2026-11-03T21:38:15.584Z","event":"case_completed","model":"qwen3.8-4b-distill@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\01-qwen3.8-4b-distill-q4_k_m-fce7190e","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":6}
+{"utc":"2026-11-03T21:38:15.979Z","event":"case_started","model":"qwen3.8-4b-distill@q4_k_m","case":"mariners"}
+{"utc":"2026-11-03T21:47:00.992Z","event":"case_completed","model":"qwen3.8-4b-distill@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\01-qwen3.8-4b-distill-q4_k_m-fce7190e","case":"mariners","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":525}
+{"utc":"2026-11-03T21:47:01.387Z","event":"case_started","model":"qwen3.8-4b-distill@q4_k_m","case":"spice-girls"}
+{"utc":"2026-11-03T21:51:11.437Z","event":"case_completed","model":"qwen3.8-4b-distill@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\01-qwen3.8-4b-distill-q4_k_m-fce7190e","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":250}
+{"utc":"2026-11-03T21:51:11.845Z","event":"case_started","model":"qwen3.8-4b-distill@q4_k_m","case":"car-wash"}
+{"utc":"2026-11-03T21:51:50.806Z","event":"case_completed","model":"qwen3.8-4b-distill@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\01-qwen3.8-4b-distill-q4_k_m-fce7190e","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":39}
+{"utc":"2026-11-03T21:51:53.108Z","event":"model_loading","model":"qwen3.8-4b-distill@q6_k","identifier":"matrix-24992-2"}
+{"utc":"2026-11-03T21:52:04.532Z","event":"model_loaded","model":"qwen3.8-4b-distill@q6_k","load_seconds":11.421924899999983}
+{"utc":"2026-11-03T21:52:04.533Z","event":"case_started","model":"qwen3.8-4b-distill@q6_k","case":"ha-control"}
+{"utc":"2026-11-03T21:52:10.580Z","event":"case_completed","model":"qwen3.8-4b-distill@q6_k","directory":"D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\02-qwen3.8-4b-distill-q6_k-458935e9","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":6}
+{"utc":"2026-11-03T21:52:10.922Z","event":"case_started","model":"qwen3.8-4b-distill@q6_k","case":"mariners"}
+{"utc":"2026-11-03T22:12:11.202Z","event":"case_completed","model":"qwen3.8-4b-distill@q6_k","directory":"D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\02-qwen3.8-4b-distill-q6_k-458935e9","case":"mariners","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-03T22:12:13.939Z","event":"model_loading","model":"qwen3.8-4b-distill@q6_k","identifier":"matrix-24992-2"}
+{"utc":"2026-11-03T22:12:22.906Z","event":"model_loaded","model":"qwen3.8-4b-distill@q6_k","load_seconds":8.966157300000079}
+{"utc":"2026-11-03T22:12:22.907Z","event":"case_started","model":"qwen3.8-4b-distill@q6_k","case":"spice-girls"}
+{"utc":"2026-11-03T22:26:23.154Z","event":"case_completed","model":"qwen3.8-4b-distill@q6_k","directory":"D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\02-qwen3.8-4b-distill-q6_k-458935e9","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":840}
+{"utc":"2026-11-03T22:26:23.618Z","event":"case_started","model":"qwen3.8-4b-distill@q6_k","case":"car-wash"}
+{"utc":"2026-11-03T22:27:30.750Z","event":"case_completed","model":"qwen3.8-4b-distill@q6_k","directory":"D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\02-qwen3.8-4b-distill-q6_k-458935e9","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":67}
+{"utc":"2026-11-03T22:27:33.117Z","event":"model_loading","model":"qwen3.8-4b-distill@q8_0","identifier":"matrix-24992-3"}
+{"utc":"2026-11-03T22:27:47.020Z","event":"model_loaded","model":"qwen3.8-4b-distill@q8_0","load_seconds":13.901992000000085}
+{"utc":"2026-11-03T22:27:47.021Z","event":"case_started","model":"qwen3.8-4b-distill@q8_0","case":"ha-control"}
+{"utc":"2026-11-03T22:27:58.650Z","event":"case_completed","model":"qwen3.8-4b-distill@q8_0","directory":"D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\03-qwen3.8-4b-distill-q8_0-f1eb5c67","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":12}
+{"utc":"2026-11-03T22:27:59.050Z","event":"case_started","model":"qwen3.8-4b-distill@q8_0","case":"mariners"}
+{"utc":"2026-11-03T22:47:59.096Z","event":"case_completed","model":"qwen3.8-4b-distill@q8_0","directory":"D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\03-qwen3.8-4b-distill-q8_0-f1eb5c67","case":"mariners","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-03T22:48:02.316Z","event":"model_loading","model":"qwen3.8-4b-distill@q8_0","identifier":"matrix-24992-3"}
+{"utc":"2026-11-03T22:48:12.416Z","event":"model_loaded","model":"qwen3.8-4b-distill@q8_0","load_seconds":10.099473699999972}
+{"utc":"2026-11-03T22:48:12.417Z","event":"case_started","model":"qwen3.8-4b-distill@q8_0","case":"spice-girls"}
+{"utc":"2026-11-03T23:08:12.463Z","event":"case_completed","model":"qwen3.8-4b-distill@q8_0","directory":"D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\03-qwen3.8-4b-distill-q8_0-f1eb5c67","case":"spice-girls","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-03T23:08:15.582Z","event":"model_loading","model":"qwen3.8-4b-distill@q8_0","identifier":"matrix-24992-3"}
+{"utc":"2026-11-03T23:08:25.776Z","event":"model_loaded","model":"qwen3.8-4b-distill@q8_0","load_seconds":10.193248399999923}
+{"utc":"2026-11-03T23:08:25.777Z","event":"case_started","model":"qwen3.8-4b-distill@q8_0","case":"car-wash"}
+{"utc":"2026-11-03T23:10:10.774Z","event":"case_completed","model":"qwen3.8-4b-distill@q8_0","directory":"D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\qwen4-quants-t00\\03-qwen3.8-4b-distill-q8_0-f1eb5c67","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":105}
+{"utc":"2026-11-03T23:10:13.470Z","event":"matrix_finished","state":"completed_with_errors","restored_models":[]}

@@ -1,0 +1,35 @@
+{
+  "model_key": "granite-4.2-8b",
+  "request": {
+    "model": "matrix-33556-11",
+    "messages": [
+      {
+        "role": "user",
+        "content": "/new /query Who are the Spice Girls (stage names in the form \"[adjective] Spice\" and real names) and what are their birthdays YYYY/MM/DD?"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    }
+  },
+  "response": {
+    "error": "Research was interrupted before completion. Please try again; the service is still running."
+  },
+  "output": {
+    "model": "matrix-33556-11",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 503,
+    "wall_seconds": 479,
+    "answer": "",
+    "thinking": "",
+    "error": "Research was interrupted before completion. Please try again; the service is still running."
+  },
+  "grade": {
+    "status": "not_run"
+  }
+}

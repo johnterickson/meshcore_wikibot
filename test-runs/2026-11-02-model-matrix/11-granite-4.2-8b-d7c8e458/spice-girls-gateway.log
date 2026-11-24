@@ -1,0 +1,7 @@
+home-assistant-gateway-1  | 2026-11-03T10:34:54.371627672Z {"event":"chat_request","requestId":28,"model":"matrix-33556-11","messages":1,"systemMessages":0,"historyReset":true,"researchMode":"query","stream":false}
+home-assistant-gateway-1  | 2026-11-03T10:34:54.371658574Z {"event":"chat_started","requestId":28,"waiting":0}
+home-assistant-gateway-1  | 2026-11-03T10:42:53.630903078Z {"event":"chat_attempt_failed","requestId":28,"attempt":1,"retryable":false,"error":"Research was interrupted before completion. Please try again; the service is still running."}
+home-assistant-gateway-1  | 2026-11-03T10:42:53.630954681Z {"event":"chat_released","requestId":28,"waiting":0}
+home-assistant-gateway-1  | 2026-11-03T10:42:53.631364407Z Error: Research was interrupted before completion. Please try again; the service is still running.
+home-assistant-gateway-1  | 2026-11-03T10:42:53.631374307Z     at file:///app/dist/server.js:683:23
+home-assistant-gateway-1  | 2026-11-03T10:42:53.631378108Z     at process.processTicksAndRejections (node:internal/process/task_queues:103:5)

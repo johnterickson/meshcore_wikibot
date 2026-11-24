@@ -1,0 +1,58 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "granite-4.2-8b",
+    "path": "ibm-granite/granite-4.2-8b-GGUF/granite-4.2-8b-Q4_K_M.gguf",
+    "indexedModelIdentifier": "ibm-granite/granite-4.2-8b-GGUF/granite-4.2-8b-Q4_K_M.gguf",
+    "sizeBytes": 5347917952,
+    "architecture": "granite",
+    "paramsString": "8B",
+    "maxContextLength": 131072,
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits": 4
+    },
+    "deviceIdentifier": null
+  },
+  "info": {
+    "type": "llm",
+    "modelKey": "granite-4.2-8b",
+    "format": "gguf",
+    "displayName": "Granite 4.2 8B",
+    "publisher": "ibm-granite",
+    "path": "ibm-granite/granite-4.2-8b-GGUF/granite-4.2-8b-Q4_K_M.gguf",
+    "sizeBytes": 5347917952,
+    "indexedModelIdentifier": "ibm-granite/granite-4.2-8b-GGUF/granite-4.2-8b-Q4_K_M.gguf",
+    "deviceIdentifier": null,
+    "paramsString": "8B",
+    "architecture": "granite",
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits": 4
+    },
+    "identifier": "matrix-33556-11",
+    "instanceReference": "LkhFHPsdR374ESGhsVgqOEUs",
+    "ttlMs": 3600000,
+    "lastUsedTime": 1793702589865,
+    "vision": false,
+    "trainedForToolUse": true,
+    "maxContextLength": 131072,
+    "contextLength": 32768
+  },
+  "load_seconds": 13.204422700000928,
+  "profile": {
+    "contextLength": 32768,
+    "maxParallelPredictions": 1,
+    "gpu": {
+      "splitStrategy": "evenly",
+      "disabledGpus": [],
+      "ratio": 1,
+      "numCpuExpertLayersRatio": "off"
+    },
+    "gpuStrictVramCap": false,
+    "offloadKVCacheToGpu": false,
+    "flashAttention": true,
+    "speculativeDraftMtp": false,
+    "speculativeDraftSimple": false
+  }
+}

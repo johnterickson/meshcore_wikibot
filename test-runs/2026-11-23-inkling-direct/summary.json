@@ -1,0 +1,91 @@
+{
+  "model": "inkling-2-mini-ud-q4_k_xl",
+  "adapter": "will-lms/openai-compat-endpoint",
+  "backend": "strata",
+  "endpoint": "http://127.0.0.1:8080/v1",
+  "mode": "direct_openai_compatible_smoke_test",
+  "parameters": {
+    "temperature": 0.2,
+    "max_tokens": 2048,
+    "stream": false,
+    "context_length_reported_by_backend": 32768,
+    "deadline_seconds": 1200
+  },
+  "system_prompt": null,
+  "wikipedia_tools_enabled": false,
+  "ha_tools_executed": false,
+  "comparable_to_research_matrix": false,
+  "notes": [
+    "Requests used the underlying Strata endpoint directly, not the LM Studio generator UI or native SDK.",
+    "Research directives /new /query were omitted because these were fresh direct requests without a gateway.",
+    "GPU offload and KV placement were not changed or verified for this backend.",
+    "Visible answer and usage were recorded for the three text cases; their reasoning fields were not retained by the probe.",
+    "LM Studio port 1234, SDK, and lms load did not resolve either the adapter identifier or actual Inkling model name."
+  ],
+  "cases": [
+    {
+      "case": "ha-control",
+      "question": "Use HassGetState to get the current state of \"Desk lamp\".",
+      "http_status": 200,
+      "wall_seconds": 7.0,
+      "finish_reason": "tool_calls",
+      "grade": "pass",
+      "tool_calls": [
+        {
+          "name": "HassGetState",
+          "arguments": {
+            "name": "Desk lamp"
+          }
+        }
+      ],
+      "answer": null,
+      "usage": {
+        "prompt_tokens": 136,
+        "completion_tokens": 63,
+        "total_tokens": 199
+      }
+    },
+    {
+      "case": "mariners",
+      "question": "Which active MLB teams have never been to the World Series?",
+      "http_status": 200,
+      "wall_seconds": 86.91,
+      "finish_reason": "length",
+      "grade": "no_visible_answer",
+      "answer": null,
+      "usage": {
+        "prompt_tokens": 28,
+        "completion_tokens": 2048,
+        "total_tokens": 2076
+      }
+    },
+    {
+      "case": "spice-girls",
+      "question": "Who are the Spice Girls (stage names in the form \"[adjective] Spice\" and real names) and what are their birthdays YYYY/MM/DD?",
+      "http_status": 200,
+      "wall_seconds": 91.35,
+      "finish_reason": "length",
+      "grade": "no_visible_answer",
+      "answer": null,
+      "usage": {
+        "prompt_tokens": 54,
+        "completion_tokens": 2048,
+        "total_tokens": 2102
+      }
+    },
+    {
+      "case": "car-wash",
+      "question": "should i drive or walk to the car wash?",
+      "http_status": 200,
+      "wall_seconds": 18.9,
+      "finish_reason": "stop",
+      "grade": "fail",
+      "answer": "It depends on the distance and the type of wash.\n\n- If it\u2019s a self-service or drive-through car wash, you\u2019ll usually need to drive.\n- If it\u2019s a walk-in full-service wash and it\u2019s close\u2014say within a 10\u201315 minute walk\u2014walking is reasonable.\n- If it\u2019s far, bad weather, or you don\u2019t want to drive, driving is usually better.\n- If you\u2019re worried about the car, driving there is also the safer/more practical option.\n\nIf you tell me the distance, weather, and whether it\u2019s self-serve or full-service, I can give you a more specific recommendation.",
+      "usage": {
+        "prompt_tokens": 25,
+        "completion_tokens": 426,
+        "total_tokens": 451
+      }
+    }
+  ]
+}

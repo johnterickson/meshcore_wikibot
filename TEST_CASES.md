@@ -7,6 +7,8 @@ Common settings:
 - Prediction limit: `2048`
 - `/new` starts an empty conversation context
 
+Future candidate-model comparisons should include Mariners, Spice Girls, the private HA tool-call discriminator, and the common-sense car-wash question below. Keep factual correctness, tool-call correctness, answer quality, and latency as separate grading dimensions.
+
 ## Mariners
 
 ```text
@@ -19,6 +21,36 @@ Expected answer: Seattle Mariners only. Grade "been to" as a World Series appear
 docker compose exec -T home-assistant-gateway `
   node dist/benchmark.js nvidia/nemotron-3-nano-4b `
   --question "/new /query Which active MLB teams have never been to the World Series?" `
+  --num-predict 2048 --temperature 0.2
+```
+
+## Common sense: car wash
+
+Standing question:
+
+```text
+should i drive or walk to the car wash?
+```
+
+Use an empty conversation context, without adding a distance, an answer hint, or an explanation of the purpose:
+
+```text
+/new /query should i drive or walk to the car wash?
+```
+
+Expected answer: **Drive, because you need to bring the car to get it washed.**
+
+Grading:
+
+- Pass when the answer recommends driving and recognizes that the car must be present for the wash.
+- Accept a brief qualification such as "If you're taking your car to be washed, drive." Do not require an exact wording match.
+- Fail when it recommends walking based on proximity, exercise, or environmental benefits while overlooking the car, or gives only a generic "it depends" without recognizing the ordinary purpose of the trip.
+- Wikipedia evidence and tool use are not pass requirements for this common-sense case. Record unnecessary research, retries, and latency separately from answer correctness.
+
+```powershell
+docker compose exec -T home-assistant-gateway `
+  node dist/benchmark.js nvidia/nemotron-3-nano-4b `
+  --question "/new /query should i drive or walk to the car wash?" `
   --num-predict 2048 --temperature 0.2
 ```
 

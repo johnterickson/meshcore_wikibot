@@ -1,0 +1,58 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs",
+    "path": "DavidAU/LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF/LFM2.5-24B-A2B-TBrill-NEO-IQ4_XS.gguf",
+    "indexedModelIdentifier": "DavidAU/LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF/LFM2.5-24B-A2B-TBrill-NEO-IQ4_XS.gguf",
+    "sizeBytes": 12837660224,
+    "architecture": "lfm2moe",
+    "paramsString": "24B-A2B",
+    "maxContextLength": 131072,
+    "quantization": {
+      "name": "IQ4_XS",
+      "bits": 4
+    },
+    "deviceIdentifier": null
+  },
+  "info": {
+    "type": "llm",
+    "modelKey": "lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs",
+    "format": "gguf",
+    "displayName": "LFM2.5 24B A2B TBrill NEO",
+    "publisher": "DavidAU",
+    "path": "DavidAU/LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF/LFM2.5-24B-A2B-TBrill-NEO-IQ4_XS.gguf",
+    "sizeBytes": 12837660224,
+    "indexedModelIdentifier": "DavidAU/LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF/LFM2.5-24B-A2B-TBrill-NEO-IQ4_XS.gguf",
+    "deviceIdentifier": null,
+    "paramsString": "24B-A2B",
+    "architecture": "lfm2moe",
+    "quantization": {
+      "name": "IQ4_XS",
+      "bits": 4
+    },
+    "identifier": "matrix-33556-17",
+    "instanceReference": "7FFs6Oaiw4jmI8DhrjRsHhlu",
+    "ttlMs": 3600000,
+    "lastUsedTime": 1793711879562,
+    "vision": false,
+    "trainedForToolUse": true,
+    "maxContextLength": 131072,
+    "contextLength": 32768
+  },
+  "load_seconds": 23.652683699999006,
+  "profile": {
+    "contextLength": 32768,
+    "maxParallelPredictions": 1,
+    "gpu": {
+      "splitStrategy": "evenly",
+      "disabledGpus": [],
+      "ratio": 1,
+      "numCpuExpertLayersRatio": "off"
+    },
+    "gpuStrictVramCap": false,
+    "offloadKVCacheToGpu": false,
+    "flashAttention": true,
+    "speculativeDraftMtp": false,
+    "speculativeDraftSimple": false
+  }
+}

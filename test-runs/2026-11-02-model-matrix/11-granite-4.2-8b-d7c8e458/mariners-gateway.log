@@ -1,0 +1,39 @@
+home-assistant-gateway-1  | 2026-11-03T10:14:37.333933599Z {"event":"chat_request","requestId":27,"model":"matrix-33556-11","messages":1,"systemMessages":0,"historyReset":true,"researchMode":"query","stream":false}
+home-assistant-gateway-1  | 2026-11-03T10:14:37.333963701Z {"event":"chat_started","requestId":27,"waiting":0}
+home-assistant-gateway-1  | 2026-11-03T10:17:40.546501495Z {"event":"lmstudio_tool_call","requestId":27,"attempt":1,"round":1,"name":"research_question","arguments":{"question":"Which active MLB teams have never been to the World Series?"}}
+home-assistant-gateway-1  | 2026-11-03T10:17:40.546564599Z {"event":"subagent_started","requestId":27,"index":1,"question":"Which active MLB teams have never been to the World Series?"}
+home-assistant-gateway-1  | 2026-11-03T10:23:43.155596630Z {"event":"subagent_completed","requestId":27,"index":1,"attempt":1,"rounds":1,"answerCharacters":0,"answer":"","evidenceSegments":0,"status":"failed","unresolved":[],"malformed":false,"executionSeconds":362.61819505900144}
+home-assistant-gateway-1  | 2026-11-03T10:23:43.155851348Z {"event":"subagent_retry","requestId":27,"index":1,"question":"Which active MLB teams have never been to the World Series?"}
+home-assistant-gateway-1  | 2026-11-03T10:29:32.559905842Z {"event":"subagent_completed","requestId":27,"index":1,"attempt":2,"rounds":1,"answerCharacters":0,"answer":"","evidenceSegments":0,"status":"failed","unresolved":[],"malformed":false,"executionSeconds":349.4137813539952}
+home-assistant-gateway-1  | 2026-11-03T10:30:55.113218866Z {"event":"lmstudio_tool_call","requestId":27,"attempt":1,"round":2,"name":"research_question","arguments":{"question":"What are the current MLB franchise names?"}}
+home-assistant-gateway-1  | 2026-11-03T10:30:55.113266869Z {"event":"subagent_started","requestId":27,"index":2,"question":"What are the current MLB franchise names?"}
+home-assistant-gateway-1  | 2026-11-03T10:31:55.302405385Z {"event":"subagent_tool_call","requestId":27,"index":2,"attempt":1,"round":1,"name":"wiki_search","arguments":{"query":"Major League Baseball teams"}}
+home-assistant-gateway-1  | 2026-11-03T10:31:55.302456788Z {"event":"wiki_tool_call","requestId":27,"subagent":2,"attempt":1,"name":"wiki_search","arguments":{"query":"Major League Baseball teams"}}
+home-assistant-gateway-1  | 2026-11-03T10:31:58.106941987Z {"event":"wiki_tool_result","requestId":27,"subagent":2,"attempt":1,"name":"wiki_search","characters":1245,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T10:32:19.338466620Z {"event":"subagent_tool_call","requestId":27,"index":2,"attempt":1,"round":2,"name":"wiki_fetch","arguments":{"path":"Major_League_Baseball","section_id":"intro"}}
+home-assistant-gateway-1  | 2026-11-03T10:32:19.338512923Z {"event":"wiki_tool_call","requestId":27,"subagent":2,"attempt":1,"name":"wiki_fetch","arguments":{"path":"Major_League_Baseball","section_id":"intro"}}
+home-assistant-gateway-1  | 2026-11-03T10:32:19.707062875Z {"event":"wiki_tool_result","requestId":27,"subagent":2,"attempt":1,"name":"wiki_fetch","characters":4042,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T10:33:02.095961131Z {"event":"subagent_tool_call","requestId":27,"index":2,"attempt":1,"round":3,"name":"wiki_sections","arguments":{"path":"Major_League_Baseball"}}
+home-assistant-gateway-1  | 2026-11-03T10:33:02.096011535Z {"event":"wiki_tool_call","requestId":27,"subagent":2,"attempt":1,"name":"wiki_sections","arguments":{"path":"Major_League_Baseball"}}
+home-assistant-gateway-1  | 2026-11-03T10:33:02.443932725Z {"event":"wiki_tool_result","requestId":27,"subagent":2,"attempt":1,"name":"wiki_sections","characters":1458,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T10:33:29.882243638Z {"event":"subagent_tool_call","requestId":27,"index":2,"attempt":1,"round":4,"name":"wiki_fetch","arguments":{"path":"Major_League_Baseball","section_id":"Teams"}}
+home-assistant-gateway-1  | 2026-11-03T10:33:29.882285541Z {"event":"wiki_tool_call","requestId":27,"subagent":2,"attempt":1,"name":"wiki_fetch","arguments":{"path":"Major_League_Baseball","section_id":"Teams"}}
+home-assistant-gateway-1  | 2026-11-03T10:33:30.240161777Z {"event":"wiki_tool_result","requestId":27,"subagent":2,"attempt":1,"name":"wiki_fetch","characters":529,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T10:34:32.353864367Z {"event":"subagent_tool_call","requestId":27,"index":2,"attempt":1,"round":5,"name":"wiki_fetch","arguments":{"path":"Major_League_Baseball","section_id":"Teams","section_page":2}}
+home-assistant-gateway-1  | 2026-11-03T10:34:32.353913471Z {"event":"wiki_tool_call","requestId":27,"subagent":2,"attempt":1,"name":"wiki_fetch","arguments":{"path":"Major_League_Baseball","section_id":"Teams","section_page":2}}
+home-assistant-gateway-1  | 2026-11-03T10:34:32.701818524Z {"event":"wiki_tool_result","requestId":27,"subagent":2,"attempt":1,"name":"wiki_fetch","characters":3836,"isError":false}
+home-assistant-gateway-1  | 2026-11-03T10:34:37.350197874Z {"event":"subagent_evidence_synthesis_started","requestId":27,"index":2,"attempt":1,"reason":"empty_answer","evidenceSegments":3}
+home-assistant-gateway-1  | 2026-11-03T10:34:37.361307974Z {"event":"subagent_evidence_synthesis_completed","requestId":27,"index":2,"attempt":1,"answerCharacters":0,"malformed":false}
+home-assistant-gateway-1  | 2026-11-03T10:34:37.361362778Z {"event":"subagent_completed","requestId":27,"index":2,"attempt":1,"rounds":6,"answerCharacters":0,"answer":"","evidenceSegments":3,"status":"failed","unresolved":[],"malformed":false,"executionSeconds":222.23455514800548}
+home-assistant-gateway-1  | 2026-11-03T10:34:37.361928013Z {"event":"subagent_retry","requestId":27,"index":2,"question":"What are the current MLB franchise names?"}
+home-assistant-gateway-1  | 2026-11-03T10:34:37.376241716Z {"event":"chat_released","requestId":27,"waiting":0}
+home-assistant-gateway-1  | 2026-11-03T10:34:37.376541035Z DOMException [AbortError]: This operation was aborted
+home-assistant-gateway-1  | 2026-11-03T10:34:37.376553836Z     at new DOMException (node:internal/per_context/domexception:76:18)
+home-assistant-gateway-1  | 2026-11-03T10:34:37.376556736Z     at AbortController.abort (node:internal/abort_controller:504:18)
+home-assistant-gateway-1  | 2026-11-03T10:34:37.376559436Z     at ServerResponse.<anonymous> (file:///app/dist/server.js:229:29)
+home-assistant-gateway-1  | 2026-11-03T10:34:37.376562036Z     at Object.onceWrapper (node:events:633:28)
+home-assistant-gateway-1  | 2026-11-03T10:34:37.376564136Z     at ServerResponse.emit (node:events:519:28)
+home-assistant-gateway-1  | 2026-11-03T10:34:37.376566336Z     at emitCloseNT (node:_http_server:1066:10)
+home-assistant-gateway-1  | 2026-11-03T10:34:37.376568536Z     at Socket.onServerResponseClose (node:_http_server:285:5)
+home-assistant-gateway-1  | 2026-11-03T10:34:37.376570737Z     at Socket.emit (node:events:531:35)
+home-assistant-gateway-1  | 2026-11-03T10:34:37.376572937Z     at TCP.<anonymous> (node:net:347:12)

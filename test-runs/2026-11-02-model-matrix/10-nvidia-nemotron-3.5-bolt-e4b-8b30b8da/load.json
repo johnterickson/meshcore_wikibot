@@ -1,0 +1,58 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "nvidia-nemotron-3.5-bolt-e4b",
+    "path": "unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf",
+    "indexedModelIdentifier": "unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf",
+    "sizeBytes": 5060482240,
+    "architecture": "gemma4",
+    "paramsString": "7.5B",
+    "maxContextLength": 131072,
+    "quantization": {
+      "name": "Q4_K_XL",
+      "bits": 4
+    },
+    "deviceIdentifier": null
+  },
+  "info": {
+    "type": "llm",
+    "modelKey": "nvidia-nemotron-3.5-bolt-e4b",
+    "format": "gguf",
+    "displayName": "NVIDIA Nemotron 3.5 Bolt E4B UD",
+    "publisher": "unsloth",
+    "path": "unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf",
+    "sizeBytes": 5060482240,
+    "indexedModelIdentifier": "unsloth/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF/NVIDIA-Nemotron-3.5-Bolt-E4B-UD-Q4_K_XL.gguf",
+    "deviceIdentifier": null,
+    "paramsString": "7.5B",
+    "architecture": "gemma4",
+    "quantization": {
+      "name": "Q4_K_XL",
+      "bits": 4
+    },
+    "identifier": "matrix-33556-10",
+    "instanceReference": "wRsG9GDmDHImapjuoe6mPuCm",
+    "ttlMs": 3600000,
+    "lastUsedTime": 1793700366667,
+    "vision": false,
+    "trainedForToolUse": true,
+    "maxContextLength": 131072,
+    "contextLength": 32768
+  },
+  "load_seconds": 12.493190500000491,
+  "profile": {
+    "contextLength": 32768,
+    "maxParallelPredictions": 1,
+    "gpu": {
+      "splitStrategy": "evenly",
+      "disabledGpus": [],
+      "ratio": 1,
+      "numCpuExpertLayersRatio": "off"
+    },
+    "gpuStrictVramCap": false,
+    "offloadKVCacheToGpu": false,
+    "flashAttention": true,
+    "speculativeDraftMtp": false,
+    "speculativeDraftSimple": false
+  }
+}

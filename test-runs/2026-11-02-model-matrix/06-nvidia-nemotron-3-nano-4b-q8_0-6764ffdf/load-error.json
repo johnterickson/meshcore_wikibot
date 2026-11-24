@@ -1,0 +1,18 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "nvidia/nemotron-3-nano-4b@q8_0",
+    "path": "nvidia/nemotron-3-nano-4b",
+    "indexedModelIdentifier": "nvidia/nemotron-3-nano-4b@lmstudio-community/NVIDIA-Nemotron-3-Nano-4B-GGUF/NVIDIA-Nemotron-3-Nano-4B-Q8_0.gguf",
+    "sizeBytes": 4233778565,
+    "architecture": "nemotron_h",
+    "paramsString": "4.0B",
+    "maxContextLength": 1048576,
+    "quantization": {
+      "name": "Q8_0",
+      "bits": 8
+    },
+    "deviceIdentifier": null
+  },
+  "error": "CLI resolved nvidia/nemotron-3-nano-4b@q8_0 to a different quantization (2837173509 bytes, expected 4233778565); no benchmarks were run on the substitute"
+}

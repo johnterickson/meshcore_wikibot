@@ -1,0 +1,13 @@
+{"utc":"2026-11-03T21:24:16.946Z","event":"matrix_started","model_count":1,"outputDirectory":"D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\nemotron-q6-t02"}
+{"utc":"2026-11-03T21:24:16.959Z","event":"model_loading","model":"nvidia/nemotron-3-nano-4b@q6_k","identifier":"matrix-35928-1"}
+{"utc":"2026-11-03T21:24:17.807Z","event":"model_alias_resolution","model":"nvidia/nemotron-3-nano-4b@q6_k","cli_key":"nvidia/nemotron-3-nano-4b","verification":"GGUF file or unambiguous loaded variant identity must match before any benchmark"}
+{"utc":"2026-11-03T21:24:31.338Z","event":"model_loaded","model":"nvidia/nemotron-3-nano-4b@q6_k","load_seconds":14.3776417}
+{"utc":"2026-11-03T21:24:31.340Z","event":"case_started","model":"nvidia/nemotron-3-nano-4b@q6_k","case":"ha-control"}
+{"utc":"2026-11-03T21:24:45.568Z","event":"case_completed","model":"nvidia/nemotron-3-nano-4b@q6_k","directory":"D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\nemotron-q6-t02\\01-nvidia-nemotron-3-nano-4b-q6_k-d86cbe57","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":14}
+{"utc":"2026-11-03T21:24:46.109Z","event":"case_started","model":"nvidia/nemotron-3-nano-4b@q6_k","case":"mariners"}
+{"utc":"2026-11-03T21:28:53.733Z","event":"case_completed","model":"nvidia/nemotron-3-nano-4b@q6_k","directory":"D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\nemotron-q6-t02\\01-nvidia-nemotron-3-nano-4b-q6_k-d86cbe57","case":"mariners","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":247}
+{"utc":"2026-11-03T21:28:54.197Z","event":"case_started","model":"nvidia/nemotron-3-nano-4b@q6_k","case":"spice-girls"}
+{"utc":"2026-11-03T21:36:32.152Z","event":"case_completed","model":"nvidia/nemotron-3-nano-4b@q6_k","directory":"D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\nemotron-q6-t02\\01-nvidia-nemotron-3-nano-4b-q6_k-d86cbe57","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":458}
+{"utc":"2026-11-03T21:36:32.487Z","event":"case_started","model":"nvidia/nemotron-3-nano-4b@q6_k","case":"car-wash"}
+{"utc":"2026-11-03T21:37:51.549Z","event":"case_completed","model":"nvidia/nemotron-3-nano-4b@q6_k","directory":"D:\\wikibot\\test-runs\\2026-11-03-quant-temperature-followup\\nemotron-q6-t02\\01-nvidia-nemotron-3-nano-4b-q6_k-d86cbe57","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":79}
+{"utc":"2026-11-03T21:37:54.252Z","event":"matrix_finished","state":"completed","restored_models":[]}

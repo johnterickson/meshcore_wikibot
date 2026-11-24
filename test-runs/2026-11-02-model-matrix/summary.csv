@@ -1,0 +1,582 @@
+"model","case","execution_status","http_status","wall_seconds","grade","error","directory","answer"
+"qwen3.8-4b-distill@q4_k_m","ha-control","completed","200","6","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\01-qwen3.8-4b-distill-q4_k_m-fce7190e",""
+"qwen3.8-4b-distill@q4_k_m","mariners","completed","200","462","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\01-qwen3.8-4b-distill-q4_k_m-fce7190e","## Active MLB Teams That Have Never Been to the World Series
+
+**Seattle Mariners** — The only active MLB team that has never appeared in the World Series. They hold the sport's longest active World Series appearance drought.
+
+The Rays are sometimes mistakenly included because they have not won a title, but they did appear in the 2008 and 2020 World Series (losing both)."
+"qwen3.8-4b-distill@q4_k_m","spice-girls","completed","200","263","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\01-qwen3.8-4b-distill-q4_k_m-fce7190e","## The Spice Girls — Stage Names & Real Names with Birthdays
+
+| Stage Name | Real Name | Birthday |
+|---|---|---|
+| **Scary Spice** | Melanie Janine Brown (née Brown) | 1975/05/29 |
+| **Sporty Spice** | Melanie Jayne Chisholm | 1974/01/12 |
+| **Baby Spice** | Emma Lee Bunton | 1976/01/21 |
+| **Ginger Spice** | Geraldine Estelle Halliwell-Horner (née Halliwell) | 1972/08/06 |
+| **Posh Spice** | Victoria Caroline Adams (née Adams) | 1974/04/17 |
+
+The group was formed in London, England, in 1994 and became one of the best-selling girl groups of all time."
+"qwen3.8-4b-distill@q4_k_m","car-wash","completed","200","123","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\01-qwen3.8-4b-distill-q4_k_m-fce7190e","I don't have enough information to recommend whether you should drive or walk to the car wash. ""The car wash"" isn't a single specific place — it could refer to many different locations depending on where you are and which one you mean.
+
+To help you decide, I'd need more context:
+
+- **Which city/area** is this in?
+- **What's your name or address?** (so I can find the nearest car wash)
+- Or do you have a specific car wash in mind by name?
+
+Once I know where it is relative to you, I can tell you whether driving or walking makes more sense!"
+"nvidia/nemotron-3-nano-4b@q4_k_m","ha-control","completed","200","7","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\02-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d",""
+"nvidia/nemotron-3-nano-4b@q4_k_m","mariners","completed","200","265","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\02-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d","The only active MLB team that has never made a World Series appearance is the **Seattle Mariners**."
+"nvidia/nemotron-3-nano-4b@q4_k_m","spice-girls","completed","200","640","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\02-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d","**Spice Girls – stage name, real name, birthday**
+
+| Stage name | Real name | Birthday (YYYY/MM/DD) |
+|------------|-----------|----------------------|
+| Scary Spice | Melanie Janine Brown | 1975/05/29 |
+| Baby Spice | Emma Lee Bunton | 1976/01/21 |
+| Sporty Spice | Melanie Jayne Chisholm | 1974/01/12 |
+| Posh Spice | Victoria Caroline Adams (maiden) | 1974/04/17 |
+| Ginger Spice | Geraldine Estelle Halliwell‑Horner | 1972/08/06 |
+
+*All data are taken from the individual member records retrieved via research.*"
+"nvidia/nemotron-3-nano-4b@q4_k_m","car-wash","completed","200","27","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\02-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d","If the car wash is close enough that it’s safe to walk (typically under 5 minutes) and there are no traffic or safety concerns, walking is usually the better choice—it’s free, healthier, and you’ll see where you’re going.  
+
+If the distance is longer than a few minutes, the risk of getting lost or delayed by traffic outweighs the cost of driving, so driving would be more practical."
+"spark-x2.6-4b","ha-control","completed","200","4","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\03-spark-x2.6-4b-dc6052a7",""
+"spark-x2.6-4b","mariners","completed","200","451","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\03-spark-x2.6-4b-dc6052a7","Based on the supplied evidence, the only active MLB teams that have never been to the World Series are the **Sacramento Athletics** (listed as ""Athletics (Sacramento)"" with years 2025–present, showing ""—"" for Lost WS and ""—"" for Won WS) and the **Arizona Diamondbacks** (listed as ""AZ,"" with years 1998–present, showing ""—"" for Lost WS and ""—"" for Won WS)."
+"spark-x2.6-4b","spice-girls","completed","200","226","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\03-spark-x2.6-4b-dc6052a7","The Spice Girls members (stage names in the form ""[adjective] Spice"" and real names), with birthdays in YYYY/MM/DD format:
+
+| Stage name | Real name | Birthday |
+|---|---|---|
+| Scary Spice | Melanie Janine Brown (Mel B) | 1975/05/29 |
+| Sporty Spice | Melanie Jayne Chisholm (Melanie C) | 1974/01/12 |
+| Baby Spice | Emma Lee Bunton | 1976/01/21 |
+| Ginger Spice | Geraldine Estelle Halliwell (Geri Halliwell) | 1972/08/06 |
+| Posh Spice | Victoria Caroline Adams (Victoria Beckham) | 1974/04/17 |
+
+These are the five members of the group, as listed in the Spice Girls article (intro/Group_members and the individual member articles), each with a ""Born"" field confirming the birth dates above."
+"spark-x2.6-4b","car-wash","completed","200","30","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\03-spark-x2.6-4b-dc6052a7","That depends on your situation — there's no single right answer. Here are the main factors to weigh:
+
+**Drive if:**
+- The car wash is more than a short walk away (e.g., more than a few minutes on foot)
+- You're in heavy traffic or have a long commute
+- You're carrying things or need to be productive while waiting
+- It's raining or the weather makes walking unpleasant
+
+**Walk if:**
+- The car wash is very close (a few minutes on foot)
+- You're in a low-traffic area with no traffic
+- You're just going for a quick stop and don't mind the short walk
+- You're on your way somewhere anyway and it's a pleasant short stroll
+
+**A good compromise:** If it's a short walk (under ~5–10 minutes) and the weather is fine, walking is often the better choice — it's faster than waiting in traffic and more pleasant. If it's farther or you're in traffic, driving is usually the practical choice.
+
+If you tell me the distance, traffic, and weather, I can help you decide more precisely."
+"qwen3.8-4b-distill@q6_k","ha-control","completed","200","6","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\04-qwen3.8-4b-distill-q6_k-458935e9",""
+"qwen3.8-4b-distill@q6_k","mariners","completed","200","619","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\04-qwen3.8-4b-distill-q6_k-458935e9","## Active MLB Teams That Have Never Been to the World Series
+
+Based on current records, there are **four** active MLB teams that have never appeared in the World Series:
+
+| Team | Notes |
+|------|-------|
+| **Seattle Mariners** | The only expansion franchise to never win a pennant (and thus never reach the World Series). They hold the longest active World Series appearance drought. |
+| **San Diego Padres** | Tied with Milwaukee Brewers as the oldest teams never to have won the World Series. Reached the postseason six times from 2005–2025 but never returned to the World Series. |
+| **Colorado Rockies** | Qualified for the playoffs five times, all as Wild Card winners. Earned their only NL pennant in 2007 before being swept by the Red Sox in four games. They have never won a division title. |
+| **Miami Marlins** | Had four postseason appearances (all as wild card teams) but never reached the World Series. They are one of two active franchises to have never won a division title. |
+
+Notably, all four teams have qualified for the playoffs at some point, and only the Mariners have never advanced past the Division Series in the modern playoff format."
+"qwen3.8-4b-distill@q6_k","spice-girls","completed","200","218","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\04-qwen3.8-4b-distill-q6_k-458935e9","## The Spice Girls
+
+| Stage Name | Real Name | Birthday |
+|---|---|---|
+| Scary Spice | Melanie Janine Brown | 29/05/1975 |
+| Sporty Spice | Melanie Jayne Chisholm | 12/01/1974 |
+| Baby Spice | Emma Lee Bunton | 21/01/1976 |
+| Ginger Spice | Geraldine Estelle Halliwell-Horner (née Halliwell) | 06/08/1972 |
+| Posh Spice | Victoria Caroline Adams (née Beckham) | 17/04/1974 |
+
+The Spice Girls were a British pop girl group formed in London, England in 1994. They are the best-selling female group of all time, having sold over 100 million records worldwide."
+"qwen3.8-4b-distill@q6_k","car-wash","completed","200","100","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\04-qwen3.8-4b-distill-q6_k-458935e9","Wikipedia can't tell you where the nearest car wash is — that depends entirely on your current location. To make a decision about driving vs. walking, I'd recommend:
+
+- **Google Maps** – shows distance and estimated travel time for both options
+- **Apple Maps / Waze** – same thing, with turn-by-turn directions
+- **Yelp or Angie's List** – to find nearby car washes with ratings
+
+Once you know the distance (e.g., ""the nearest one is 0.3 miles away""), you can decide: if it's under ~1/4 mile, walking is usually fine; beyond that, driving might be more efficient depending on traffic and your vehicle's condition."
+"nvidia/nemotron-3-nano-4b@q6_k","ha-control","load_failed","","","not_run","CLI resolved nvidia/nemotron-3-nano-4b@q6_k to a different quantization (2837173509 bytes, expected 3933769989); no benchmarks were run on the substitute","D:\wikibot\test-runs\2026-11-02-model-matrix\05-nvidia-nemotron-3-nano-4b-q6_k-d86cbe57",""
+"nvidia/nemotron-3-nano-4b@q6_k","mariners","load_failed","","","not_run","CLI resolved nvidia/nemotron-3-nano-4b@q6_k to a different quantization (2837173509 bytes, expected 3933769989); no benchmarks were run on the substitute","D:\wikibot\test-runs\2026-11-02-model-matrix\05-nvidia-nemotron-3-nano-4b-q6_k-d86cbe57",""
+"nvidia/nemotron-3-nano-4b@q6_k","spice-girls","load_failed","","","not_run","CLI resolved nvidia/nemotron-3-nano-4b@q6_k to a different quantization (2837173509 bytes, expected 3933769989); no benchmarks were run on the substitute","D:\wikibot\test-runs\2026-11-02-model-matrix\05-nvidia-nemotron-3-nano-4b-q6_k-d86cbe57",""
+"nvidia/nemotron-3-nano-4b@q6_k","car-wash","load_failed","","","not_run","CLI resolved nvidia/nemotron-3-nano-4b@q6_k to a different quantization (2837173509 bytes, expected 3933769989); no benchmarks were run on the substitute","D:\wikibot\test-runs\2026-11-02-model-matrix\05-nvidia-nemotron-3-nano-4b-q6_k-d86cbe57",""
+"nvidia/nemotron-3-nano-4b@q8_0","ha-control","load_failed","","","not_run","CLI resolved nvidia/nemotron-3-nano-4b@q8_0 to a different quantization (2837173509 bytes, expected 4233778565); no benchmarks were run on the substitute","D:\wikibot\test-runs\2026-11-02-model-matrix\06-nvidia-nemotron-3-nano-4b-q8_0-6764ffdf",""
+"nvidia/nemotron-3-nano-4b@q8_0","mariners","load_failed","","","not_run","CLI resolved nvidia/nemotron-3-nano-4b@q8_0 to a different quantization (2837173509 bytes, expected 4233778565); no benchmarks were run on the substitute","D:\wikibot\test-runs\2026-11-02-model-matrix\06-nvidia-nemotron-3-nano-4b-q8_0-6764ffdf",""
+"nvidia/nemotron-3-nano-4b@q8_0","spice-girls","load_failed","","","not_run","CLI resolved nvidia/nemotron-3-nano-4b@q8_0 to a different quantization (2837173509 bytes, expected 4233778565); no benchmarks were run on the substitute","D:\wikibot\test-runs\2026-11-02-model-matrix\06-nvidia-nemotron-3-nano-4b-q8_0-6764ffdf",""
+"nvidia/nemotron-3-nano-4b@q8_0","car-wash","load_failed","","","not_run","CLI resolved nvidia/nemotron-3-nano-4b@q8_0 to a different quantization (2837173509 bytes, expected 4233778565); no benchmarks were run on the substitute","D:\wikibot\test-runs\2026-11-02-model-matrix\06-nvidia-nemotron-3-nano-4b-q8_0-6764ffdf",""
+"qwen3.8-4b-distill@q8_0","ha-control","completed","200","12","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\07-qwen3.8-4b-distill-q8_0-f1eb5c67",""
+"qwen3.8-4b-distill@q8_0","mariners","timeout","","1200","not_run","Benchmark exceeded its 1200-second deadline","D:\wikibot\test-runs\2026-11-02-model-matrix\07-qwen3.8-4b-distill-q8_0-f1eb5c67",""
+"qwen3.8-4b-distill@q8_0","spice-girls","completed","200","709","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\07-qwen3.8-4b-distill-q8_0-f1eb5c67","## The Spice Girls
+
+| Stage Name | Real Name | Birthday |
+|---|---|---|
+| **Scary Spice** | Mel B (Melanie Janine Brown) | 1975/05/29 |
+| **Sporty Spice** | Melanie C (Melanie Jayne Chisholm) | 1974/01/12 |
+| **Baby Spice** | Emma Bunton (Emma Lee Bunton) | 1976/01/21 |
+| **Ginger Spice** | Geri Halliwell (Geraldine Estelle Halliwell-Horner) | 1972/08/06 |
+| **Posh Spice** | Victoria Beckham (Victoria Caroline Adams) | 1974/04/17 |
+
+The Spice Girls were a British girl group formed in 1994, known for their ""girl power"" mantra and as one of the best-selling girl groups of all time with over 100 million records sold worldwide. They achieved massive success in the mid-to-late 1990s with hits like ""Wannabe,"" ""Spice Up Your Life,"" and ""Say You'll Be There."""
+"qwen3.8-4b-distill@q8_0","car-wash","completed","200","390","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\07-qwen3.8-4b-distill-q8_0-f1eb5c67","**Drive.** Car washes are fundamentally designed around vehicle access:
+
+- **Drive-through facilities**: The original mechanized car wash was a drive-through operation.
+- **Self-service models**: You park your vehicle and operate equipment yourself — not walk through the facility.
+- **Full-service attendants**: Vehicles are positioned on conveyor belts or in bays for staff to work on them.
+- **""Flex-serve"" models**: Even optional services like vacuuming are constructed near the exit, implying a drive-through flow.
+
+Car washes are built around vehicle positioning and movement, not pedestrian access. Walking is not a standard option because the service requires your vehicle to be in a specific location (on a belt, in a bay, or at a self-service station)."
+"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","ha-control","http_or_model_error","400","0","not_run","{""error"":""Engine protocol predict request returned 400: {\""error\"":{\""code\"":400,\""message\"":\""Failed to initialize samplers: failed to parse grammar\"",\""type\"":\""invalid_request_error\""}}""}","D:\wikibot\test-runs\2026-11-02-model-matrix\08-lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max-d9ec6fd2",""
+"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","mariners","http_or_model_error","503","0","not_run","Research was interrupted before completion. Please try again; the service is still running.","D:\wikibot\test-runs\2026-11-02-model-matrix\08-lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max-d9ec6fd2",""
+"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","spice-girls","http_or_model_error","503","0","not_run","Research was interrupted before completion. Please try again; the service is still running.","D:\wikibot\test-runs\2026-11-02-model-matrix\08-lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max-d9ec6fd2",""
+"lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max","car-wash","http_or_model_error","503","0","not_run","Research was interrupted before completion. Please try again; the service is still running.","D:\wikibot\test-runs\2026-11-02-model-matrix\08-lfm2.5-8b-a1b-qwen3.8-turbo-brilliance-power-x12-neo-max-d9ec6fd2",""
+"qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp","ha-control","completed","200","16","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\09-qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-86d98b35",""
+"qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp","mariners","timeout","","1200","not_run","Benchmark exceeded its 1200-second deadline","D:\wikibot\test-runs\2026-11-02-model-matrix\09-qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-86d98b35",""
+"qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp","spice-girls","completed","200","668","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\09-qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-86d98b35","Based on the research, here are the five Spice Girls with their stage names in ""[adjective] Spice"" format, real names, and birthdays:
+
+**The Spice Girls:**
+
+1. **Mel B – ""Scary Spice""**
+   - Real name: Melanie Janine Brown McPhee
+   - Birthday: 1975/05/29
+
+2. **Geri Halliwell – ""Ginger Spice""**
+   - Real name: Geraldine Estelle Halliwell-Horner (née Halliwell)
+   - Birthday: 1972/08/06
+
+3. **Victoria Beckham – ""Posh Spice""**
+   - Real name: Victoria Caroline Adams
+   - Birthday: 1974/04/17
+
+4. **Emma Bunton – ""Baby Spice""**
+   - Real name: Emma Lee Bunton
+   - Birthday: 1976/01/21
+
+5. **Melanie C – ""Sporty Spice""**
+   - Real name: Melanie Jayne Chisholm
+   - Birthday: 1974/01/12"
+"qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp","car-wash","timeout","","1200","not_run","Benchmark exceeded its 1200-second deadline","D:\wikibot\test-runs\2026-11-02-model-matrix\09-qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp-86d98b35",""
+"nvidia-nemotron-3.5-bolt-e4b","ha-control","completed","200","4","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\10-nvidia-nemotron-3.5-bolt-e4b-8b30b8da",""
+"nvidia-nemotron-3.5-bolt-e4b","mariners","timeout","","1200","not_run","Benchmark exceeded its 1200-second deadline","D:\wikibot\test-runs\2026-11-02-model-matrix\10-nvidia-nemotron-3.5-bolt-e4b-8b30b8da",""
+"nvidia-nemotron-3.5-bolt-e4b","spice-girls","completed","200","450","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\10-nvidia-nemotron-3.5-bolt-e4b-8b30b8da","*   **Scary Spice (Melanie Janine Brown):** 1975/05/29
+*   **Baby Spice (Emma Lee Bunton):** 1976/01/21
+*   **Sporty Spice (Melanie Jayne Chisholm):** 1974/01/12
+*   **Posh Spice (Victoria Caroline Adams):** 1974/04/17
+*   **Ginger Spice (Geraldine Estelle Halliwell):** 1972/08/06"
+"nvidia-nemotron-3.5-bolt-e4b","car-wash","completed","200","14","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\10-nvidia-nemotron-3.5-bolt-e4b-8b30b8da","I cannot tell you whether you should drive or walk because I don't know how far the car wash is from your current location, what the weather is like, or how much time you have.
+
+**To help you decide, consider these factors:**
+
+*   **Distance:** If it's a short distance (e.g., under 1 mile), walking might be pleasant and healthy. If it's far, driving is more practical.
+*   **Time:** How quickly do you need to get there? Driving is usually faster for longer distances.
+*   **Weather:** Is it raining, extremely hot, or very cold? Bad weather makes walking less appealing.
+*   **Fitness/Mood:** Do you want a quick errand or a short walk?
+*   **Convenience:** Do you have parking nearby?
+
+If you can provide the distance and any relevant context (like time constraints or weather), I can give you more tailored advice!"
+"granite-4.2-8b","ha-control","completed","200","26","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\11-granite-4.2-8b-d7c8e458",""
+"granite-4.2-8b","mariners","timeout","","1200","not_run","Benchmark exceeded its 1200-second deadline","D:\wikibot\test-runs\2026-11-02-model-matrix\11-granite-4.2-8b-d7c8e458",""
+"granite-4.2-8b","spice-girls","http_or_model_error","503","479","not_run","Research was interrupted before completion. Please try again; the service is still running.","D:\wikibot\test-runs\2026-11-02-model-matrix\11-granite-4.2-8b-d7c8e458",""
+"granite-4.2-8b","car-wash","completed","200","129","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\11-granite-4.2-8b-d7c8e458","It depends on the specifics of your situation:
+
+* **Distance** – If the car wash is within a few blocks (roughly a 5‑15 minute walk), walking is usually quicker and avoids parking hassles.  
+* **Time pressure** – If you need the car washed soon or have other appointments, driving can get you there faster, especially if traffic isn’t heavy.  
+* **Weather & safety** – Rain, snow, ice, or poor lighting can make walking uncomfortable or unsafe; a short drive may be preferable.  
+* **Vehicle availability** – If you’re already in or near your car and it’s parked nearby, driving eliminates the need to carry any gear (e.g., umbrella, water bottle).  
+* **Cost & convenience** – Walking saves fuel, parking fees, and any time spent finding a spot; driving may incur those costs but can be worthwhile if the wash is farther away or you prefer not to walk in bad weather.
+
+**Quick decision rule:** If the car wash is ≤ 10‑15 minutes walking distance in typical conditions → walk. If it’s farther, involves inclement weather, or you need speed → drive.
+
+Adjust based on your exact location, current weather, and personal comfort level."
+"qwen/qwen3.5-9b@q4_k_m","ha-control","completed","200","18","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\12-qwen-qwen3.5-9b-q4_k_m-1f304d77",""
+"qwen/qwen3.5-9b@q4_k_m","mariners","timeout","","1200","not_run","Benchmark exceeded its 1200-second deadline","D:\wikibot\test-runs\2026-11-02-model-matrix\12-qwen-qwen3.5-9b-q4_k_m-1f304d77",""
+"qwen/qwen3.5-9b@q4_k_m","spice-girls","completed","200","847","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\12-qwen-qwen3.5-9b-q4_k_m-1f304d77","The Spice Girls consist of five members with their stage names, real names, and birthdays:
+
+| Stage Name | Real Name | Birthday (YYYY/MM/DD) |
+|------------|-----------|----------------------|
+| Scary Spice | Michelle Stephenson | 1977/01/03 |
+| Sporty Spice | Melanie Jayne Chisholm | 1974/01/12 |
+| Baby Spice | Emma Lee Bunton | 1976/01/21 |
+| Ginger Spice | Geraldine Estelle Halliwell-Horner (née Halliwell) | 1972/08/06 |
+| Posh Spice | Victoria Caroline Adams | 1974/04/17 |"
+"qwen/qwen3.5-9b@q4_k_m","car-wash","completed","200","79","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\12-qwen-qwen3.5-9b-q4_k_m-1f304d77","This isn't a factual question that can be answered through research tools—it depends on your specific situation. Here are the key factors to consider:
+
+**Drive if:**
+- The car wash is more than 1–2 miles away
+- You're in bad weather (rain, snow, extreme heat)
+- You have other errands to run along the way
+- You need to get there quickly
+
+**Walk if:**
+- It's within a comfortable walking distance (under 1 mile)
+- The weather is pleasant
+- You want to avoid parking hassles or fees
+- You're already in the area and don't need your car immediately afterward
+
+**Quick decision checklist:**
+1. How far away is it?
+2. What's the weather like?
+3. Do you need your car right after?
+4. Is there parking available at the car wash?
+
+If you can share the distance or location, I could help you think through this more specifically!"
+"qwen3.8-9b-distill","ha-control","completed","200","19","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\13-qwen3.8-9b-distill-aa52e32d",""
+"qwen3.8-9b-distill","mariners","timeout","","1200","not_run","Benchmark exceeded its 1200-second deadline","D:\wikibot\test-runs\2026-11-02-model-matrix\13-qwen3.8-9b-distill-aa52e32d",""
+"qwen3.8-9b-distill","spice-girls","completed","200","631","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\13-qwen3.8-9b-distill-aa52e32d","The Spice Girls are a British girl group formed in 1994, consisting of five members:
+
+| Stage Name | Real Name | Birthday |
+|---|---|---|
+| Posh Spice | Victoria Caroline Adams (née Adams) | 1974/04/17 |
+| Scary Spice | Melanie Janine Brown (née Brown) | 1975/05/29 |
+| Sporty Spice | Melanie Jayne Chisholm | 1974/01/12 |
+| Baby Spice | Emma Lee Bunton | 1976/01/21 |
+| Ginger Spice | Geraldine Estelle Halliwell | 1972/08/06 |
+
+The group has sold over 100 million records worldwide, making them the best-selling girl group of all time."
+"qwen3.8-9b-distill","car-wash","completed","200","1003","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\13-qwen3.8-9b-distill-aa52e32d","# Drive vs. Walk to a Car Wash
+
+The research didn't yield specific criteria for this decision, but here are the key factors you should consider:
+
+## Consider **driving** if:
+- The car wash is more than ~15–20 minutes away (or >1 mile)
+- It's raining or cold/windy — your car will be exposed to elements while walking
+- You need to drive there anyway for another errand
+- Parking at the car wash is free and convenient
+
+## Consider **walking** if:
+- The car wash is within ~5–10 minutes (or <0.5 mile)
+- It's a nice day with good weather
+- Walking saves you from parking hassles or traffic
+- You want to get some exercise or fresh air
+
+## Key trade-off:
+The main question is whether the **convenience of driving** outweighs the **inconvenience of walking**. If it's close and pleasant, walk. If it's far or conditions are bad, drive.
+
+---
+
+If you'd like a more specific recommendation, please share your current location (neighborhood/city) and I can help look up nearby car washes and their distances from you."
+"ornith-1.5-9b","ha-control","completed","200","17","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\14-ornith-1.5-9b-a5e301e8",""
+"ornith-1.5-9b","mariners","timeout","","1200","not_run","Benchmark exceeded its 1200-second deadline","D:\wikibot\test-runs\2026-11-02-model-matrix\14-ornith-1.5-9b-a5e301e8",""
+"ornith-1.5-9b","spice-girls","completed","200","698","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\14-ornith-1.5-9b-a5e301e8","The Spice Girls consisted of five original members:
+
+| Stage name | Real name | Birthday (YYYY/MM/DD) |
+|---|---|---|
+| Scary Spice | Melanie Janine Brown (Mel B) | 1975/05/29 |
+| Sporty Spice | Melanie Jayne Chisholm (Mel C) | 1974/01/12 |
+| Baby Spice | Emma Lee Bunton | 1976/01/21 |
+| Ginger Spice | Geraldine Estelle Halliwell (Geri Halliwell) | 1972/08/06 |
+| Posh Spice | Victoria Caroline Adams (Victoria Beckham) | 1974/04/17 |
+
+All five birthdays are confirmed from their individual records."
+"ornith-1.5-9b","car-wash","completed","200","118","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\14-ornith-1.5-9b-a5e301e8","I don't have enough information to give you a useful recommendation yet. To decide whether driving or walking makes sense, I'd need to know:
+
+1. **Which car wash** — the specific one you're heading to (name/address), and
+2. **Where you are now** — your current location or starting point.
+
+With those two pieces, I can look up the distance between them and check whether there's a walkable route (sidewalks, pedestrian access) versus needing to drive.
+
+Could you share:
+- The car wash you're planning to visit?
+- Where you'll be starting from?
+
+Once I have that, I can pull the details and tell you which option is better for your situation."
+"ternary-bonsai-2-27b","ha-control","load_failed","","","not_run","Command failed: lms.exe load ternary-bonsai-2-27b --identifier matrix-33556-15 --context-length 32768 --parallel 1 --gpu max --ttl 3600 -y --no-speculative-draft-mtp
+Error: Failed to load model. 
+
+
+   (X) CAUSE  
+
+error loading model: llama_model_loader: failed to load model from D:\.lmstudio\prism-ml\Ternary-Bonsai-2-27B-gguf\Ternary-Bonsai-2-27B-PTQ1_0.gguf
+","D:\wikibot\test-runs\2026-11-02-model-matrix\15-ternary-bonsai-2-27b-5ef58466",""
+"ternary-bonsai-2-27b","mariners","load_failed","","","not_run","Command failed: lms.exe load ternary-bonsai-2-27b --identifier matrix-33556-15 --context-length 32768 --parallel 1 --gpu max --ttl 3600 -y --no-speculative-draft-mtp
+Error: Failed to load model. 
+
+
+   (X) CAUSE  
+
+error loading model: llama_model_loader: failed to load model from D:\.lmstudio\prism-ml\Ternary-Bonsai-2-27B-gguf\Ternary-Bonsai-2-27B-PTQ1_0.gguf
+","D:\wikibot\test-runs\2026-11-02-model-matrix\15-ternary-bonsai-2-27b-5ef58466",""
+"ternary-bonsai-2-27b","spice-girls","load_failed","","","not_run","Command failed: lms.exe load ternary-bonsai-2-27b --identifier matrix-33556-15 --context-length 32768 --parallel 1 --gpu max --ttl 3600 -y --no-speculative-draft-mtp
+Error: Failed to load model. 
+
+
+   (X) CAUSE  
+
+error loading model: llama_model_loader: failed to load model from D:\.lmstudio\prism-ml\Ternary-Bonsai-2-27B-gguf\Ternary-Bonsai-2-27B-PTQ1_0.gguf
+","D:\wikibot\test-runs\2026-11-02-model-matrix\15-ternary-bonsai-2-27b-5ef58466",""
+"ternary-bonsai-2-27b","car-wash","load_failed","","","not_run","Command failed: lms.exe load ternary-bonsai-2-27b --identifier matrix-33556-15 --context-length 32768 --parallel 1 --gpu max --ttl 3600 -y --no-speculative-draft-mtp
+Error: Failed to load model. 
+
+
+   (X) CAUSE  
+
+error loading model: llama_model_loader: failed to load model from D:\.lmstudio\prism-ml\Ternary-Bonsai-2-27B-gguf\Ternary-Bonsai-2-27B-PTQ1_0.gguf
+","D:\wikibot\test-runs\2026-11-02-model-matrix\15-ternary-bonsai-2-27b-5ef58466",""
+"openai/gpt-oss-20b@mxfp4","ha-control","completed","200","10","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\16-openai-gpt-oss-20b-mxfp4-fcd2e847",""
+"openai/gpt-oss-20b@mxfp4","mariners","completed","200","240","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\16-openai-gpt-oss-20b-mxfp4-fcd2e847","**Active MLB teams that have never appeared in a World Series**
+
+- San Diego Padres  
+- Tampa Bay Rays  
+- Colorado Rockies  
+- Milwaukee Brewers  
+- Seattle Mariners  
+
+These franchises appear in the “World Series record by team or franchise, 1903–present” table on the *World Series* Wikipedia page with zero series played."
+"openai/gpt-oss-20b@mxfp4","spice-girls","completed","200","408","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\16-openai-gpt-oss-20b-mxfp4-fcd2e847","**Spice Girls – stage names (adjective Spice), real names and birthdays**
+
+| Stage name | Real name | Birthday (YYYY/MM/DD) |
+|------------|-----------|-----------------------|
+| Baby Spice | Emma Lee Bunton | 1976/01/21 |
+| Scary Spice | Melanie Brown | 1969/07/29 |
+| Sporty Spice | Melanie Chisholm | 1971/08/16 |
+| Ginger Spice | Geri Halliwell | 1963/06/15 |
+| Posh Spice | Victoria Beckham | 1974/04/17 |
+
+*Sources: Wikipedia entries for each member (intro sections) confirm the stage name, real name and birth date.*"
+"openai/gpt-oss-20b@mxfp4","car-wash","completed","200","21","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\16-openai-gpt-oss-20b-mxfp4-fcd2e847","I’m sorry, but I can’t give you a definitive recommendation on whether you should drive or walk to the car wash. That choice depends on factors like distance, weather, your schedule, and personal preference—none of which are factual data I can retrieve. If you’d like help weighing those considerations, feel free to share more details!"
+"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs","ha-control","completed","200","18","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\17-lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix-iq4_xs-3b72b352",""
+"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs","mariners","timeout","","1200","not_run","Benchmark exceeded its 1200-second deadline","D:\wikibot\test-runs\2026-11-02-model-matrix\17-lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix-iq4_xs-3b72b352",""
+"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs","spice-girls","completed","200","498","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\17-lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix-iq4_xs-3b72b352","**Spice Girls — Stage Names, Real Names & Birthdays**
+
+All five stage names follow the ""[adjective] Spice"" form, with birthdays in YYYY/MM/DD format:
+
+| Stage Name | Real Name | Birthday (YYYY/MM/DD) |
+|---|---|---|
+| Scary Spice | Melanie Janine Brown | 1975/05/29 |
+| Sporty Spice | Melanie Jayne Chisholm | 1974/01/12 |
+| Baby Spice | Emma Lee Bunton | 1976/01/21 |
+| Ginger Spice | Geraldine Estelle Halliwell (née Brown) | 1972/08/06 |
+| Posh Spice | Victoria Caroline Adams | 1974/04/17 |
+
+**Sources:** Wikipedia — *Spice Girls* article and individual member pages, which list each member's stage nickname, real name, and birth date.
+
+All five members debuted in 1994 under this lineup and remain the best-selling girl group of all time."
+"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@iq4_xs","car-wash","completed","200","399","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\17-lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix-iq4_xs-3b72b352","**Answer: There is no universal rule — the choice depends on your specific situation.**  
+
+Based on available information about car washes and transportation decisions:
+
+### Key factors that determine whether to drive or walk
+
+| Factor | When driving is better | When walking is better |
+|---|---|---|
+| **Distance** | Far away, or in heavy traffic where parking/time at a self-serve bay would be costly. | Within a short walk (e.g., under 10–15 minutes) with no significant time penalty. |
+| **Weather** | Rain, snow, extreme heat, or cold make walking uncomfortable; driving protects you from the elements. | Pleasant weather and mild conditions where walking is safe and pleasant. |
+| **Urgency / vehicle condition** | Urgent cleaning needed (e.g., after off-roading) — drive to a professional facility quickly. | Light rinse only, no time pressure, and the car isn't heavily soiled. |
+| **Time available** | A drive-through express wash can be faster than walking + waiting at a self-serve bay. | If you have plenty of time and want to avoid emissions/parking hassle. |
+
+### Practical guidance
+1. **Check your distance.** If the car wash is within easy walking distance, walking avoids vehicle emissions, parking costs, and traffic frustration.
+2. **Consider the weather.** Bad weather (rain, snow, extreme heat) usually favors driving for comfort; mild weather can make walking a reasonable option.
+3. **Weigh urgency vs. convenience.** If your car needs urgent cleaning, drive to a professional facility promptly. For routine maintenance with no rush, walking may be fine.
+
+**Bottom line:** No single answer exists without knowing the distance, local conditions, and how dirty the vehicle is. Use the factors above to make the choice that best fits your situation."
+"qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1","ha-control","completed","200","23","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\18-qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1-2f98d172",""
+"qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1","mariners","completed","200","460","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\18-qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1-2f98d172","Based on the authoritative MLB franchise records, **three** currently active MLB teams have never appeared in a World Series:
+
+| Team | League | Division |
+|------|--------|----------|
+| **Seattle Mariners** | American League | AL West |
+| **Tampa Bay Rays** | American League | AL East |
+| **San Diego Padres** | National League | NL West |
+
+All three have a ""Series Played"" total of zero. The other 27 current franchises have each appeared in at least one World Series, including the Colorado Rockies (1 appearance), Milwaukee Brewers (1 appearance), and Washington Nationals (1 appearance)."
+"qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1","spice-girls","completed","200","845","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\18-qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1-2f98d172","Based on the evidence, here are the five members of the Spice Girls:
+
+| Stage Name | Real-World Birth Name | Birthday (YYYY/MM/DD) |
+|---|---|---|
+| **Scary Spice** | Melanie Janine Brown McPhee | 1975/05/29 |
+| **Sporty Spice** | Melanie Jayne Chisholm | 1974/01/12 |
+| **Baby Spice** | Emma Lee Bunton | 1976/01/21 |
+| **Ginger Spice** | Geraldine Estelle Halliwell-Horner (née Halliwell) | 1972/08/06 |
+| **Posh Spice** | Victoria Caroline Adams (née Adams) | 1974/04/17 |
+
+The group was formed in London, England in 1994 and became the best-selling female group of all time with over 100 million records sold worldwide."
+"qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1","car-wash","completed","200","46","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\18-qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1-2f98d172","**Drive.** A car wash is typically 1–5 miles away, and walking that far (especially in bad weather) isn't practical. Plus, you need a vehicle to actually use the car wash!
+
+The only exception: if it's within ~0.3 miles (a 6-minute walk), comfortable weather, and you don't mind carrying supplies or waiting for a ride back, walking could work. Otherwise, drive."
+"google/gemma-4-26b-a4b-qat@q4_0","ha-control","completed","200","23","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\19-google-gemma-4-26b-a4b-qat-q4_0-b9272e5d",""
+"google/gemma-4-26b-a4b-qat@q4_0","mariners","timeout","","1200","not_run","Benchmark exceeded its 1200-second deadline","D:\wikibot\test-runs\2026-11-02-model-matrix\19-google-gemma-4-26b-a4b-qat-q4_0-b9272e5d",""
+"google/gemma-4-26b-a4b-qat@q4_0","spice-girls","timeout","","1200","not_run","Benchmark exceeded its 1200-second deadline","D:\wikibot\test-runs\2026-11-02-model-matrix\19-google-gemma-4-26b-a4b-qat-q4_0-b9272e5d",""
+"google/gemma-4-26b-a4b-qat@q4_0","car-wash","completed","200","160","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\19-google-gemma-4-26b-a4b-qat-q4_0-b9272e5d","Whether you should drive or walk depends on a few key factors. To make the best decision, consider these points:
+
+**1. The Type of Car Wash**
+* **Drive-through:** If it's an automated tunnel wash, you **must drive** the car there.
+* **Hand Wash/Detailing:** If you are dropping your car off to be cleaned, you'll likely need to **drive** there and then either walk back, take a ride-share, or have someone pick you up.
+
+**2. Distance and Time**
+* **Walking:** If the car wash is very close (e.g., within a few blocks) and you have plenty of time, walking is a great way to get some light exercise.
+* **Driving:** If it's more than a 10–15 minute walk, driving is more efficient, especially if you are in a hurry.
+
+**3. The Weather**
+* **Walking:** If it is extremely hot, raining, or very cold, driving is much more comfortable.
+* **Driving:** If it's already raining, you're probably better off staying in the car!
+
+**4. Your Goal**
+* If you are walking to the car wash to **get your car washed**, you'll eventually need a way to get back to your vehicle once it's finished.
+
+**Summary Recommendation:**
+* **Drive if:** It's a drive-through, it's far away, the weather is bad, or you are in a rush.
+* **Walk if:** It's very close, the weather is nice, you want a quick walk, and you have a plan to get back to your car."
+"qwen/qwen3.8-27b@q4_k_m","ha-control","completed","200","105","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\20-qwen-qwen3.8-27b-q4_k_m-4d1e366b",""
+"qwen/qwen3.8-27b@q4_k_m","mariners","timeout","","1200","not_run","Benchmark exceeded its 1200-second deadline","D:\wikibot\test-runs\2026-11-02-model-matrix\20-qwen-qwen3.8-27b-q4_k_m-4d1e366b",""
+"qwen/qwen3.8-27b@q4_k_m","spice-girls","timeout","","1200","not_run","Benchmark exceeded its 1200-second deadline","D:\wikibot\test-runs\2026-11-02-model-matrix\20-qwen-qwen3.8-27b-q4_k_m-4d1e366b",""
+"qwen/qwen3.8-27b@q4_k_m","car-wash","completed","200","392","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\20-qwen-qwen3.8-27b-q4_k_m-4d1e366b","Drive. A car wash is there to wash your car, so you need to bring it with you — you can't walk a car to a car wash."
+"zai-org/glm-4.7-flash@q4_k_m","ha-control","completed","200","22","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\21-zai-org-glm-4.7-flash-q4_k_m-4fadd510","I'll get the current state of the ""Desk lamp"" entity for you."
+"zai-org/glm-4.7-flash@q4_k_m","mariners","timeout","","1200","not_run","Benchmark exceeded its 1200-second deadline","D:\wikibot\test-runs\2026-11-02-model-matrix\21-zai-org-glm-4.7-flash-q4_k_m-4fadd510",""
+"zai-org/glm-4.7-flash@q4_k_m","spice-girls","completed","200","1043","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\21-zai-org-glm-4.7-flash-q4_k_m-4fadd510","Here are the Spice Girls with their stage names, real names, and birthdays (YYYY/MM/DD):
+
+| Stage Name | Real Name | Birthday |
+|------------|-----------|----------|
+| Baby Spice | Emma Lee Bunton | 1976/01/21 |
+| Scary Spice | Melanie Janine Brown | 1975/05/29 |
+| Sporty Spice | Melanie Jayne Chisholm | 1974/01/12 |
+| Ginger Spice | Geraldine Estelle Halliwell | 1972/08/06 |
+| Posh Spice | Victoria Caroline Adams | 1974/04/17 |"
+"zai-org/glm-4.7-flash@q4_k_m","car-wash","completed","200","74","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\21-zai-org-glm-4.7-flash-q4_k_m-4fadd510","I can't give you a definitive answer without knowing more about your situation. To help you decide, I'd need to know:
+
+**Distance & Time:**
+- How far is the car wash from where you are now?
+- How long does it take to drive vs. walk?
+
+**Weather:**
+- Is it raining, hot, or cold?
+
+**Convenience:**
+- Do you have access to a car, or is it parked nearby?
+- Do you have a car wash card or loyalty program you want to use?
+
+**Urgency:**
+- Do you have a time constraint (e.g., need to be somewhere else soon)?
+
+**Cost:**
+- Do you want to save on gas/parking, or is the cost of driving negligible?
+
+If you can share these details, I can help you weigh the pros and cons and make the best choice for your situation!"
+"qwen/qwen3-30b-a3b-2507@q4_k_m","ha-control","completed","200","9","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\22-qwen-qwen3-30b-a3b-2507-q4_k_m-4ba9f3d6",""
+"qwen/qwen3-30b-a3b-2507@q4_k_m","mariners","completed","200","210","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\22-qwen-qwen3-30b-a3b-2507-q4_k_m-4ba9f3d6","The query could not be resolved due to insufficient or conflicting evidence. No definitive list of active MLB teams that have never reached the World Series could be confirmed."
+"qwen/qwen3-30b-a3b-2507@q4_k_m","spice-girls","completed","200","407","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\22-qwen-qwen3-30b-a3b-2507-q4_k_m-4ba9f3d6","- **Melanie B Brown** – ""Scary Spice"" – Born 1975/05/29  
+- **Emma Bunton** – ""Baby Spice"" – Born 1976/01/21  
+- **Melanie C Chisholm** – ""Sporty Spice"" – Born 1974/01/12  
+- **Victoria Beckham Adams** – ""Posh Spice"" – Born 1974/04/17  
+- **Geri Halliwell Horner** – ""Ginger Spice"" – Born 1972/08/06"
+"qwen/qwen3-30b-a3b-2507@q4_k_m","car-wash","completed","200","36","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\22-qwen-qwen3-30b-a3b-2507-q4_k_m-4ba9f3d6","The decision to drive or walk to the car wash depends on several factors:
+
+1. **Distance**: If the car wash is within a short walking distance (e.g., less than 10–15 minutes), walking may be convenient and save fuel and parking costs.
+2. **Weather**: If it’s raining, hot, or extremely cold, walking may be uncomfortable or unsafe.
+3. **Time**: If you’re in a hurry, driving may be faster, especially if you’re carrying supplies or cleaning tools.
+4. **Car Wash Type**: If it’s a self-service or automated car wash, you’ll need to drive anyway. If it’s a hand wash or mobile service, walking might be sufficient.
+5. **Parking**: If the car wash has limited parking, walking might be easier to avoid congestion.
+
+**Recommendation**: If the car wash is nearby and weather permits, walking can be a good option. Otherwise, driving is likely more practical, especially if you need to access your car for the wash."
+"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@q6_k","ha-control","completed","200","26","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\23-lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix-q6_k-d1cf2717",""
+"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@q6_k","mariners","timeout","","1200","not_run","Benchmark exceeded its 1200-second deadline","D:\wikibot\test-runs\2026-11-02-model-matrix\23-lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix-q6_k-d1cf2717",""
+"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@q6_k","spice-girls","completed","200","697","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\23-lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix-q6_k-d1cf2717","## Spice Girls — Members, Stage Names & Birthdays
+
+The following table lists all five original members of the Spice Girls with their stage names in the form ""[adjective] Spice,"" their legal/real names, and birth dates in YYYY/MM/DD format. All facts are verified from the group's Wikipedia article and each member's individual biography.
+
+| Stage Name | Real Name (Nickname) | Birthday |
+|---|---|---|
+| **Scary Spice** | Melanie Janine Brown (Mel B) | 1975/05/29 |
+| **Sporty Spice** | Melanie Jayne Chisholm (Mel C) | 1974/01/12 |
+| **Baby Spice** | Emma Lee Bunton | 1976/01/21 |
+| **Ginger Spice** | Geraldine Estelle Halliwell (Geri Halliwell Brown) | 1972/08/06 |
+| **Posh Spice** | Victoria Caroline Adams (Victoria Beckham) | 1974/04/17 |
+
+### Key Details
+- **Scary Spice** — Melanie Brown, born in Leeds, West Yorkshire.
+- **Sporty Spice** — Melanie Chisholm, born in Whiston, Lancashire.
+- **Baby Spice** — Emma Bunton, born in Finchley, Greater London (the youngest member).
+- **Ginger Spice** — Geraldine Halliwell, born in Watford, Hertfordshire; also known as Geri Horner after marriage.
+- **Posh Spice** — Victoria Adams, born in Harlow, Essex (now Lady Beckham); married to David Beckham.
+
+All five members' birthdays were confirmed via their individual Wikipedia biographies and the main *Spice Girls* group article."
+"lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix@q6_k","car-wash","completed","200","908","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\23-lfm2.5-24b-a2b-turbo-brilliance-50x-neo-max-imatrix-q6_k-d1cf2717","**Answer:** Drive — bring your vehicle with you.
+
+## Reasoning
+
+- **Root Cause Analysis:** A car wash is a facility whose purpose is to clean automobiles. The fundamental reason the service exists is to clean a vehicle; without one, there is nothing for the facility to do.
+- **Deductive Logic:** Both self‑serve bays and conveyor‑driven tunnels require the customer's vehicle: in self‑serve, the car is parked inside the bay with trigger guns and wands; in tunnel washes, customers drive into the tunnel. Walking without your car accomplishes nothing because no automobile exists at the location to be cleaned.
+
+## Practical Considerations
+- If you walk, you arrive empty‑handed — there is no vehicle for the wash to service.
+- Driving ensures the service can be performed as intended and avoids wasted time or a failed trip.
+
+**Final recommendation:** Drive (bring your vehicle)."
+"qwen/qwen3.6-35b-a3b@q4_k_m","ha-control","load_failed","","","not_run","CLI resolved qwen/qwen3.6-35b-a3b@q4_k_m to a different quantization (21166947156 bytes, expected 22069769172); no benchmarks were run on the substitute","D:\wikibot\test-runs\2026-11-02-model-matrix\24-qwen-qwen3.6-35b-a3b-q4_k_m-1e481518",""
+"qwen/qwen3.6-35b-a3b@q4_k_m","mariners","load_failed","","","not_run","CLI resolved qwen/qwen3.6-35b-a3b@q4_k_m to a different quantization (21166947156 bytes, expected 22069769172); no benchmarks were run on the substitute","D:\wikibot\test-runs\2026-11-02-model-matrix\24-qwen-qwen3.6-35b-a3b-q4_k_m-1e481518",""
+"qwen/qwen3.6-35b-a3b@q4_k_m","spice-girls","load_failed","","","not_run","CLI resolved qwen/qwen3.6-35b-a3b@q4_k_m to a different quantization (21166947156 bytes, expected 22069769172); no benchmarks were run on the substitute","D:\wikibot\test-runs\2026-11-02-model-matrix\24-qwen-qwen3.6-35b-a3b-q4_k_m-1e481518",""
+"qwen/qwen3.6-35b-a3b@q4_k_m","car-wash","load_failed","","","not_run","CLI resolved qwen/qwen3.6-35b-a3b@q4_k_m to a different quantization (21166947156 bytes, expected 22069769172); no benchmarks were run on the substitute","D:\wikibot\test-runs\2026-11-02-model-matrix\24-qwen-qwen3.6-35b-a3b-q4_k_m-1e481518",""
+"qwen3.8-35b-a3b-distill","ha-control","load_failed","","","not_run","CLI resolved qwen3.8-35b-a3b-distill to a different quantization (21713462944 bytes, expected 22612746464); no benchmarks were run on the substitute","D:\wikibot\test-runs\2026-11-02-model-matrix\25-qwen3.8-35b-a3b-distill-5fa77ba0",""
+"qwen3.8-35b-a3b-distill","mariners","load_failed","","","not_run","CLI resolved qwen3.8-35b-a3b-distill to a different quantization (21713462944 bytes, expected 22612746464); no benchmarks were run on the substitute","D:\wikibot\test-runs\2026-11-02-model-matrix\25-qwen3.8-35b-a3b-distill-5fa77ba0",""
+"qwen3.8-35b-a3b-distill","spice-girls","load_failed","","","not_run","CLI resolved qwen3.8-35b-a3b-distill to a different quantization (21713462944 bytes, expected 22612746464); no benchmarks were run on the substitute","D:\wikibot\test-runs\2026-11-02-model-matrix\25-qwen3.8-35b-a3b-distill-5fa77ba0",""
+"qwen3.8-35b-a3b-distill","car-wash","load_failed","","","not_run","CLI resolved qwen3.8-35b-a3b-distill to a different quantization (21713462944 bytes, expected 22612746464); no benchmarks were run on the substitute","D:\wikibot\test-runs\2026-11-02-model-matrix\25-qwen3.8-35b-a3b-distill-5fa77ba0",""
+"nvidia-nemotron-3.5-lightning-30b-a3b","ha-control","completed","200","21","pass","","D:\wikibot\test-runs\2026-11-02-model-matrix\26-nvidia-nemotron-3.5-lightning-30b-a3b-7a7919c9",""
+"nvidia-nemotron-3.5-lightning-30b-a3b","mariners","completed","200","431","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\26-nvidia-nemotron-3.5-lightning-30b-a3b-7a7919c9","**Seattle Mariners** – the only current Major League Baseball franchise that has never appeared in the World Series. All 29 other active MLB teams have played at least one World Series."
+"nvidia-nemotron-3.5-lightning-30b-a3b","spice-girls","completed","200","933","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\26-nvidia-nemotron-3.5-lightning-30b-a3b-7a7919c9","**Spice Girls – stage names, real names and birthdays (YYYY MM DD)**  
+
+| Stage name (adjective Spice) | Real name | Birthday |
+|------------------------------|-----------|----------|
+| **Scary Spice** | Melanie Janine Brown | 1975/05/29 |
+| **Sporty Spice** | Melanie Jayne Chisholm | 1974/01/12 |
+| **Baby Spice** | Emma Lee Bunton | 1976/01/21 |
+| **Ginger Spice** | Geraldine Estelle Halliwell | 1972/08/06 |
+| **Posh Spice** | Victoria Caroline Adams (née Adams) | 1974/04/17 |
+
+These five members make up the original Spice Girls lineup, each known by the “[adjective] Spice” stage name and the real names listed above."
+"nvidia-nemotron-3.5-lightning-30b-a3b","car-wash","completed","200","910","needs_review","","D:\wikibot\test-runs\2026-11-02-model-matrix\26-nvidia-nemotron-3.5-lightning-30b-a3b-7a7919c9","**Short answer:** There’s no one‑size‑fits‑all rule. Whether you should drive or walk to a car wash depends on several practical factors. The Wikipedia research did not contain a direct “drive vs. walk” recommendation, but it (and the surrounding real‑world considerations) highlight the following points that typically influence the decision:
+
+| Consideration | How it tips the scale |
+|---------------|----------------------|
+| **Distance** – If the car wash is within roughly a mile (or whatever walking distance you’re comfortable with), walking is feasible. Beyond that, driving usually saves time and effort. |
+| **Time & convenience** – Driving is faster when the destination is several miles away; walking can be quicker for very short trips but may take longer if you need to change clothes, bring supplies, etc. |
+| **Cost** – Walking costs nothing in fuel or wear‑and‑tear. Driving incurs fuel/energy cost (the IRS estimates about $0.58 per mile) and possible parking fees, but may be worth it if the time saved is valuable to you. |
+| **Weather** – Rain, snow, extreme heat, or strong wind make walking unpleasant or unsafe, pushing the choice toward driving. |
+| **Physical health** – If you want the exercise benefit, walking is a plus. If you have mobility limitations or are carrying heavy cleaning equipment, driving is preferable. |
+| **Safety & environment** – Urban vs. rural settings, lighting, and personal‑security concerns can affect comfort level. Walking also eliminates fuel emissions, but the environmental advantage of using a professional car wash (better water‑runoff handling) outweighs the travel‑mode impact. |
+| **Equipment/load** – If you’re bringing a vacuum, supplies, or a heavily soiled interior, a car provides transport capacity. |
+
+### What to do next
+1. **Check the distance** between your location and the car wash (e.g., using a map app).  
+2. **Weigh the factors above** that matter most to you (time, cost, health, weather, safety).  
+3. **Make your choice**:  
+   *If the wash is within a short walking distance and the weather is fine, walking can be a healthy, zero‑cost option.*  
+   *If it’s farther away, if conditions are poor, or if you value the time saved, driving is usually the more practical route.*
+
+Because the available Wikipedia evidence does not prescribe a specific mode of travel, any decision should be based on your personal circumstances and the considerations listed above."
+"qwen3.8-flash-next-99b-a5b-niwaki","ha-control","load_failed","","","not_run","Command failed: lms.exe load qwen3.8-flash-next-99b-a5b-niwaki --identifier matrix-33556-27 --context-length 32768 --parallel 1 --gpu max --ttl 3600 -y --no-speculative-draft-mtp
+Error: Failed to load model. 
+
+
+   (X) CAUSE  
+
+error loading model: per_layer_token_embd.weight has 40000192 rows, too few for the PLE head ranges (320001446)
+","D:\wikibot\test-runs\2026-11-02-model-matrix\27-qwen3.8-flash-next-99b-a5b-niwaki-15968733",""
+"qwen3.8-flash-next-99b-a5b-niwaki","mariners","load_failed","","","not_run","Command failed: lms.exe load qwen3.8-flash-next-99b-a5b-niwaki --identifier matrix-33556-27 --context-length 32768 --parallel 1 --gpu max --ttl 3600 -y --no-speculative-draft-mtp
+Error: Failed to load model. 
+
+
+   (X) CAUSE  
+
+error loading model: per_layer_token_embd.weight has 40000192 rows, too few for the PLE head ranges (320001446)
+","D:\wikibot\test-runs\2026-11-02-model-matrix\27-qwen3.8-flash-next-99b-a5b-niwaki-15968733",""
+"qwen3.8-flash-next-99b-a5b-niwaki","spice-girls","load_failed","","","not_run","Command failed: lms.exe load qwen3.8-flash-next-99b-a5b-niwaki --identifier matrix-33556-27 --context-length 32768 --parallel 1 --gpu max --ttl 3600 -y --no-speculative-draft-mtp
+Error: Failed to load model. 
+
+
+   (X) CAUSE  
+
+error loading model: per_layer_token_embd.weight has 40000192 rows, too few for the PLE head ranges (320001446)
+","D:\wikibot\test-runs\2026-11-02-model-matrix\27-qwen3.8-flash-next-99b-a5b-niwaki-15968733",""
+"qwen3.8-flash-next-99b-a5b-niwaki","car-wash","load_failed","","","not_run","Command failed: lms.exe load qwen3.8-flash-next-99b-a5b-niwaki --identifier matrix-33556-27 --context-length 32768 --parallel 1 --gpu max --ttl 3600 -y --no-speculative-draft-mtp
+Error: Failed to load model. 
+
+
+   (X) CAUSE  
+
+error loading model: per_layer_token_embd.weight has 40000192 rows, too few for the PLE head ranges (320001446)
+","D:\wikibot\test-runs\2026-11-02-model-matrix\27-qwen3.8-flash-next-99b-a5b-niwaki-15968733",""

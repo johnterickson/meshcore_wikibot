@@ -1,0 +1,50 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1",
+    "path": "IsValorum/Qwen3.8-35B-A3B-Distill-MTP-APEX-I-MiniPlus-V2.1-GGUF/Qwen3.8-35B-A3B-Distill.APEX-I-MiniPlus-V2.1.gguf",
+    "indexedModelIdentifier": "IsValorum/Qwen3.8-35B-A3B-Distill-MTP-APEX-I-MiniPlus-V2.1-GGUF/Qwen3.8-35B-A3B-Distill.APEX-I-MiniPlus-V2.1.gguf",
+    "sizeBytes": 15365496064,
+    "architecture": "qwen35moe",
+    "paramsString": "35B-A3B",
+    "maxContextLength": 262144,
+    "deviceIdentifier": null
+  },
+  "info": {
+    "type": "llm",
+    "modelKey": "qwen3.8-35b-a3b-distill-mtp-apex-i-miniplus-v2.1",
+    "format": "gguf",
+    "displayName": "Qwen3.8 35B A3B Distill APEX I MiniPlus v2.1",
+    "publisher": "IsValorum",
+    "path": "IsValorum/Qwen3.8-35B-A3B-Distill-MTP-APEX-I-MiniPlus-V2.1-GGUF/Qwen3.8-35B-A3B-Distill.APEX-I-MiniPlus-V2.1.gguf",
+    "sizeBytes": 15365496064,
+    "indexedModelIdentifier": "IsValorum/Qwen3.8-35B-A3B-Distill-MTP-APEX-I-MiniPlus-V2.1-GGUF/Qwen3.8-35B-A3B-Distill.APEX-I-MiniPlus-V2.1.gguf",
+    "deviceIdentifier": null,
+    "paramsString": "35B-A3B",
+    "architecture": "qwen35moe",
+    "identifier": "matrix-33556-18",
+    "instanceReference": "xCR6TXRHmMLlU2DYkEfkjxKp",
+    "ttlMs": 3600000,
+    "lastUsedTime": 1793712841684,
+    "vision": true,
+    "trainedForToolUse": true,
+    "maxContextLength": 262144,
+    "contextLength": 32768
+  },
+  "load_seconds": 58.808887099999936,
+  "profile": {
+    "contextLength": 32768,
+    "maxParallelPredictions": 1,
+    "gpu": {
+      "splitStrategy": "evenly",
+      "disabledGpus": [],
+      "ratio": 1,
+      "numCpuExpertLayersRatio": "off"
+    },
+    "gpuStrictVramCap": false,
+    "offloadKVCacheToGpu": false,
+    "flashAttention": true,
+    "speculativeDraftMtp": false,
+    "speculativeDraftSimple": false
+  }
+}

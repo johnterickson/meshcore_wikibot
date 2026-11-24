@@ -1,0 +1,58 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "qwen3.8-4b-distill@q6_k",
+    "path": "empero-ai/Qwen3.8-4B-Distill-GGUF/Qwen3.8-4B-Q6_K.gguf",
+    "indexedModelIdentifier": "empero-ai/Qwen3.8-4B-Distill-GGUF/Qwen3.8-4B-Q6_K.gguf",
+    "sizeBytes": 3563027744,
+    "architecture": "qwen35",
+    "paramsString": "4B",
+    "maxContextLength": 262144,
+    "quantization": {
+      "name": "Q6_K",
+      "bits": 6
+    },
+    "deviceIdentifier": null
+  },
+  "info": {
+    "type": "llm",
+    "modelKey": "qwen3.8-4b-distill@q6_k",
+    "format": "gguf",
+    "displayName": "Qwen3.8 4B",
+    "publisher": "empero-ai",
+    "path": "empero-ai/Qwen3.8-4B-Distill-GGUF/Qwen3.8-4B-Q6_K.gguf",
+    "sizeBytes": 3563027744,
+    "indexedModelIdentifier": "empero-ai/Qwen3.8-4B-Distill-GGUF/Qwen3.8-4B-Q6_K.gguf",
+    "deviceIdentifier": null,
+    "paramsString": "4B",
+    "architecture": "qwen35",
+    "quantization": {
+      "name": "Q6_K",
+      "bits": 6
+    },
+    "identifier": "matrix-33556-4",
+    "instanceReference": "S5y7nogXGkLB6iOcPU9PSn7N",
+    "ttlMs": 3600000,
+    "lastUsedTime": 1793692646843,
+    "vision": false,
+    "trainedForToolUse": true,
+    "maxContextLength": 262144,
+    "contextLength": 32768
+  },
+  "load_seconds": 11.101334499999881,
+  "profile": {
+    "contextLength": 32768,
+    "maxParallelPredictions": 1,
+    "gpu": {
+      "splitStrategy": "evenly",
+      "disabledGpus": [],
+      "ratio": 1,
+      "numCpuExpertLayersRatio": "off"
+    },
+    "gpuStrictVramCap": false,
+    "offloadKVCacheToGpu": false,
+    "flashAttention": true,
+    "speculativeDraftMtp": false,
+    "speculativeDraftSimple": false
+  }
+}

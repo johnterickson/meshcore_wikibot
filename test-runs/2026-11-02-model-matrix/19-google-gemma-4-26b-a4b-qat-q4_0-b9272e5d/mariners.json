@@ -1,0 +1,19 @@
+{
+  "model_key": "google/gemma-4-26b-a4b-qat@q4_0",
+  "request": {
+    "model": "matrix-33556-19",
+    "messages": [
+      {
+        "role": "user",
+        "content": "/new /query Which active MLB teams have never been to the World Series?"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    }
+  },
+  "error": "Benchmark exceeded its 1200-second deadline",
+  "execution_status": "timeout"
+}

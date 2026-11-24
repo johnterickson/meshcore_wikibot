@@ -1,0 +1,17 @@
+{
+  "source": "Selected fields from the SDK getLoadConfig response before the benchmark reload",
+  "model": "spark-x2.6-4b",
+  "contextLength": 32768,
+  "maxParallelPredictions": 4,
+  "gpu": {
+    "splitStrategy": "evenly",
+    "disabledGpus": [],
+    "ratio": 1,
+    "numCpuExpertLayersRatio": "off"
+  },
+  "offloadKVCacheToGpu": true,
+  "flashAttention": true,
+  "evalBatchSize": 2048,
+  "physicalBatchSize": 512,
+  "useFp16ForKVCache": true
+}

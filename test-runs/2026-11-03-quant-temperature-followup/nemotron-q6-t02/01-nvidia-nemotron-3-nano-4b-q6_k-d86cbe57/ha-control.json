@@ -1,0 +1,82 @@
+{
+  "model_key": "nvidia/nemotron-3-nano-4b@q6_k",
+  "request": {
+    "model": "matrix-35928-1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use HassGetState to get the current state of \"Desk lamp\"."
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "HassGetState",
+          "description": "Get the current state of a Home Assistant entity by name.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "The entity name supplied by the user."
+              }
+            },
+            "required": [
+              "name"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "response": {
+    "message": {
+      "content": "",
+      "thinking": "We need to use tool HassGetState with name \"Desk lamp\". Then after getting result, we must claim success only if entity listed in data.success. The user wants just the state; we should output the state? According to policy: After a successful state-changing action, use supplied state-reading tool... but here no state change requested, just get state. So we call HassGetState and then answer with the state.\n\nWe must not claim success if entity not in data.success. The tool returns result with .success list of entities that succeeded? Probably. We'll see.\n\nLet's call.",
+      "tool_calls": [
+        {
+          "function": {
+            "name": "HassGetState",
+            "arguments": {
+              "name": "Desk lamp"
+            }
+          }
+        }
+      ],
+      "role": "assistant"
+    },
+    "done_reason": "stop",
+    "prompt_eval_count": 490,
+    "eval_count": 153,
+    "model": "matrix-35928-1",
+    "created_at": "2026-11-03T21:24:45.562Z",
+    "done": true
+  },
+  "output": {
+    "model": "matrix-35928-1",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 200,
+    "wall_seconds": 14,
+    "answer": "",
+    "thinking": "We need to use tool HassGetState with name \"Desk lamp\". Then after getting result, we must claim success only if entity listed in data.success. The user wants just the state; we should output the state? According to policy: After a successful state-changing action, use supplied state-reading tool... but here no state change requested, just get state. So we call HassGetState and then answer with the state.\n\nWe must not claim success if entity not in data.success. The tool returns result with .success list of entities that succeeded? Probably. We'll see.\n\nLet's call.",
+    "done_reason": "stop",
+    "prompt_eval_count": 490,
+    "eval_count": 153
+  },
+  "grade": {
+    "status": "pass",
+    "tool_call_count": 1,
+    "tool_name": "HassGetState",
+    "argument_name": "Desk lamp",
+    "scope": "Synthetic tool emission only; no Home Assistant tools or devices were operated"
+  }
+}

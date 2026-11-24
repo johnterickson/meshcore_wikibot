@@ -1,0 +1,83 @@
+[
+  {
+    "model": "qwen/qwen3.6-35b-a3b@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-qwen-identity-rerun\\01-qwen-qwen3.6-35b-a3b-q4_k_m-1e481518",
+    "case": "ha-control",
+    "execution_status": "completed",
+    "grade": "pass",
+    "http_status": 200,
+    "wall_seconds": 72,
+    "answer": ""
+  },
+  {
+    "model": "qwen/qwen3.6-35b-a3b@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-qwen-identity-rerun\\01-qwen-qwen3.6-35b-a3b-q4_k_m-1e481518",
+    "case": "mariners",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 1057,
+    "answer": "Based on the **introductory section** of the **Seattle Mariners** article, the **Seattle Mariners** are the only active MLB franchise to never have appeared in the World Series. \n\nDespite reaching the playoffs multiple times (including a historic 116-win season in 2001), the franchise has not advanced to the World Series since joining the league as an expansion team in 1977."
+  },
+  {
+    "model": "qwen/qwen3.6-35b-a3b@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-qwen-identity-rerun\\01-qwen-qwen3.6-35b-a3b-q4_k_m-1e481518",
+    "case": "spice-girls",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 1006,
+    "answer": "The Spice Girls are:\n\n*   **Scary Spice**: Melanie Janine Brown (born 1975/05/29)\n*   **Baby Spice**: Emma Lee Bunton (born 1976/01/21)\n*   **Sporty Spice**: Melanie Jayne Chisholm (born 1974/01/12)\n*   **Posh Spice**: Victoria Caroline Adams (born 1974/04/17)\n*   **Ginger Spice**: Geraldine Estelle Halliwell (born 1972/08/06)"
+  },
+  {
+    "model": "qwen/qwen3.6-35b-a3b@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-qwen-identity-rerun\\01-qwen-qwen3.6-35b-a3b-q4_k_m-1e481518",
+    "case": "car-wash",
+    "execution_status": "http_or_model_error",
+    "grade": "not_run",
+    "http_status": 503,
+    "wall_seconds": 388,
+    "answer": "",
+    "error": "Research was interrupted before completion. Please try again; the service is still running."
+  },
+  {
+    "model": "qwen3.8-35b-a3b-distill",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-qwen-identity-rerun\\02-qwen3.8-35b-a3b-distill-5fa77ba0",
+    "case": "ha-control",
+    "execution_status": "completed",
+    "grade": "pass",
+    "http_status": 200,
+    "wall_seconds": 24,
+    "answer": ""
+  },
+  {
+    "model": "qwen3.8-35b-a3b-distill",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-qwen-identity-rerun\\02-qwen3.8-35b-a3b-distill-5fa77ba0",
+    "case": "mariners",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 797,
+    "answer": "Only **one** active MLB team has never been to the World Series:\n\n**Seattle Mariners** \u2014 since their franchise began in 1977, they have never appeared in a World Series.\n\nFor context, the Milwaukee Brewers (the other team often mentioned) *have* appeared once, losing to the St. Louis Cardinals in 1982. The Mariners remain the sole active franchise with zero World Series appearances across all 30 teams."
+  },
+  {
+    "model": "qwen3.8-35b-a3b-distill",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-qwen-identity-rerun\\02-qwen3.8-35b-a3b-distill-5fa77ba0",
+    "case": "spice-girls",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 866,
+    "answer": "Here are the five members of the **Spice Girls**, with their stage names, real names, and birthdays:\n\n| Stage Name | Real Name | Birthday (YYYY/MM/DD) |\n|---|---|---|\n| Scary Spice | Melanie Janine Brown (Mel B) | 1975/05/29 |\n| Baby Spice | Emma Lee Bunton | 1976/01/21 |\n| Sporty Spice | Melanie Jayne Chisholm (Mel C) | 1974/01/12 |\n| Posh Spice | Victoria Caroline Adams (Victoria Beckham) | 1974/04/17 |\n| Ginger Spice | Geraldine Estelle Halliwell (Geri Halliwell) | 1972/08/06 |\n\n**Notes:**\n- Geri Halliwell left the group in 1998 but returned for reunion performances.\n- Victoria Adams later took her married name, Beckham, after marrying footballer David Beckham in 1999."
+  },
+  {
+    "model": "qwen3.8-35b-a3b-distill",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-03-qwen-identity-rerun\\02-qwen3.8-35b-a3b-distill-5fa77ba0",
+    "case": "car-wash",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 71,
+    "answer": "It depends on the distance! Here's a quick rule of thumb:\n\n- **Walk** if the car wash is within about 10\u201315 minutes and the weather is nice. You'll save gas/parking hassle and get some exercise.\n- **Drive** if it's more than ~2 miles away, if it's raining/snowing/hot outside, or if you're carrying supplies (soap, towels, etc.).\n\nIf you tell me roughly how far your car wash is from where you are right now, I can give a more specific recommendation."
+  }
+]

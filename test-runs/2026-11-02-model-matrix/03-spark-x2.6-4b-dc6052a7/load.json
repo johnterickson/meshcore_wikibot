@@ -1,0 +1,58 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "spark-x2.6-4b",
+    "path": "XHToken/Spark-X2.6-4B-GGUF/Spark-X2.6-4B-Q4_K_M.gguf",
+    "indexedModelIdentifier": "XHToken/Spark-X2.6-4B-GGUF/Spark-X2.6-4B-Q4_K_M.gguf",
+    "sizeBytes": 3543441312,
+    "architecture": "spark2_5",
+    "paramsString": "4.4B",
+    "maxContextLength": 1048576,
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits": 4
+    },
+    "deviceIdentifier": null
+  },
+  "info": {
+    "type": "llm",
+    "modelKey": "spark-x2.6-4b",
+    "format": "gguf",
+    "displayName": "Spark X2.6 4B",
+    "publisher": "XHToken",
+    "path": "XHToken/Spark-X2.6-4B-GGUF/Spark-X2.6-4B-Q4_K_M.gguf",
+    "sizeBytes": 3543441312,
+    "indexedModelIdentifier": "XHToken/Spark-X2.6-4B-GGUF/Spark-X2.6-4B-Q4_K_M.gguf",
+    "deviceIdentifier": null,
+    "paramsString": "4.4B",
+    "architecture": "spark2_5",
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits": 4
+    },
+    "identifier": "matrix-33556-3",
+    "instanceReference": "eutNEnvLltNn3MD47no0Be4X",
+    "ttlMs": 3600000,
+    "lastUsedTime": 1793691919671,
+    "vision": false,
+    "trainedForToolUse": true,
+    "maxContextLength": 1048576,
+    "contextLength": 32768
+  },
+  "load_seconds": 9.493246499999891,
+  "profile": {
+    "contextLength": 32768,
+    "maxParallelPredictions": 1,
+    "gpu": {
+      "splitStrategy": "evenly",
+      "disabledGpus": [],
+      "ratio": 1,
+      "numCpuExpertLayersRatio": "off"
+    },
+    "gpuStrictVramCap": false,
+    "offloadKVCacheToGpu": false,
+    "flashAttention": true,
+    "speculativeDraftMtp": false,
+    "speculativeDraftSimple": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "ternary-bonsai-2-27b",
+    "path": "prism-ml/Ternary-Bonsai-2-27B-gguf/Ternary-Bonsai-2-27B-PTQ1_0.gguf",
+    "indexedModelIdentifier": "prism-ml/Ternary-Bonsai-2-27B-gguf/Ternary-Bonsai-2-27B-PTQ1_0.gguf",
+    "sizeBytes": 5946648928,
+    "architecture": "qwen35",
+    "paramsString": "27B",
+    "maxContextLength": 262144,
+    "deviceIdentifier": null
+  },
+  "error": "Command failed: lms.exe load ternary-bonsai-2-27b --identifier matrix-33556-15 --context-length 32768 --parallel 1 --gpu max --ttl 3600 -y --no-speculative-draft-mtp\nError: Failed to load model. \n\n\n   (X) CAUSE  \n\nerror loading model: llama_model_loader: failed to load model from D:\\.lmstudio\\prism-ml\\Ternary-Bonsai-2-27B-gguf\\Ternary-Bonsai-2-27B-PTQ1_0.gguf\n"
+}

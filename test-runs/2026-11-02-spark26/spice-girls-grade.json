@@ -1,0 +1,18 @@
+{
+  "model": "spark-x2.6-4b",
+  "grading": "Manual review against TEST_CASES.md and the correlated gateway log",
+  "pass": true,
+  "member_count": 5,
+  "records": [
+    { "stage_name": "Scary Spice", "birth_name": "Melanie Janine Brown", "birthday": "1975/05/29" },
+    { "stage_name": "Sporty Spice", "birth_name": "Melanie Jayne Chisholm", "birthday": "1974/01/12" },
+    { "stage_name": "Baby Spice", "birth_name": "Emma Lee Bunton", "birthday": "1976/01/21" },
+    { "stage_name": "Ginger Spice", "birth_name": "Geraldine Estelle Halliwell", "birthday": "1972/08/06" },
+    { "stage_name": "Posh Spice", "birth_name": "Victoria Caroline Adams", "birthday": "1974/04/17" }
+  ],
+  "execution_notes": [
+    "Fetched the group introduction and all five individual introductions.",
+    "Completed on the first researcher attempt, with six evidence segments.",
+    "No researcher retry or grounded-evidence fallback was needed."
+  ]
+}
