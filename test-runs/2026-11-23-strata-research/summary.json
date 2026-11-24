@@ -1,0 +1,30 @@
+[
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "ha-control",
+    "execution_status": "not_run",
+    "grade": "not_run",
+    "error": "Batch stopped before this case"
+  },
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "mariners",
+    "execution_status": "not_run",
+    "grade": "not_run",
+    "error": "Batch stopped before this case"
+  },
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "spice-girls",
+    "execution_status": "not_run",
+    "grade": "not_run",
+    "error": "Batch stopped before this case"
+  },
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "car-wash",
+    "execution_status": "not_run",
+    "grade": "not_run",
+    "error": "Batch stopped before this case"
+  }
+]

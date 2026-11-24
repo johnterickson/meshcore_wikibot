@@ -1,0 +1,5 @@
+"model","case","execution_status","http_status","wall_seconds","grade","done_reason","error","answer"
+"inkling-2-mini-ud-q4_k_xl","ha-control","completed","200","11","pass","stop","",""
+"inkling-2-mini-ud-q4_k_xl","mariners","timeout","","1200","not_run","","Benchmark exceeded its 1200-second deadline",""
+"inkling-2-mini-ud-q4_k_xl","spice-girls","not_run","","","not_run","","Batch stopped before this case",""
+"inkling-2-mini-ud-q4_k_xl","car-wash","not_run","","","not_run","","Batch stopped before this case",""

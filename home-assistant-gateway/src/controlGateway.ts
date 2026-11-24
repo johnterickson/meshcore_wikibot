@@ -90,6 +90,7 @@ type OpenAiCompletion = {
 export type ControlGatewayOptions = {
 	lmStudioHttpUrl: string;
 	lmStudioApiKey?: string;
+	backend?: "lmstudio" | "strata";
 	apiKey: string;
 	defaultModel: string;
 	defaultTemperature: number;
@@ -522,28 +523,29 @@ export function createControlGateway(options: ControlGatewayOptions) {
 	let requestSequence = 0;
 	const baseUrl = options.lmStudioHttpUrl.replace(/\/$/, "");
 	const headers = upstreamHeaders(options.lmStudioApiKey);
+	const backend = options.backend ?? "lmstudio";
 
 	app.use(express.json({ limit: "1mb" }));
 
 	const fetchModels = async (signal?: AbortSignal) => {
 		const upstream = await fetch(`${baseUrl}/v1/models`, { headers, signal });
-		if (!upstream.ok) throw new Error(`LM Studio model list failed with HTTP ${upstream.status}`);
+		if (!upstream.ok) throw new Error(`${backend} model list failed with HTTP ${upstream.status}`);
 		return await upstream.json() as { data?: Array<{ id?: string }> };
 	};
 
 	app.get("/health", async (_request, response) => {
 		try {
 			await fetchModels();
-			response.json({ status: true, backend: "lmstudio", mode: "home-assistant-control" });
+			response.json({ status: true, backend, mode: "home-assistant-control" });
 		} catch (error) {
-			response.status(503).json({ status: false, backend: "lmstudio", error: String(error) });
+			response.status(503).json({ status: false, backend, error: String(error) });
 		}
 	});
 
 	app.use("/api", requireAuth(options.apiKey));
 
 	app.get("/api/version", (_request, response) => {
-		response.json({ version: "lmstudio-openai-control-adapter-1.0.0" });
+		response.json({ version: `${backend}-openai-control-adapter-1.0.0` });
 	});
 
 	app.get("/api/tags", async (_request, response) => {
@@ -574,7 +576,7 @@ export function createControlGateway(options: ControlGatewayOptions) {
 			return;
 		}
 		response.json({
-			details: { family: "lmstudio" },
+			details: { family: backend },
 			capabilities: ["completion", "tools", "thinking"],
 		});
 	});
@@ -688,7 +690,7 @@ export function createControlGateway(options: ControlGatewayOptions) {
 				}));
 				return;
 			}
-			if (!upstream.body) throw new Error("LM Studio returned an empty stream");
+			if (!upstream.body) throw new Error(`${backend} returned an empty stream`);
 			response.status(200).type("application/x-ndjson");
 			response.flushHeaders();
 			const accumulator = new OpenAiStreamAccumulator(model);

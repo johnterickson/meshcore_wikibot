@@ -1,6 +1,6 @@
 # Local Model Benchmarks: Executive Summary and Full Results
 
-**Report date:** November 3, 2026; updated after the follow-up completed at 15:10 PST. Includes the all-model matrix, corrected two-Qwen rerun, successful Nemotron Q6_K retry, and Qwen 4B temperature-zero sweep.
+**Report date:** November 3, 2026; updated after the follow-up completed at 15:10 PST. Includes the all-model matrix, corrected two-Qwen rerun, successful Nemotron Q6_K retry, and Qwen 4B temperature-zero sweep. A November 23 direct-Strata backend validation is listed separately below.
 
 ## Executive summary
 
@@ -149,6 +149,25 @@ The original raw status `load_failed` also covers verification rejections. This 
 - **Ternary Bonsai 2 27B:** generic LM Studio loader failed; the user confirmed it requires a separate runtime fork and deleted it. Future inventory omits it. No statement about its answer quality is justified.
 - **Qwen3.8 Flash Next 99B Niwaki:** loader reported `per_layer_token_embd.weight` with 40,000,192 rows, fewer than the PLE head ranges required (320,001,446). Treat as runtime/file-layout incompatibility, not a wrong answer.
 - **LFM2.5 8B-A1B community variant:** loaded far enough to attempt requests, but the HA engine could not parse its sampler grammar; all subsequent research requests returned 503. Answer quality remains unassessed.
+
+## November 23 follow-up: direct Strata backend
+
+The harness now supports direct Strata inference, bypassing LM Studio and both generator plugins while preserving the Wikipedia research/tool workflow. The [new run](2026-11-23-strata-research-ip/) uses `inkling-2-mini-ud-q4_k_xl`, temperature 0.2, the existing prediction caps, and 20-minute question deadlines. Model file/alias, 32,768 context, and one serving slot were verified in its [settings](2026-11-23-strata-research-ip/settings.json). GPU/KV placement and server truncation policy were inherited and are not asserted equivalent to the LM Studio profile.
+
+| Case | Outcome | Wall time | Detail |
+| --- | --- | --- | --- |
+| [Synthetic HA](2026-11-23-strata-research-ip/ha-control.json) | **Pass** | **11s** | Exactly one `HassGetState` request for `{"name":"Desk lamp"}`; no device action |
+| [Mariners](2026-11-23-strata-research-ip/mariners.json) | **Timeout** | **1,200s** | Wikipedia tools executed and returned evidence, but no final answer arrived before the deadline |
+| Spice Girls | **Not run** | -- | Batch stopped after the timeout |
+| Car wash | **Not run** | -- | Batch stopped after the timeout |
+
+The [saved trace](2026-11-23-strata-research-ip/mariners-gateway.log) confirms direct `wiki_search`, `wiki_sections`, and `wiki_fetch` execution. An intermediate live Strata snapshot contained 28 tool calls and 13 returned fetch evidence segments totaling 30,208 characters. This verifies the backend/tool integration, not a correct final answer or a proved internal reasoning loop. See the final [status](2026-11-23-strata-research-ip/status.json) and [summary](2026-11-23-strata-research-ip/summary.json).
+
+After the timeout, the harness removed its isolated gateway container and lock, rather than restarting the shared Strata service or assuming its inference was idle. Remaining cases were explicitly marked not run. The build and 35 focused adapter/benchmark/control tests passed.
+
+The [first preflight attempt](2026-11-23-strata-research/) was rejected by Strata's DNS-rebinding check for `host.docker.internal`; no inference occurred. The runner now resolves that Docker alias and uses Strata's permitted numeric host address, without spoofing headers or changing security settings. Production model defaults, gateways, and the shared Strata process were not changed.
+
+These backend follow-up results are separate from the 120 effective LM Studio cells above and do not change the top-three recommendations. The earlier [direct Inkling smoke test](2026-11-23-inkling-direct/) did not include Wikipedia tools and remains a separate experiment.
 
 ## Sources and next action
 

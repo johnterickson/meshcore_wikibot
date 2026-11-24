@@ -176,6 +176,28 @@ Each timestamped run folder contains `inventory.json`, `settings.json`, live `st
 
 The original all-model run remains under `test-runs/2026-11-02-model-matrix`. Its Qwen3.6 Q4_K_M and Empero Qwen3.8 35B Distill rejections came from the former byte-equality guard; corrected reruns are stored separately. Ternary Bonsai 2 27B was removed from the local inventory because it requires its own runtime fork; its original load failure is historical compatibility data, not a quality grade.
 
+### Benchmark Strata directly
+
+The harness can use Strata's OpenAI-compatible endpoint without LM Studio or a generator plugin:
+
+```powershell
+.\scripts\benchmark-strata.ps1
+.\scripts\benchmark-strata.ps1 -Model "inkling-2-mini-ud-q4_k_xl" `
+    -OutputDirectory "test-runs\my-strata-run"
+```
+
+Strata must already be serving the selected model, and the existing LocalWiki/Docker services must be healthy. The launcher builds a new gateway image and runs an isolated, automatically removed container on the existing Compose network. It does not recreate the production gateways, edit `.env`, publish benchmark listeners to the host, or load/unload/restart Strata. Both Wikipedia inference and synthetic HA tool emission go directly to Strata; Wikipedia retrieval still uses LocalWiki MCP.
+
+The same four cases, prompts, serial research tools, per-stage token caps, temperature 0.2, and 20-minute question deadlines are retained. Override `-BaseUrl` (default `http://host.docker.internal:8080/v1`), `-Model`, `-Temperature`, `-NumPredict`, or `-TimeoutSeconds`. Use `-Cases @("ha-control", "car-wash")` for a focused run. An authenticated Strata server can read `STRATA_API_KEY` from the launcher's environment; the key is not written to evidence.
+
+Inside Docker, the runner resolves `host.docker.internal` to its numeric IPv4 address and records both configured and actual endpoints. Strata permits IP-literal requests but can reject that hostname through DNS-rebinding protection. This uses the server's permitted address directly; no Host-header spoofing, allowlist changes, or authentication-policy changes are made.
+
+Each fresh output directory contains settings, model file/alias/context metadata from Strata, status, summaries, per-case responses, and gateway/tool traces. HA is emission-only and never operates a device. Research/common-sense grades remain `needs_review` pending manual grading. The shared matrix lock prevents concurrent harness runs. A timeout or transport/cancellation failure stops the batch rather than restarting a shared model or assuming its inference has stopped; remaining cases are explicitly marked not run. After a force-kill, inspect the one-off Docker container as well as the lock's container-local PID before removing a stale lock.
+
+Strata's GPU/KV placement and context-overflow policy are inherited, not asserted equivalent to the LM Studio full-GPU profile. In particular, LM Studio's per-request `truncateMiddle` override is unavailable on Strata and is logged explicitly; no shared server setting is changed. Reasoning budget is unset in the standard benchmark. For gateway requests that specify one, positive budgets map to `reasoning_budget_tokens` with medium reasoning effort; zero disables thinking because Strata's numeric zero means *unlimited*, not zero reasoning.
+
+For separately configured gateway instances, `INFERENCE_BACKEND=strata`, `STRATA_BASE_URL` (including `/v1`), optional `STRATA_API_KEY`, and explicit `DEFAULT_MODEL` select this backend. `INFERENCE_BACKEND=lmstudio` remains the default. Public compatibility routes and the private control safety policy are unchanged; structured research output is validated against the existing schemas.
+
 To benchmark Spark instead, load it in LM Studio and replace the model identifier with `spark-x2.5-4b`. For models that support a constrained private reasoning budget:
 
 ```powershell

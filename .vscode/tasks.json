@@ -2,6 +2,20 @@
 	"version": "2.0.0",
 	"tasks": [
 		{
+			"label": "Benchmark Strata directly",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-ExecutionPolicy",
+				"Bypass",
+				"-File",
+				"${workspaceFolder}\\scripts\\benchmark-strata.ps1"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
 			"label": "Benchmark all downloaded models",
 			"type": "shell",
 			"command": "powershell",

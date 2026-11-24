@@ -1,0 +1,4 @@
+{"event":"control_chat_request","requestId":1,"model":"inkling-2-mini-ud-q4_k_xl","messages":1,"tools":1,"toolNames":["HassGetState"],"history":{"requestedTools":[],"toolResults":[]},"verification":{"stateChecks":0,"stateRounds":0,"latestStates":[],"movingStates":[],"observedStates":[]},"stream":false}
+{"event":"control_chat_started","requestId":1,"waiting":0}
+{"event":"control_chat_completed","requestId":1,"model":"inkling-2-mini-ud-q4_k_xl","requestedTools":["HassGetState"],"answerCharacters":0}
+{"event":"control_chat_released","requestId":1,"waiting":0}

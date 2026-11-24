@@ -1,15 +1,17 @@
 import { timingSafeEqual } from "node:crypto";
-import { LMStudioClient, type ChatMessageInput, type PredictionResult } from "@lmstudio/sdk";
+import { LMStudioClient, type ChatMessageInput } from "@lmstudio/sdk";
 import express, { type NextFunction, type Request, type Response } from "express";
 import { z } from "zod";
 import { AsyncMutex } from "./asyncMutex.js";
 import { config, evidenceSynthesisSystemPrompt, listExtractionPrompt, reduceReviewSystemPrompt, reduceSystemPrompt, researchSystemPrompt, wikiSystemPrompt } from "./config.js";
 import { createControlGateway } from "./controlGateway.js";
+import { LMStudioInferenceModel, type InferenceModel, type ResearchPrediction } from "./inferenceModel.js";
 import { addAssessmentRepairs, buildRepairPlan, completeRepairReviewCoverage, mergeFieldResults, reduceFieldResults, repairCallBudget, repairReviewCoverageIssues, repairReviewMaxTokens, type FieldResearchResult } from "./researchRepair.js";
 import { helpMessage, isHelpRequest, parseResearchDirectives, researchModeFromMessages, type ResearchMode } from "./researchMode.js";
 import { isTransientModelError, publicResearchFailureMessage, shouldUseGroundedFallback } from "./researchResilience.js";
 import { createResearchTools, normalizeDiscoveredItems, unresolvedResearchFields, type ResearchResult } from "./researchTool.js";
 import { connectLocalWiki, createWikiTools } from "./wikiTools.js";
+import { StrataClient } from "./strataModel.js";
 
 type OllamaMessage = {
   role?: string;
@@ -32,7 +34,13 @@ type ChatBody = {
   };
 };
 
-const lmStudio = new LMStudioClient({ baseUrl: config.lmStudioBaseUrl });
+const lmStudio = config.inferenceBackend === "lmstudio" ? new LMStudioClient({ baseUrl: config.lmStudioBaseUrl }) : undefined;
+const strata = config.inferenceBackend === "strata" ? new StrataClient(config.strataBaseUrl, config.strataApiKey) : undefined;
+async function inferenceModel(name: string): Promise<InferenceModel> {
+  if (strata) return strata.model(name);
+  if (!lmStudio) throw new Error("No inference backend configured");
+  return new LMStudioInferenceModel(await lmStudio.llm.model(name));
+}
 const chatMutex = new AsyncMutex();
 let chatRequestSequence = 0;
 const app = express();
@@ -96,7 +104,7 @@ function chatMessages(messages: OllamaMessage[], mode: ResearchMode): ChatMessag
   ];
 }
 
-function doneReason(stopReason: PredictionResult["stats"]["stopReason"] | undefined) {
+function doneReason(stopReason: ResearchPrediction["stats"]["stopReason"] | undefined) {
   if (stopReason === "maxPredictedTokensReached" || stopReason === "contextLengthReached") return "length";
   if (stopReason === "failed" || stopReason === "modelUnloaded") return "error";
   return "stop";
@@ -118,7 +126,7 @@ function reasoningConfig(budget: number | undefined) {
   };
 }
 
-function predictionAnswer(prediction: PredictionResult | undefined): string {
+function predictionAnswer(prediction: ResearchPrediction | undefined): string {
   return prediction?.nonReasoningContent
     .replace(/__LM_STUDIO_INTERNAL_LSEP_SYNTHETIC_REASONING_END_[^_]+__/g, "")
     .trim() ?? "";
@@ -132,7 +140,7 @@ function isMalformedResearchAnswer(answer: string): boolean {
   return /<tool_call>|<function=|<parameter=/i.test(answer);
 }
 
-function ollamaResponse(body: ChatBody, modelName: string, predictions: PredictionResult[], seconds: number) {
+function ollamaResponse(body: ChatBody, modelName: string, predictions: ResearchPrediction[], seconds: number) {
   const finalPrediction = predictions.at(-1);
   const answer = predictionAnswer(finalPrediction);
   const thinking = finalPrediction?.reasoningContent.trim() ?? "";
@@ -163,20 +171,26 @@ function directOllamaResponse(modelName: string, content: string) {
 
 app.get("/health", async (_request, response) => {
   try {
-    await lmStudio.llm.listLoaded();
-    response.json({ status: true, backend: "lmstudio" });
+    if (strata) await strata.listModels();
+    else if (lmStudio) await lmStudio.llm.listLoaded();
+    response.json({ status: true, backend: config.inferenceBackend });
   } catch (error) {
-    response.status(503).json({ status: false, backend: "lmstudio", error: String(error) });
+    response.status(503).json({ status: false, backend: config.inferenceBackend, error: String(error) });
   }
 });
 
 app.use("/api", requireAuth);
 
 app.get("/api/version", (_request, response) => {
-  response.json({ version: "lmstudio-sdk-2.1.0" });
+  response.json({ version: strata ? "strata-openai-research-adapter-1.0.0" : "lmstudio-sdk-2.1.0" });
 });
 
 app.get("/api/tags", async (_request, response) => {
+  if (strata) {
+    response.json({ models: (await strata.listModels()).map(model => ({ name: model.id, model: model.id })) });
+    return;
+  }
+  if (!lmStudio) throw new Error("No inference backend configured");
   const models = await lmStudio.system.listDownloadedModels("llm");
   response.json({
     models: models.map(model => ({
@@ -193,6 +207,11 @@ app.get("/api/tags", async (_request, response) => {
 });
 
 app.get("/api/ps", async (_request, response) => {
+  if (strata) {
+    response.json({ models: (await strata.listModels()).map(model => ({ name: model.id, model: model.id })) });
+    return;
+  }
+  if (!lmStudio) throw new Error("No inference backend configured");
   const models = await lmStudio.llm.listLoaded();
   response.json({
     models: models.map(model => ({ name: model.identifier, model: model.identifier })),
@@ -201,6 +220,15 @@ app.get("/api/ps", async (_request, response) => {
 
 app.post("/api/show", async (request, response) => {
   const requested = request.body?.model ?? request.body?.name;
+  if (strata) {
+    if (!(await strata.listModels()).some(model => model.id === requested)) {
+      response.status(404).json({ error: `Model not found: ${requested}` });
+      return;
+    }
+    response.json({ details: { family: "strata" }, capabilities: ["completion", "tools", "thinking"] });
+    return;
+  }
+  if (!lmStudio) throw new Error("No inference backend configured");
   const models = await lmStudio.system.listDownloadedModels("llm");
   const selected = models.find(model => model.modelKey === requested);
   if (!selected) {
@@ -246,7 +274,7 @@ app.post("/api/chat", async (request: Request<unknown, unknown, ChatBody>, respo
   const researchMode = researchModeFromMessages(body.messages ?? []);
   response.locals.modelName = modelName;
   response.locals.streaming = streaming;
-  const predictions: PredictionResult[] = [];
+  const predictions: ResearchPrediction[] = [];
   console.info(JSON.stringify({
     event: "chat_request",
     requestId,
@@ -284,7 +312,7 @@ app.post("/api/chat", async (request: Request<unknown, unknown, ChatBody>, respo
   console.info(JSON.stringify({ event: "chat_started", requestId, waiting: chatMutex.waiting }));
   if (queuePosition > 0) sendProgress("Model available. Starting research.");
   try {
-  let model = await lmStudio.llm.model(modelName);
+  let model = await inferenceModel(modelName);
   const originalRequest = parseResearchDirectives([...(body.messages ?? [])]
     .reverse()
     .find(message => message.role === "user" && typeof message.content === "string")
@@ -296,7 +324,7 @@ app.post("/api/chat", async (request: Request<unknown, unknown, ChatBody>, respo
     console.info(JSON.stringify({ event: "subagent_started", requestId, index, question }));
     for (let attempt = 1; attempt <= 2; attempt += 1) {
       const { client: subagentWikiClient } = await connectLocalWiki();
-      const subagentPredictions: PredictionResult[] = [];
+      const subagentPredictions: ResearchPrediction[] = [];
       const evidence: string[] = [];
       try {
         try {
@@ -394,7 +422,7 @@ app.post("/api/chat", async (request: Request<unknown, unknown, ChatBody>, respo
           }));
           if (attempt < 2 && isTransientModelError(error)) {
             console.warn(JSON.stringify({ event: "subagent_model_reload", requestId, index, attempt }));
-            model = await lmStudio.llm.model(modelName);
+            model = await inferenceModel(modelName);
           }
         }
       } finally {
@@ -685,7 +713,7 @@ app.post("/api/chat", async (request: Request<unknown, unknown, ChatBody>, respo
       }));
       if (retryable && attempt < 2) {
         sendProgress("Model interrupted. Reloading and continuing research.");
-        model = await lmStudio.llm.model(modelName);
+        model = await inferenceModel(modelName);
         continue;
       }
       if (latestResearchResult) {
@@ -740,13 +768,14 @@ app.use((error: unknown, _request: Request, response: Response, _next: NextFunct
   response.status(503).json({ error: publicResearchFailureMessage });
 });
 
-app.listen(config.port, "0.0.0.0", () => {
-  console.info(`LM Studio gateway listening on ${config.port}`);
+app.listen(config.port, config.listenHost, () => {
+  console.info(`${config.inferenceBackend} gateway listening on ${config.port}`);
 });
 
 const controlApp = createControlGateway({
-  lmStudioHttpUrl: config.lmStudioHttpUrl,
-  lmStudioApiKey: config.lmStudioApiKey,
+  lmStudioHttpUrl: strata ? strata.baseUrl.replace(/\/v1$/, "") : config.lmStudioHttpUrl,
+  lmStudioApiKey: strata ? config.strataApiKey : config.lmStudioApiKey,
+  backend: config.inferenceBackend,
   apiKey: config.controlGatewayApiKey,
   defaultModel: config.defaultModel,
   defaultTemperature: config.defaultTemperature,
@@ -754,9 +783,9 @@ const controlApp = createControlGateway({
   mutex: chatMutex,
 });
 
-controlApp.listen(config.controlPort, "0.0.0.0", () => {
+controlApp.listen(config.controlPort, config.listenHost, () => {
   if (config.controlGatewayApiKey === config.gatewayApiKey) {
     console.warn("CONTROL_GATEWAY_API_KEY is unset; the private control listener is using GATEWAY_API_KEY.");
   }
-  console.info(`LM Studio Home Assistant control gateway listening on ${config.controlPort}`);
+  console.info(`${config.inferenceBackend} Home Assistant control gateway listening on ${config.controlPort}`);
 });

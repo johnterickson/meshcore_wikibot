@@ -1,0 +1,7 @@
+{"utc":"2026-11-24T00:58:50.516Z","event":"benchmark_started","model":"inkling-2-mini-ud-q4_k_xl","cases":["ha-control","mariners","spice-girls","car-wash"]}
+{"utc":"2026-11-24T00:58:50.571Z","event":"case_started","model":"inkling-2-mini-ud-q4_k_xl","case":"ha-control"}
+{"utc":"2026-11-24T00:59:01.470Z","event":"case_completed","model":"inkling-2-mini-ud-q4_k_xl","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":11,"done_reason":"stop"}
+{"utc":"2026-11-24T00:59:01.509Z","event":"case_started","model":"inkling-2-mini-ud-q4_k_xl","case":"mariners"}
+{"utc":"2026-11-24T01:19:01.634Z","event":"case_completed","model":"inkling-2-mini-ud-q4_k_xl","case":"mariners","execution_status":"timeout","grade":"not_run","error":"Benchmark exceeded its 1200-second deadline","wall_seconds":1200}
+{"utc":"2026-11-24T01:19:01.640Z","event":"benchmark_failed","error":"Stopping after cancellation/transport failure; shared Strata inference is not restarted or assumed idle"}
+{"utc":"2026-11-24T01:19:01.686Z","event":"benchmark_finished","completed":false,"model":"inkling-2-mini-ud-q4_k_xl","shared_model_unchanged":true}
