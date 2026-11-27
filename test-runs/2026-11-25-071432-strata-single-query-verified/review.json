@@ -1,0 +1,26 @@
+{
+  "case": "mariners",
+  "workflow": "single-agent-query-compact-citations-v2",
+  "semantic_review": "pass",
+  "answer": "Based on the provided evidence, the only active MLB team listed with 0 World Series appearances is the Seattle Mariners.",
+  "source_verification": {
+    "method": "Read-only replay of the three recorded wiki_fetch pages through the existing LocalWiki MCP server",
+    "path": "List_of_World_Series_winners",
+    "section_id": "Records_by_franchise",
+    "section_pages": [1, 2, 3],
+    "franchise_rows": 30,
+    "positive_appearance_rows": 29,
+    "zero_appearance_teams": ["Seattle Mariners"]
+  },
+  "http_status": 200,
+  "wall_seconds": 455,
+  "research_predictions": 7,
+  "evidence_synthesis_predictions": 1,
+  "parent_predictions": 0,
+  "wiki_search_calls": 3,
+  "wiki_sections_calls": 1,
+  "wiki_fetch_calls": 3,
+  "generated_tokens": 2037,
+  "original_runner_grade_preserved": "needs_review",
+  "scope": "One focused workflow validation, not a repeatability test or a replacement for historical model rankings"
+}

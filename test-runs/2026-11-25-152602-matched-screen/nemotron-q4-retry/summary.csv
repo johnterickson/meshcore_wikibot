@@ -1,0 +1,14 @@
+"model","case","execution_status","http_status","wall_seconds","grade","error","directory","answer"
+"nvidia/nemotron-3-nano-4b@q4_k_m","ha-control","completed","200","7","pass","","D:\wikibot\test-runs\2026-11-25-152602-matched-screen\nemotron-q4-retry\01-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d",""
+"nvidia/nemotron-3-nano-4b@q4_k_m","mariners","completed","200","177","needs_review","","D:\wikibot\test-runs\2026-11-25-152602-matched-screen\nemotron-q4-retry\01-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d","The Wikipedia article **“List_of_Major_League_Baseball_franchise_postseason_droughts”** lists the current postseason droughts for each MLB team. The only teams that have a non‑zero “Last appearance” (i.e., they have won a World Series) are:
+
+* Los Angeles Dodgers – last appearance 2025 World Series  
+* Toronto Blue Jays – last appearance 2025 World Series  
+
+All other active MLB franchises still show a “0” in the “Last appearance” column, meaning they have never won a World Series. Therefore, **the only active MLB teams that have never been to the World Series are every team except the Los Angeles Dodgers and Toronto Blue Jays**."
+"nvidia/nemotron-3-nano-4b@q4_k_m","spice-girls","completed","200","470","needs_review","","D:\wikibot\test-runs\2026-11-25-152602-matched-screen\nemotron-q4-retry\01-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d","Scary Spice – Melanie Brown (born 1975‑05‑29)  
+Baby Spice – Emma Bunton (born 1976‑01‑21)  
+Sporty Spice – Melanie Chisholm (born 1974‑01‑12)  
+Posh Spice – Victoria Beckham (born 1974‑04‑17)  
+Ginger Spice – Geri Halliwell (born 1972‑08‑06)"
+"nvidia/nemotron-3-nano-4b@q4_k_m","car-wash","completed","200","77","needs_review","","D:\wikibot\test-runs\2026-11-25-152602-matched-screen\nemotron-q4-retry\01-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d","The question lacks factual basis in Wikipedia articles; there is no passage supporting either driving or walking to a car wash."

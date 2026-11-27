@@ -10,7 +10,7 @@ function backend(value: string): "lmstudio" | "strata" {
   }
   return value;
 }
-const inferenceBackend = backend(process.env.INFERENCE_BACKEND ?? "lmstudio");
+const inferenceBackend = backend(process.env.INFERENCE_BACKEND ?? "strata");
 
 export const config = {
   port: Number(process.env.PORT ?? "8080"),
@@ -22,7 +22,7 @@ export const config = {
   lmStudioBaseUrl: process.env.LM_STUDIO_BASE_URL ?? "ws://host.docker.internal:1234",
   lmStudioHttpUrl: (process.env.LM_STUDIO_HTTP_URL ?? "http://host.docker.internal:1234").replace(/\/$/, ""),
   lmStudioApiKey: process.env.LM_STUDIO_API_KEY?.trim() || undefined,
-  defaultModel: inferenceBackend === "strata" ? required("DEFAULT_MODEL") : process.env.DEFAULT_MODEL ?? "nemotron-3-nano-4b",
+  defaultModel: process.env.DEFAULT_MODEL ?? (inferenceBackend === "strata" ? "inkling-2-mini-ud-q4_k_xl" : "nemotron-3-nano-4b"),
   defaultTemperature: Number(process.env.LM_STUDIO_TEMPERATURE ?? "0.2"),
   defaultMaxTokens: Number(process.env.LM_STUDIO_MAX_TOKENS ?? "2048"),
   maxPredictionRounds: Number(process.env.MAX_TOOL_ROUNDS ?? "24"),
@@ -57,9 +57,13 @@ Tool calls are cheaper and more reliable than speculative reasoning. Search spar
 
 Do not answer until fetched passages explicitly support every requested fact. Do not overthink, second-guess explicit evidence, or fill gaps from memory. If support cannot be found, state exactly what remains unsupported instead of guessing. Stop calling tools immediately once fetched evidence fully answers the question, then return a concise plain-text answer that identifies the supporting article sections. Never print or serialize tool calls as text, including XML-like <tool_call> markup. If another tool call cannot be completed within the remaining budget, return supported facts and mark the rest unknown.`;
 
+export const querySystemPrompt = `${researchSystemPrompt}
+
+For /query, research and answer the latest user request yourself. You must use wiki_fetch to verify the requested facts before giving a final answer, even when you think you already know them. Use retained conversation history only to resolve references in that request, never as factual evidence. Preserve every requested field and formatting constraint. Return the grounded answer directly; do not delegate or request a parent to rewrite it.`;
+
 export const evidenceSynthesisSystemPrompt = `Answer the question using only the supplied Wikipedia evidence. Do not call or request tools and never emit tool-call markup. State exactly what the evidence supports. If it does not establish the requested fact or relationship, say what remains unsupported instead of guessing. Return a concise plain-text answer.`;
 
-export const listExtractionPrompt = `Extract the complete list of unique real-world subjects requested by the list question from the researcher's grounded answer and fetched evidence. Use the original user request to distinguish requested subjects from related, historical, opposing, or contextual names. Emit exactly one canonical identifier per subject. When a source gives aliases, nicknames, stage names, titles, former names, or alternate labels for one subject, choose the single name that best identifies that subject for follow-up research; never emit those names as separate items. Preserve source order. When the target is a collective, include its members but never the collective itself unless it is explicitly requested as an item. Return only the items.`;
+export const listExtractionPrompt = `Extract the complete list of unique real-world subjects requested by the list question from the researcher's grounded answer and compact source citations. Raw passages remain server-side; do not infer missing members from citations or memory. Use the original user request to distinguish requested subjects from related, historical, opposing, or contextual names. Emit exactly one canonical identifier per subject. When a source gives aliases, nicknames, stage names, titles, former names, or alternate labels for one subject, choose the single name that best identifies that subject for follow-up research; never emit those names as separate items. Preserve source order. When the target is a collective, include its members but never the collective itself unless it is explicitly requested as an item. Return only the items.`;
 
 export const reduceReviewSystemPrompt = `Review mapped research records and retained discovery context before final reduction. Return only a repair plan; do not answer the user's question.
 

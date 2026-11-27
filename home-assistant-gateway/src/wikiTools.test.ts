@@ -1,6 +1,5 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import type { Client } from "@modelcontextprotocol/sdk/client/index.js";
 
 test("createWikiTools forwards MCP schemas, arguments, results, and fetched evidence", async () => {
   process.env.GATEWAY_API_KEY ??= "test-gateway-key";
@@ -27,12 +26,16 @@ test("createWikiTools forwards MCP schemas, arguments, results, and fetched evid
     }),
     callTool: async (request: { name: string; arguments?: Record<string, unknown> }) => {
       calls.push(request);
-      return { content: [{ type: "text", text: JSON.stringify(result) }] };
+      return { content: [{ type: "text" as const, text: JSON.stringify(result) }] };
     },
-  } as unknown as Client;
+  };
   const evidence: string[] = [];
+  const citations: unknown[] = [];
 
-  const tools = await createWikiTools(client, { onEvidence: value => evidence.push(value) });
+  const tools = await createWikiTools(client, { onEvidence: (value, citation) => {
+    evidence.push(value);
+    citations.push(citation);
+  } });
   assert.equal(tools.length, 1);
   const wikiFetch = tools[0];
   assert.equal(wikiFetch.type, "rawFunction");
@@ -54,4 +57,38 @@ test("createWikiTools forwards MCP schemas, arguments, results, and fetched evid
   assert.deepEqual(calls, [{ name: "wiki_fetch", arguments: arguments_ }]);
   assert.deepEqual(returned, result);
   assert.deepEqual(evidence, [result.content]);
+  assert.deepEqual(citations, [arguments_]);
+});
+
+test("wiki_fetch does not cite failed or empty evidence and normalizes omitted source defaults", async () => {
+  process.env.GATEWAY_API_KEY ??= "test-gateway-key";
+  process.env.LOCALWIKI_MCP_AUTH_TOKEN ??= "test-localwiki-token";
+  const { createWikiTools } = await import("./wikiTools.js");
+  const responses = [
+    { isError: true, value: { content: "Failed request." } },
+    { isError: false, value: { content: "" } },
+    { isError: false, value: { content: "Not evidence.", error: "Unknown section" } },
+    { isError: false, value: { content: "Fetched introduction." } },
+  ];
+  const evidence: unknown[] = [];
+  const tools = await createWikiTools({
+    listTools: async () => ({ tools: [{ name: "wiki_fetch", inputSchema: { type: "object" as const } }] }),
+    callTool: async () => {
+      const response = responses.shift();
+      assert.ok(response);
+      return { isError: response.isError, content: [{ type: "text" as const, text: JSON.stringify(response.value) }] };
+    },
+  }, { onEvidence: (content, citation) => evidence.push({ content, citation }) });
+  const fetch = tools[0];
+  assert.equal(fetch.type, "rawFunction");
+  if (fetch.type !== "rawFunction") throw new Error("Expected a raw wiki tool");
+  for (let index = 0; index < 4; index++) {
+    await fetch.implementation({ path: "Article" }, {
+      status: () => undefined, warn: () => undefined, signal: new AbortController().signal, callId: index,
+    });
+  }
+  assert.deepEqual(evidence, [{
+    content: "Fetched introduction.",
+    citation: { path: "Article", section_id: "intro", section_page: 1 },
+  }]);
 });

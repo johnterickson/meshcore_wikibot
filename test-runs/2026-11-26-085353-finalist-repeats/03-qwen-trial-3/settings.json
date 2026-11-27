@@ -1,0 +1,36 @@
+{
+  "started": "2026-11-26T17:22:37.203Z",
+  "git_head": "aad22d8c4a5f78b2f2f1cbc72325813548eb270c",
+  "model_count": 1,
+  "models": [
+    "qwen3.8-4b-distill@q4_k_m"
+  ],
+  "load_profile": {
+    "contextLength": 32768,
+    "maxParallelPredictions": 1,
+    "gpu": {
+      "ratio": "max"
+    },
+    "gpuStrictVramCap": false,
+    "autoFit": false,
+    "speculativeDraftMtp": false,
+    "speculativeDraftSimple": false,
+    "engineConfigFileContents": ""
+  },
+  "timeout_seconds": 1200,
+  "load_timeout_seconds": 600,
+  "temperature": 0.2,
+  "num_predict": 2048,
+  "reasoning_budget": null,
+  "wikiUrl": "http://127.0.0.1:58415",
+  "controlUrl": "http://127.0.0.1:58414",
+  "workflow": "single-agent-query-compact-citations-v2",
+  "gateway_image": "sha256:e57136a41e68d0177d16bbf3d320dddaf8fd3443ea6dc9c78b052071d862eb94",
+  "gateway_container": "wikibot-finalist-e7b5ec8da67b441e9e43902701fbf3ae",
+  "initial_models": [],
+  "semantic_grading": "Research and common-sense answers require manual review; HA arguments are graded exactly",
+  "model_management": "Authorized local LM Studio CLI; SDK is used for read-only profile inspection",
+  "kv_cache_placement": "Inherited from saved LM Studio load settings and recorded per model",
+  "model_verification": "Canonical GGUF file identity or unambiguous loaded variant identity; aggregate byte counts are diagnostic only",
+  "production_configuration_changed": false
+}

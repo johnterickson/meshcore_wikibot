@@ -1,0 +1,13 @@
+{"utc":"2026-11-26T16:23:05.875Z","event":"matrix_started","model_count":1,"outputDirectory":"D:\\wikibot\\test-runs\\2026-11-25-152602-matched-screen\\nemotron-q4-retry"}
+{"utc":"2026-11-26T16:23:05.895Z","event":"model_loading","model":"nvidia/nemotron-3-nano-4b@q4_k_m","identifier":"matrix-27124-1"}
+{"utc":"2026-11-26T16:23:06.679Z","event":"model_alias_resolution","model":"nvidia/nemotron-3-nano-4b@q4_k_m","cli_key":"nvidia/nemotron-3-nano-4b","verification":"GGUF file or unambiguous loaded variant identity must match before any benchmark"}
+{"utc":"2026-11-26T16:23:16.530Z","event":"model_loaded","model":"nvidia/nemotron-3-nano-4b@q4_k_m","load_seconds":10.6327964}
+{"utc":"2026-11-26T16:23:16.531Z","event":"case_started","model":"nvidia/nemotron-3-nano-4b@q4_k_m","case":"ha-control"}
+{"utc":"2026-11-26T16:23:23.083Z","event":"case_completed","model":"nvidia/nemotron-3-nano-4b@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-25-152602-matched-screen\\nemotron-q4-retry\\01-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":7}
+{"utc":"2026-11-26T16:23:23.282Z","event":"case_started","model":"nvidia/nemotron-3-nano-4b@q4_k_m","case":"mariners"}
+{"utc":"2026-11-26T16:26:20.383Z","event":"case_completed","model":"nvidia/nemotron-3-nano-4b@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-25-152602-matched-screen\\nemotron-q4-retry\\01-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d","case":"mariners","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":177}
+{"utc":"2026-11-26T16:26:20.535Z","event":"case_started","model":"nvidia/nemotron-3-nano-4b@q4_k_m","case":"spice-girls"}
+{"utc":"2026-11-26T16:34:10.071Z","event":"case_completed","model":"nvidia/nemotron-3-nano-4b@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-25-152602-matched-screen\\nemotron-q4-retry\\01-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":470}
+{"utc":"2026-11-26T16:34:10.225Z","event":"case_started","model":"nvidia/nemotron-3-nano-4b@q4_k_m","case":"car-wash"}
+{"utc":"2026-11-26T16:35:27.472Z","event":"case_completed","model":"nvidia/nemotron-3-nano-4b@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-25-152602-matched-screen\\nemotron-q4-retry\\01-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":77}
+{"utc":"2026-11-26T16:35:29.892Z","event":"matrix_finished","state":"completed","restored_models":[]}

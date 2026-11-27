@@ -1,0 +1,48 @@
+{
+  "model_key": "qwen3.8-4b-distill@q4_k_m",
+  "request": {
+    "model": "matrix-9452-1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "/new /query Who are the Spice Girls (stage names in the form \"[adjective] Spice\" and real names) and what are their birthdays YYYY/MM/DD?"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    }
+  },
+  "response": {
+    "message": {
+      "content": "## The Spice Girls\n\n| Stage Name | Real Name | Birthday (YYYY/MM/DD) |\n|---|---|---|\n| Scary Spice | Melanie Janine Brown McPhee | 1975/05/29 |\n| Sporty Spice | Melanie Jayne Chisholm | 1974/01/12 |\n| Baby Spice | Emma Lee Bunton | 1976/01/21 |\n| Ginger Spice | Geraldine Estelle Halliwell-Horner (n\u00e9e Halliwell) | 1972/08/06 |\n| Posh Spice | Victoria Caroline Adams (n\u00e9e Beckham) | 1974/04/17 |\n\nThe Spice Girls were a British girl group formed in London, England, in 1994. They are the best-selling female group of all time, having sold over 100 million records worldwide.",
+      "thinking": "I now have all five Spice Girls with their stage names and real names/birthdates:\n\n1. Mel B - \"Scary Spice\" - born 29 May 1975 \u2192 1975/05/29\n2. Melanie C - \"Sporty Spice\" - born 12 January 1974 \u2192 1974/01/12\n3. Emma Bunton - \"Baby Spice\" - born 21 January 1976 \u2192 1976/01/21\n4. Geri Halliwell - \"Ginger Spice\" - born 6 August 1972 \u2192 1972/08/06\n5. Victoria Beckham - \"Posh Spice\" - born 17 April 1974 \u2192 1974/04/17\n\nI have all the information needed to answer the question comprehensively.",
+      "role": "assistant"
+    },
+    "done_reason": "stop",
+    "prompt_eval_count": 11395,
+    "eval_count": 1517,
+    "model": "matrix-9452-1",
+    "created_at": "2026-11-26T17:21:14.619Z",
+    "done": true,
+    "total_duration": 267947266899
+  },
+  "output": {
+    "model": "matrix-9452-1",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 200,
+    "wall_seconds": 268,
+    "answer": "## The Spice Girls\n\n| Stage Name | Real Name | Birthday (YYYY/MM/DD) |\n|---|---|---|\n| Scary Spice | Melanie Janine Brown McPhee | 1975/05/29 |\n| Sporty Spice | Melanie Jayne Chisholm | 1974/01/12 |\n| Baby Spice | Emma Lee Bunton | 1976/01/21 |\n| Ginger Spice | Geraldine Estelle Halliwell-Horner (n\u00e9e Halliwell) | 1972/08/06 |\n| Posh Spice | Victoria Caroline Adams (n\u00e9e Beckham) | 1974/04/17 |\n\nThe Spice Girls were a British girl group formed in London, England, in 1994. They are the best-selling female group of all time, having sold over 100 million records worldwide.",
+    "thinking": "I now have all five Spice Girls with their stage names and real names/birthdates:\n\n1. Mel B - \"Scary Spice\" - born 29 May 1975 \u2192 1975/05/29\n2. Melanie C - \"Sporty Spice\" - born 12 January 1974 \u2192 1974/01/12\n3. Emma Bunton - \"Baby Spice\" - born 21 January 1976 \u2192 1976/01/21\n4. Geri Halliwell - \"Ginger Spice\" - born 6 August 1972 \u2192 1972/08/06\n5. Victoria Beckham - \"Posh Spice\" - born 17 April 1974 \u2192 1974/04/17\n\nI have all the information needed to answer the question comprehensively.",
+    "done_reason": "stop",
+    "prompt_eval_count": 11395,
+    "eval_count": 1517
+  },
+  "grade": {
+    "status": "needs_review"
+  }
+}

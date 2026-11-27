@@ -1,0 +1,4 @@
+{"utc":"2026-11-25T15:09:26.295Z","event":"benchmark_started","model":"inkling-2-mini-ud-q4_k_xl","cases":["mariners"]}
+{"utc":"2026-11-25T15:09:26.586Z","event":"case_started","model":"inkling-2-mini-ud-q4_k_xl","case":"mariners"}
+{"utc":"2026-11-25T15:11:31.972Z","event":"case_completed","model":"inkling-2-mini-ud-q4_k_xl","case":"mariners","execution_status":"http_or_model_error","grade":"not_run","http_status":503,"wall_seconds":125,"error":"Research was interrupted before completion. Please try again; the service is still running."}
+{"utc":"2026-11-25T15:11:32.015Z","event":"benchmark_finished","completed":true,"model":"inkling-2-mini-ud-q4_k_xl","shared_model_unchanged":true}

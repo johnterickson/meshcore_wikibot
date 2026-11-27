@@ -1,0 +1,48 @@
+{
+  "backend": "strata",
+  "request": {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "/new /query Which active MLB teams have never been to the World Series?"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    }
+  },
+  "response": {
+    "message": {
+      "content": "Only one active MLB team has never appeared in the World Series: the Seattle Mariners.\n\nThe World_Series_champions article's \"Records by_franchise\" table lists the Mariners with 0 wins, 0 losses, 0 appearances (the table's final row), while every other active franchise in the List_of_MLB_Teams \"Teams\" table (e.g., Baltimore Orioles, Boston Red Sox, New York Yankees, Tampa Bay Rays, Toronto Blue Jays, Chicago White Sox, Cleveland Guardians, Detroit Tigers, Kansas City Royals, Minnesota Twins, Athletics, Houston Astros, Los Angeles Angels, Texas Rangers, Atlanta Braves, Miami Marlins, New York Mets, Philadelphia Phillies, Washington Nationals, Chicago Cubs, Cincinnati Reds, Milwaukee Brewers, Pittsburgh Pirates, St. Louis Cardinals, Arizona Diamondbacks, Colorado Rockies, Los Angeles Dodgers, San Diego Padres, San Francisco Giants) has at least one World Series appearance.",
+      "thinking": "Now I have the full list of 30 active MLB teams and the World Series champions table. Let me cross-check.\n\nActive teams (30):\nAL East: Baltimore Orioles, Boston Red Sox, New York Yankees, Tampa Bay Rays, Toronto Blue Jays\nAL Central: Chicago White Sox, Cleveland Guardians, Detroit Tigers, Kansas City Royals, Minnesota Twins\nAL West: Athletics, Houston Astros, Los Angeles Angels, Seattle Mariners, Texas Rangers\nNL East: Atlanta Braves, Miami Marlins, New York Mets, Philadelphia Phillies, Washington Nationals\nNL Central: Chicago Cubs, Cincinnati Reds, Milwaukee Brewers, Pittsburgh Pirates, St. Louis Cardinals\nNL West: Arizona Diamondbacks, Colorado Rockies, Los Angeles Dodgers, San Diego Padres, San Francisco Giants\n\nWorld Series appearances (from table):\n- Orioles: 7 apps (1944, 1966, 1969, 1970, 1971, 1979, 1983) \u2014 yes\n- Red Sox: 13 \u2014 yes\n- Yankees: 41 \u2014 yes\n- Rays: 2 apps (2008, 2020) \u2014 yes, they've been to WS\n- Blue Jays: 3 \u2014 yes\n- White Sox: 5 \u2014 yes\n- Guardians: 6 \u2014 yes\n- Tigers: 11 \u2014 yes\n- Royals: 4 \u2014 yes\n- Twins: 6 \u2014 yes\n- Athletics: 14 \u2014 yes\n- Astros: 5 \u2014 yes\n- Angels: 1 \u2014 yes\n- Mariners: 0 \u2014 NO\n- Rangers: 3 \u2014 yes\n- Braves: 10 \u2014 yes\n- Marlins: 2 \u2014 yes\n- Mets: 5 \u2014 yes\n- Phillies: 8 \u2014 yes\n- Nationals: 1 \u2014 yes\n- Cubs: 11 \u2014 yes\n- Reds: 9 \u2014 yes\n- Brewers: 1 (1982) \u2014 yes\n- Pirates: 7 \u2014 yes\n- Cardinals: 19 \u2014 yes\n- Diamondbacks: 2 \u2014 yes\n- Rockies: 1 (2007) \u2014 yes\n- Dodgers: 23 \u2014 yes\n- Padres: 2 (1984, 1998) \u2014 yes\n- Giants: 20 \u2014 yes\n\nSo only Seattle Mariners have never been to the World Series.\n\nWait \u2014 check the Brewers: \"Seattle Pilots / Milwaukee Brewers | 0 | 1 | 1 | .000 | [1982]\" \u2014 yes, 1 appearance.\n\nRockies: 1 appearance (2007). Yes.\n\nMariners: 0 apps. Yes, only Mariners.\n\nNote the Athletics row: \"Philadelphia Athletics / Kansas City / Oakland / Athletics\" \u2014 14 apps. Yes.\n\nSo answer: Seattle Mariners only.",
+      "role": "assistant"
+    },
+    "done_reason": "stop",
+    "prompt_eval_count": 13698,
+    "eval_count": 1902,
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "created_at": "2026-11-26T17:03:05.960Z",
+    "done": true,
+    "total_duration": 528457097105
+  },
+  "output": {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 200,
+    "wall_seconds": 528,
+    "answer": "Only one active MLB team has never appeared in the World Series: the Seattle Mariners.\n\nThe World_Series_champions article's \"Records by_franchise\" table lists the Mariners with 0 wins, 0 losses, 0 appearances (the table's final row), while every other active franchise in the List_of_MLB_Teams \"Teams\" table (e.g., Baltimore Orioles, Boston Red Sox, New York Yankees, Tampa Bay Rays, Toronto Blue Jays, Chicago White Sox, Cleveland Guardians, Detroit Tigers, Kansas City Royals, Minnesota Twins, Athletics, Houston Astros, Los Angeles Angels, Texas Rangers, Atlanta Braves, Miami Marlins, New York Mets, Philadelphia Phillies, Washington Nationals, Chicago Cubs, Cincinnati Reds, Milwaukee Brewers, Pittsburgh Pirates, St. Louis Cardinals, Arizona Diamondbacks, Colorado Rockies, Los Angeles Dodgers, San Diego Padres, San Francisco Giants) has at least one World Series appearance.",
+    "thinking": "Now I have the full list of 30 active MLB teams and the World Series champions table. Let me cross-check.\n\nActive teams (30):\nAL East: Baltimore Orioles, Boston Red Sox, New York Yankees, Tampa Bay Rays, Toronto Blue Jays\nAL Central: Chicago White Sox, Cleveland Guardians, Detroit Tigers, Kansas City Royals, Minnesota Twins\nAL West: Athletics, Houston Astros, Los Angeles Angels, Seattle Mariners, Texas Rangers\nNL East: Atlanta Braves, Miami Marlins, New York Mets, Philadelphia Phillies, Washington Nationals\nNL Central: Chicago Cubs, Cincinnati Reds, Milwaukee Brewers, Pittsburgh Pirates, St. Louis Cardinals\nNL West: Arizona Diamondbacks, Colorado Rockies, Los Angeles Dodgers, San Diego Padres, San Francisco Giants\n\nWorld Series appearances (from table):\n- Orioles: 7 apps (1944, 1966, 1969, 1970, 1971, 1979, 1983) \u2014 yes\n- Red Sox: 13 \u2014 yes\n- Yankees: 41 \u2014 yes\n- Rays: 2 apps (2008, 2020) \u2014 yes, they've been to WS\n- Blue Jays: 3 \u2014 yes\n- White Sox: 5 \u2014 yes\n- Guardians: 6 \u2014 yes\n- Tigers: 11 \u2014 yes\n- Royals: 4 \u2014 yes\n- Twins: 6 \u2014 yes\n- Athletics: 14 \u2014 yes\n- Astros: 5 \u2014 yes\n- Angels: 1 \u2014 yes\n- Mariners: 0 \u2014 NO\n- Rangers: 3 \u2014 yes\n- Braves: 10 \u2014 yes\n- Marlins: 2 \u2014 yes\n- Mets: 5 \u2014 yes\n- Phillies: 8 \u2014 yes\n- Nationals: 1 \u2014 yes\n- Cubs: 11 \u2014 yes\n- Reds: 9 \u2014 yes\n- Brewers: 1 (1982) \u2014 yes\n- Pirates: 7 \u2014 yes\n- Cardinals: 19 \u2014 yes\n- Diamondbacks: 2 \u2014 yes\n- Rockies: 1 (2007) \u2014 yes\n- Dodgers: 23 \u2014 yes\n- Padres: 2 (1984, 1998) \u2014 yes\n- Giants: 20 \u2014 yes\n\nSo only Seattle Mariners have never been to the World Series.\n\nWait \u2014 check the Brewers: \"Seattle Pilots / Milwaukee Brewers | 0 | 1 | 1 | .000 | [1982]\" \u2014 yes, 1 appearance.\n\nRockies: 1 appearance (2007). Yes.\n\nMariners: 0 apps. Yes, only Mariners.\n\nNote the Athletics row: \"Philadelphia Athletics / Kansas City / Oakland / Athletics\" \u2014 14 apps. Yes.\n\nSo answer: Seattle Mariners only.",
+    "done_reason": "stop",
+    "prompt_eval_count": 13698,
+    "eval_count": 1902
+  },
+  "grade": {
+    "status": "needs_review"
+  }
+}

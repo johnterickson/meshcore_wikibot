@@ -1,0 +1,18 @@
+{
+  "model": {
+    "type": "llm",
+    "modelKey": "nvidia/nemotron-3-nano-4b@q4_k_m",
+    "path": "nvidia/nemotron-3-nano-4b",
+    "indexedModelIdentifier": "nvidia/nemotron-3-nano-4b@lmstudio-community/NVIDIA-Nemotron-3-Nano-4B-GGUF/NVIDIA-Nemotron-3-Nano-4B-Q4_K_M.gguf",
+    "sizeBytes": 2837173509,
+    "architecture": "nemotron_h",
+    "paramsString": "4.0B",
+    "maxContextLength": 1048576,
+    "quantization": {
+      "name": "Q4_K_M",
+      "bits": 4
+    },
+    "deviceIdentifier": null
+  },
+  "error": "Wrong loaded quantization for nvidia/nemotron-3-nano-4b@q4_k_m: expected Q4_K_M, got Q6_K"
+}

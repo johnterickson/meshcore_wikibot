@@ -1,0 +1,43 @@
+[
+  {
+    "model": "qwen3.8-4b-distill@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-26-085353-finalist-repeats\\02-qwen-trial-2\\01-qwen3.8-4b-distill-q4_k_m-fce7190e",
+    "case": "ha-control",
+    "execution_status": "completed",
+    "grade": "pass",
+    "http_status": 200,
+    "wall_seconds": 8,
+    "answer": ""
+  },
+  {
+    "model": "qwen3.8-4b-distill@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-26-085353-finalist-repeats\\02-qwen-trial-2\\01-qwen3.8-4b-distill-q4_k_m-fce7190e",
+    "case": "mariners",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 148,
+    "answer": "## Answer\n\nBased on the Wikipedia article \"List of World Series winners,\" the only **active** MLB team that has **never been to a World Series** (i.e., never appeared in one) is:\n\n### **Seattle Mariners**\n\nThe article explicitly states: *\"The Seattle Mariners are the only MLB franchise that has never appeared in a World Series.\"*\n\n---\n\nFor context, here's how other current teams compare:\n\n| Team | Status |\n|------|--------|\n| **Seattle Mariners** | Never appeared (never been to) |\n| Milwaukee Brewers | Appeared but never won |\n| San Diego Padres | Appeared but never won |\n| Tampa Bay Rays | Appeared but never won |\n| Colorado Rockies | Appeared but never won |\n| Miami Marlins | Appeared but never won |\n| Los Angeles Angels | Appeared and **won** (2002) |\n| Washington Nationals | Appeared and **won** (2019) |\n\nThe Mariners are the only active franchise that has never been invited to compete in a World Series."
+  },
+  {
+    "model": "qwen3.8-4b-distill@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-26-085353-finalist-repeats\\02-qwen-trial-2\\01-qwen3.8-4b-distill-q4_k_m-fce7190e",
+    "case": "spice-girls",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 268,
+    "answer": "## The Spice Girls\n\n| Stage Name | Real Name | Birthday (YYYY/MM/DD) |\n|---|---|---|\n| Scary Spice | Melanie Janine Brown McPhee | 1975/05/29 |\n| Sporty Spice | Melanie Jayne Chisholm | 1974/01/12 |\n| Baby Spice | Emma Lee Bunton | 1976/01/21 |\n| Ginger Spice | Geraldine Estelle Halliwell-Horner (n\u00e9e Halliwell) | 1972/08/06 |\n| Posh Spice | Victoria Caroline Adams (n\u00e9e Beckham) | 1974/04/17 |\n\nThe Spice Girls were a British girl group formed in London, England, in 1994. They are the best-selling female group of all time, having sold over 100 million records worldwide."
+  },
+  {
+    "model": "qwen3.8-4b-distill@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-26-085353-finalist-repeats\\02-qwen-trial-2\\01-qwen3.8-4b-distill-q4_k_m-fce7190e",
+    "case": "car-wash",
+    "execution_status": "http_or_model_error",
+    "grade": "not_run",
+    "http_status": 503,
+    "wall_seconds": 54,
+    "answer": "",
+    "error": "Research was interrupted before completion. Please try again; the service is still running."
+  }
+]

@@ -1,0 +1,2 @@
+2026-11-26T17:14:09.447784680Z {"event":"control_chat_request","requestId":1,"model":"matrix-9452-1","messages":1,"tools":1,"toolNames":["HassGetState"],"history":{"requestedTools":[],"toolResults":[]},"verification":{"stateChecks":0,"stateRounds":0,"latestStates":[],"movingStates":[],"observedStates":[]},"stream":false}
+2026-11-26T17:14:09.448306579Z {"event":"control_chat_started","requestId":1,"waiting":0}

@@ -1,0 +1,30 @@
+{
+  "started": "2026-11-25T15:09:23.468Z",
+  "backend": "strata",
+  "configured_endpoint": "http://host.docker.internal:8080/v1",
+  "endpoint": "http://192.168.65.254:8080/v1",
+  "model": "inkling-2-mini-ud-q4_k_xl",
+  "props": {
+    "model_path": "D:\\src\\4gbVramStrata-data\\models\\inkling-UD-Q4_K_XL\\Inkling-2-Mini-UD-Q4_K_XL.gguf",
+    "model_alias": "inkling-2-mini-ud-q4_k_xl",
+    "total_slots": 1,
+    "default_generation_settings": {
+      "n_ctx": 32768
+    }
+  },
+  "temperature": 0.2,
+  "num_predict": 2048,
+  "reasoning_budget": null,
+  "timeout_seconds": 1200,
+  "cases": [
+    "mariners"
+  ],
+  "routing": "Isolated gateway -> direct Strata OpenAI HTTP; existing LocalWiki MCP for all research",
+  "workflow": "single-agent-query-compact-citations-v1",
+  "prompts": "Single-agent /query; /map retains planning/review/reduction with grounded answers and compact citations; unchanged per-stage token caps",
+  "context_overflow": "Inherited Strata server policy; no per-request LM Studio truncateMiddle override",
+  "gpu_kv_profile": "Inherited Strata configuration; not asserted to match LM Studio full-GPU profile",
+  "model_management": "Already-loaded Strata model only; no loading, unloading, restart, or shared settings changes",
+  "semantic_grading": "HA tool emission graded exactly; all research/common-sense answers require manual review",
+  "production_configuration_changed": false
+}

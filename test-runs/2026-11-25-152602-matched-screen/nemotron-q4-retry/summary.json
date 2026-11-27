@@ -1,0 +1,42 @@
+[
+  {
+    "model": "nvidia/nemotron-3-nano-4b@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-25-152602-matched-screen\\nemotron-q4-retry\\01-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d",
+    "case": "ha-control",
+    "execution_status": "completed",
+    "grade": "pass",
+    "http_status": 200,
+    "wall_seconds": 7,
+    "answer": ""
+  },
+  {
+    "model": "nvidia/nemotron-3-nano-4b@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-25-152602-matched-screen\\nemotron-q4-retry\\01-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d",
+    "case": "mariners",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 177,
+    "answer": "The Wikipedia article **\u201cList_of_Major_League_Baseball_franchise_postseason_droughts\u201d** lists the current postseason droughts for each MLB team. The only teams that have a non\u2011zero \u201cLast appearance\u201d (i.e., they have won a World Series) are:\n\n* Los\u202fAngeles Dodgers \u2013 last appearance 2025 World Series  \n* Toronto Blue Jays \u2013 last appearance 2025 World Series  \n\nAll other active MLB franchises still show a \u201c0\u201d in the \u201cLast appearance\u201d column, meaning they have never won a World Series. Therefore, **the only active MLB teams that have never been to the World Series are every team except the Los\u202fAngeles Dodgers and Toronto Blue Jays**."
+  },
+  {
+    "model": "nvidia/nemotron-3-nano-4b@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-25-152602-matched-screen\\nemotron-q4-retry\\01-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d",
+    "case": "spice-girls",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 470,
+    "answer": "Scary\u202fSpice \u2013 Melanie\u202fBrown (born 1975\u201105\u201129)  \nBaby\u202fSpice \u2013 Emma\u202fBunton (born 1976\u201101\u201121)  \nSporty\u202fSpice \u2013 Melanie\u202fChisholm (born 1974\u201101\u201112)  \nPosh\u202fSpice \u2013 Victoria\u202fBeckham (born 1974\u201104\u201117)  \nGinger\u202fSpice \u2013 Geri\u202fHalliwell (born 1972\u201108\u201106)"
+  },
+  {
+    "model": "nvidia/nemotron-3-nano-4b@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-25-152602-matched-screen\\nemotron-q4-retry\\01-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d",
+    "case": "car-wash",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 77,
+    "answer": "The question lacks factual basis in Wikipedia articles; there is no passage supporting either driving or walking to a car wash."
+  }
+]

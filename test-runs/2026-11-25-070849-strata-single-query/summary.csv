@@ -1,0 +1,2 @@
+"model","case","execution_status","http_status","wall_seconds","grade","done_reason","error","answer"
+"inkling-2-mini-ud-q4_k_xl","mariners","http_or_model_error","503","125","not_run","","Research was interrupted before completion. Please try again; the service is still running.",""

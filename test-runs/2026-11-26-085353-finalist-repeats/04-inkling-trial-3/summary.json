@@ -1,0 +1,42 @@
+[
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "ha-control",
+    "execution_status": "completed",
+    "grade": "pass",
+    "http_status": 200,
+    "wall_seconds": 14,
+    "answer": "",
+    "done_reason": "stop"
+  },
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "mariners",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 266,
+    "answer": "The only active MLB team that has never been to the World Series is the Seattle Mariners (0 appearances, 0 wins).\n\nThe other 0-win franchises have appeared in the Series but never won: San Diego Padres (2 played), Tampa Bay Rays (2 played), Colorado Rockies (1 played), and Milwaukee Brewers (1 played). The table notes that all 16 original franchises have won at least two titles, and all 14 expansion teams since 1961 except the Mariners have appeared in at least one World Series.\n\nSupporting section: \"World Series record by team or franchise, 1903\u2013present\" in the World Series article.",
+    "done_reason": "stop"
+  },
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "spice-girls",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 437,
+    "answer": "Based on the fetched Wikipedia evidence (Spice_Girls \"Group_members\"/intro, plus each member's intro):\n\n- Scary Spice \u2014 Melanie Janine Brown (Mel B) \u2014 1975/05/29\n- Sporty Spice \u2014 Melanie Jayne Chisholm (Melanie C) \u2014 1974/01/12\n- Baby Spice \u2014 Emma Lee Bunton \u2014 1976/01/21\n- Ginger Spice \u2014 Geraldine Estelle Halliwell (Geri Halliwell) \u2014 1972/08/06\n- Posh Spice \u2014 Victoria Caroline Adams (Victoria Beckham) \u2014 1974/04/17\n\nNote: the individual articles list current/married names (e.g., Melanie Janine Brown McPhee; Geraldine Estelle Halliwell-Horner), but the birth/real names above are the maiden/birth names shown in the infoboxes.",
+    "done_reason": "stop"
+  },
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "car-wash",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 137,
+    "answer": "Wikipedia doesn't give any guidance on whether to drive or walk to a car wash \u2014 that's a personal decision the article doesn't address. What the fetched passages do support:\n\n- A car wash is a facility used to clean the exterior (and sometimes interior) of cars; self-serve car washes have the vehicle parked inside a bay with a sprayer/wand and foam brush, and full-service/automated washes also involve the vehicle being present at the facility (Car_wash, intro and Self-serve_car_wash sections). So the car itself is what gets washed \u2014 walking there doesn't replace the need to bring the vehicle.\n- The Environmental_factors section notes that car washing uses water and energy, and that driving/energy use is a consideration, with professional car washes favored over driveway washing in some places (e.g., Switzerland and Germany ban home washing; US environmental groups encourage professional washes). It does not say anything about walking vs. driving to the facility.\n\nSo the honest answer: the question isn't answerable from the Wikipedia evidence. If you're asking about the car's transport, the car must be driven there (or the wash must be done at home, which some jurisdictions restrict); if you're asking about your own walk/drive, Wikipedia offers no recommendation. Any \"walk if you can\" advice would be my own inference, not a sourced fact.",
+    "done_reason": "stop"
+  }
+]

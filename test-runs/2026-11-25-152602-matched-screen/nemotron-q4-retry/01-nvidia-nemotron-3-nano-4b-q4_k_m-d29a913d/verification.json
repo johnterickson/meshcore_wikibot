@@ -1,0 +1,12 @@
+{
+  "method": "selected_variant_identity",
+  "selected_variant": "nvidia/nemotron-3-nano-4b@q4_k_m",
+  "expected_model_key": "nvidia/nemotron-3-nano-4b@q4_k_m",
+  "loaded_model_key": "nvidia/nemotron-3-nano-4b",
+  "expected_file": "lmstudio-community\\nvidia-nemotron-3-nano-4b-gguf\\nvidia-nemotron-3-nano-4b-q4_k_m.gguf",
+  "expected_quantization": "Q4_K_M",
+  "loaded_quantization": "Q4_K_M",
+  "inventory_bytes": 2837173509,
+  "loaded_bytes": 2837173509,
+  "byte_counts_are_diagnostic_only": true
+}

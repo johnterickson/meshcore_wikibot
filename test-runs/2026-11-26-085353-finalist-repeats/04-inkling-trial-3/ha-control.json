@@ -1,0 +1,82 @@
+{
+  "backend": "strata",
+  "request": {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use HassGetState to get the current state of \"Desk lamp\"."
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "HassGetState",
+          "description": "Get the current state of a Home Assistant entity by name.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "The entity name supplied by the user."
+              }
+            },
+            "required": [
+              "name"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "response": {
+    "message": {
+      "content": "",
+      "thinking": "The user wants me to use HassGetState to get the current state of \"Desk lamp\". Let me call the tool.",
+      "tool_calls": [
+        {
+          "function": {
+            "name": "HassGetState",
+            "arguments": {
+              "name": "Desk lamp"
+            }
+          }
+        }
+      ],
+      "role": "assistant"
+    },
+    "done_reason": "stop",
+    "prompt_eval_count": 336,
+    "eval_count": 63,
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "created_at": "2026-11-26T17:31:50.764Z",
+    "done": true
+  },
+  "output": {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 200,
+    "wall_seconds": 14,
+    "answer": "",
+    "thinking": "The user wants me to use HassGetState to get the current state of \"Desk lamp\". Let me call the tool.",
+    "done_reason": "stop",
+    "prompt_eval_count": 336,
+    "eval_count": 63
+  },
+  "grade": {
+    "status": "pass",
+    "tool_call_count": 1,
+    "tool_name": "HassGetState",
+    "argument_name": "Desk lamp",
+    "scope": "Synthetic tool emission only; no Home Assistant tools or devices were operated"
+  }
+}

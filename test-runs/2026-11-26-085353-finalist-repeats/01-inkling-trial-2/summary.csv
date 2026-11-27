@@ -1,0 +1,21 @@
+"model","case","execution_status","http_status","wall_seconds","grade","done_reason","error","answer"
+"inkling-2-mini-ud-q4_k_xl","ha-control","completed","200","17","pass","stop","",""
+"inkling-2-mini-ud-q4_k_xl","mariners","completed","200","528","needs_review","stop","","Only one active MLB team has never appeared in the World Series: the Seattle Mariners.
+
+The World_Series_champions article's ""Records by_franchise"" table lists the Mariners with 0 wins, 0 losses, 0 appearances (the table's final row), while every other active franchise in the List_of_MLB_Teams ""Teams"" table (e.g., Baltimore Orioles, Boston Red Sox, New York Yankees, Tampa Bay Rays, Toronto Blue Jays, Chicago White Sox, Cleveland Guardians, Detroit Tigers, Kansas City Royals, Minnesota Twins, Athletics, Houston Astros, Los Angeles Angels, Texas Rangers, Atlanta Braves, Miami Marlins, New York Mets, Philadelphia Phillies, Washington Nationals, Chicago Cubs, Cincinnati Reds, Milwaukee Brewers, Pittsburgh Pirates, St. Louis Cardinals, Arizona Diamondbacks, Colorado Rockies, Los Angeles Dodgers, San Diego Padres, San Francisco Giants) has at least one World Series appearance."
+"inkling-2-mini-ud-q4_k_xl","spice-girls","completed","200","467","needs_review","stop","","The Spice Girls (per the Spice_Girls article's ""Group_members""/intro sections and each member's article intro):
+
+- Scary Spice — Melanie Janine Brown (Mel B) — 1975/05/29
+- Baby Spice — Emma Lee Bunton — 1976/01/21
+- Sporty Spice — Melanie Jayne Chisholm (Melanie C) — 1974/01/12
+- Posh Spice — Victoria Caroline Adams (Victoria Beckham) — 1974/04/17
+- Ginger Spice — Geraldine Estelle Halliwell (Geri Halliwell) — 1972/08/06
+
+Note: real names are given as birth names per the infoboxes; Melanie Janine Brown McPhee and Geraldine Estelle Halliwell-Horner are current married names, and Victoria Beckham is the married name of Victoria Caroline Adams."
+"inkling-2-mini-ud-q4_k_xl","car-wash","completed","200","165","needs_review","stop","","Based on the Wikipedia article on car washes, there is no explicit ""walk vs. drive"" recommendation — but the article describes the car wash as a facility where the vehicle itself is cleaned, so driving is the natural mode:
+
+- The intro defines a car wash as ""a facility used to clean the exterior... of cars,"" with self-service, full-service, or automated options.
+- The self-serve section says ""the vehicle is parked inside a large, sometimes covered, bay"" equipped with a trigger gun/wand and foam brush — i.e., the car is brought in and parked, not left behind.
+- The conveyor-driven/tunnel section says tunnels are ""into which customers (or attendants) drive.""
+
+So the supported answer is: you drive (or have the car driven) to the car wash — the car is the object being washed, and the article describes the vehicle being driven into the tunnel or parked in the bay. Walking to the car wash is not described as an option for getting the car there; the article does not provide any guidance on walking instead. If you're asking whether to walk to the facility itself (e.g., to a full-service wash where an attendant handles the car), the article does not address that."

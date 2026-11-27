@@ -1,0 +1,48 @@
+{
+  "backend": "strata",
+  "request": {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "/new /query Which active MLB teams have never been to the World Series?"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    }
+  },
+  "response": {
+    "message": {
+      "content": "Based on the provided evidence, the only active MLB team listed with 0 World Series appearances is the Seattle Mariners.",
+      "thinking": "",
+      "role": "assistant"
+    },
+    "done_reason": "stop",
+    "prompt_eval_count": 4592,
+    "eval_count": 2037,
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "created_at": "2026-11-25T15:22:44.688Z",
+    "done": true,
+    "total_duration": 455008024134
+  },
+  "output": {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 200,
+    "wall_seconds": 455,
+    "answer": "Based on the provided evidence, the only active MLB team listed with 0 World Series appearances is the Seattle Mariners.",
+    "thinking": "",
+    "done_reason": "stop",
+    "prompt_eval_count": 4592,
+    "eval_count": 2037
+  },
+  "grade": {
+    "status": "needs_review"
+  }
+}

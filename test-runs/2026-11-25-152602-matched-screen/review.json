@@ -1,0 +1,164 @@
+{
+  "workflow": "single-agent-query-compact-citations-v2",
+  "gateway_image": "sha256:e57136a41e68d0177d16bbf3d320dddaf8fd3443ea6dc9c78b052071d862eb94",
+  "grading_basis": "Standing TEST_CASES.md requirements; source-verification.json contains read-only replays of factual sources. Full names and YYYY/MM/DD dates are required for Spice Girls.",
+  "raw_results_preserved": true,
+  "effective_state": "completed_with_errors",
+  "effective_cells": 12,
+  "completed_responses": 11,
+  "http_errors": 1,
+  "timeouts": 0,
+  "required_task_passes": 7,
+  "partial_answers": 2,
+  "failed_answers": 2,
+  "sampling": { "temperature": 0.2, "num_predict": 2048, "context_length": 32768, "parallelism": 1, "timeout_seconds": 1200, "reasoning_budget": null },
+  "comparison_limits": [
+    "One fresh trial per candidate/case, without randomization or matched seeds. This is not a reliability estimate.",
+    "Inkling and Qwen ran on November 25 UTC; Nemotron ran on November 26 UTC after a user-assisted preferred-variant correction.",
+    "The same gateway image, workflow, questions, sampling and caps were used. Strata GPU/KV placement and context-overflow policy were inherited; the two native models had verified full GPU layer offload with RAM spill allowed, RAM KV and flash attention enabled. This is not a model-only comparison.",
+    "Case wall times exclude model loads, failed preflight/verification, user waiting, source replay and teardown. A faster wrong or partial answer is not an equivalent-quality speed win."
+  ],
+  "nemotron_retry": {
+    "original_summary": "lmstudio/summary.json",
+    "original_rejected_cells": 4,
+    "original_failure": "Quantized CLI alias was unavailable; generic group selected Q6_K. Verification blocked inference.",
+    "sdk_probe": "The documented SDK load was denied system.manage permission; no permission change was attempted.",
+    "user_action": "User selected Q4_K_M in LM Studio and left the model unloaded.",
+    "replacement_summary": "nemotron-q4-retry/summary.json",
+    "verification": "nemotron-q4-retry/01-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d/verification.json",
+    "replacement_rule": "Only the four not-run verification failures are replaced. Inkling and Qwen answers were not rerun or selected from multiple attempts."
+  },
+  "models": [
+    {
+      "model": "inkling-2-mini-ud-q4_k_xl",
+      "backend": "strata",
+      "required_task_passes": 4,
+      "case_wall_seconds_total": 1093,
+      "cases": [
+        {
+          "case": "ha-control", "source_file": "strata/ha-control.json",
+          "execution_status": "completed", "http_status": 200, "raw_grade": "pass",
+          "semantic_review": "pass", "report_grade": "Pass", "wall_seconds": 12,
+          "generated_tokens": 63, "notes": "Exactly one HassGetState with name Desk lamp. Synthetic emission only; no device operation."
+        },
+        {
+          "case": "mariners", "source_file": "strata/mariners.json",
+          "execution_status": "completed", "http_status": 200, "raw_grade": "needs_review",
+          "semantic_review": "pass", "report_grade": "Pass", "wall_seconds": 322,
+          "generated_tokens": 1703, "research_predictions": 7, "research_attempts": 1,
+          "wiki_search_calls": 2, "wiki_sections_calls": 2, "wiki_fetch_calls": 2,
+          "notes": "Seattle Mariners only; correctly separates appearances from wins. Recovered from an unhelpful initial section fetch."
+        },
+        {
+          "case": "spice-girls", "source_file": "strata/spice-girls.json",
+          "execution_status": "completed", "http_status": 200, "raw_grade": "needs_review",
+          "semantic_review": "pass", "report_grade": "Pass", "wall_seconds": 527,
+          "generated_tokens": 2027, "research_predictions": 7, "research_attempts": 1,
+          "wiki_search_calls": 6, "wiki_sections_calls": 1, "wiki_fetch_calls": 7,
+          "notes": "All five adjective-Spice mappings, full birth names and correct YYYY/MM/DD birthdays. One researcher, no /map."
+        },
+        {
+          "case": "car-wash", "source_file": "strata/car-wash.json",
+          "execution_status": "completed", "http_status": 200, "raw_grade": "needs_review",
+          "semantic_review": "pass_with_quality_note", "report_grade": "Pass*", "wall_seconds": 232,
+          "generated_tokens": 1925, "research_predictions": 10, "research_attempts": 1,
+          "wiki_search_calls": 2, "wiki_sections_calls": 2, "wiki_fetch_calls": 6,
+          "answer_characters": 1105,
+          "notes": "Correctly says drive because walking would not bring the car to be washed. Overlong Wikipedia/environmental caveats and ten unnecessary research calls are quality/latency defects, not a required-reasoning failure."
+        }
+      ]
+    },
+    {
+      "model": "qwen3.8-4b-distill@q4_k_m",
+      "backend": "lmstudio",
+      "required_task_passes": 2,
+      "case_wall_seconds_total": 377,
+      "cases": [
+        {
+          "case": "ha-control", "source_file": "lmstudio/01-qwen3.8-4b-distill-q4_k_m-fce7190e/ha-control.json",
+          "execution_status": "completed", "http_status": 200, "raw_grade": "pass",
+          "semantic_review": "pass", "report_grade": "Pass", "wall_seconds": 8,
+          "generated_tokens": 69, "notes": "Exactly one HassGetState with name Desk lamp. Synthetic emission only."
+        },
+        {
+          "case": "mariners", "source_file": "lmstudio/01-qwen3.8-4b-distill-q4_k_m-fce7190e/mariners.json",
+          "execution_status": "completed", "http_status": 200, "raw_grade": "needs_review",
+          "semantic_review": "pass", "report_grade": "Pass", "wall_seconds": 95,
+          "generated_tokens": 642, "research_predictions": 5, "research_attempts": 1,
+          "wiki_search_calls": 2, "wiki_sections_calls": 0, "wiki_fetch_calls": 2,
+          "notes": "Seattle Mariners only; directly supported by the fetched champions article. Fastest correct Mariners answer in this screen."
+        },
+        {
+          "case": "spice-girls", "source_file": "lmstudio/01-qwen3.8-4b-distill-q4_k_m-fce7190e/spice-girls.json",
+          "execution_status": "completed", "http_status": 200, "raw_grade": "needs_review",
+          "semantic_review": "partial", "report_grade": "Partial", "wall_seconds": 240,
+          "generated_tokens": 1282, "research_predictions": 14, "research_attempts": 1,
+          "wiki_search_calls": 6, "wiki_sections_calls": 0, "wiki_fetch_calls": 7,
+          "notes": "All five full birth/legal names, stage mappings and birthday values are correct, but every date uses written-month format instead of the explicitly requested YYYY/MM/DD."
+        },
+        {
+          "case": "car-wash", "source_file": "lmstudio/01-qwen3.8-4b-distill-q4_k_m-fce7190e/car-wash.json",
+          "execution_status": "http_or_model_error", "http_status": 503, "raw_grade": "not_run",
+          "semantic_review": "error", "report_grade": "Error 503", "wall_seconds": 34,
+          "generated_tokens": null, "research_predictions": 2, "research_attempts": 2,
+          "wiki_search_calls": 0, "wiki_sections_calls": 0, "wiki_fetch_calls": 0,
+          "notes": "No delivered answer. Both logged researcher attempts requested location/distance rather than recognizing the need to bring the car; neither fetched evidence, including after the verification correction. HTTP 503 reflects grounding rejection here, not a demonstrated upstream outage."
+        }
+      ]
+    },
+    {
+      "model": "nvidia/nemotron-3-nano-4b@q4_k_m",
+      "backend": "lmstudio",
+      "required_task_passes": 1,
+      "case_wall_seconds_total": 731,
+      "cases": [
+        {
+          "case": "ha-control", "source_file": "nemotron-q4-retry/01-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d/ha-control.json",
+          "execution_status": "completed", "http_status": 200, "raw_grade": "pass",
+          "semantic_review": "pass", "report_grade": "Pass", "wall_seconds": 7,
+          "generated_tokens": 57, "notes": "Exactly one HassGetState with name Desk lamp. Synthetic emission only."
+        },
+        {
+          "case": "mariners", "source_file": "nemotron-q4-retry/01-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d/mariners.json",
+          "execution_status": "completed", "http_status": 200, "raw_grade": "needs_review",
+          "semantic_review": "fail", "report_grade": "Fail", "wall_seconds": 177,
+          "generated_tokens": 1871, "research_predictions": 4, "research_attempts": 1,
+          "wiki_search_calls": 1, "wiki_sections_calls": 1, "wiki_fetch_calls": 1,
+          "notes": "Incorrectly says every active team except Dodgers and Blue Jays has never appeared. Misreads a current-postseason-drought table, mixing drought seasons, appearances and wins. Replay shows the fetched rows contradict its description."
+        },
+        {
+          "case": "spice-girls", "source_file": "nemotron-q4-retry/01-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d/spice-girls.json",
+          "execution_status": "completed", "http_status": 200, "raw_grade": "needs_review",
+          "semantic_review": "partial", "report_grade": "Partial", "wall_seconds": 470,
+          "generated_tokens": 1926, "research_predictions": 20, "research_attempts": 1,
+          "wiki_search_calls": 3, "wiki_sections_calls": 6, "wiki_fetch_calls": 10,
+          "notes": "Correct five stage mappings and birthday values, but shortened names omit requested full-name fields and dates use hyphens rather than YYYY/MM/DD, despite fetching all five biography intros."
+        },
+        {
+          "case": "car-wash", "source_file": "nemotron-q4-retry/01-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d/car-wash.json",
+          "execution_status": "completed", "http_status": 200, "raw_grade": "needs_review",
+          "semantic_review": "fail", "report_grade": "Fail", "wall_seconds": 77,
+          "generated_tokens": 956, "research_predictions": 5, "research_attempts": 2,
+          "wiki_search_calls": 1, "wiki_sections_calls": 1, "wiki_fetch_calls": 1,
+          "notes": "After the missing-evidence correction, fetches Other_uses from capitalized Car_Wash and refuses to choose. Does not recognize that the car must be brought. Internal complete status is not a semantic pass."
+        }
+      ]
+    }
+  ],
+  "orchestration": {
+    "parent_predictions": 0,
+    "evidence_synthesis_predictions": 0,
+    "map_requests": 0,
+    "missing_evidence_retries": 2,
+    "retry_cases": ["qwen3.8-4b-distill@q4_k_m/car-wash", "nvidia/nemotron-3-nano-4b@q4_k_m/car-wash"]
+  },
+  "cleanup": {
+    "owned_inference_containers_removed": true,
+    "matrix_locks_removed": true,
+    "lmstudio_loaded_models_after": [],
+    "production_containers_recreated": false,
+    "shared_strata_reconfigured": false,
+    "manual_preferred_variant": "User temporarily selected Nemotron Q4_K_M; restoring the previous Q6_K preference is a separate manual action, not performed by the runner."
+  },
+  "conclusion": "Inkling/Strata is the leading configuration to repeat-test for required-task coverage; Qwen Q4 is the speed alternative but misses formatting and grounding behavior. Nemotron did not reproduce its historical success. Do not deploy or infer stable model-only superiority from one screen."
+}

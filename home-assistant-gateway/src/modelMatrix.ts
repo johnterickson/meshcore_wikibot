@@ -32,6 +32,8 @@ const timestamp = new Date().toISOString().replace(/[:.]/g, "-");
 const outputDirectory = resolve(root, option("--output-directory", `test-runs\\${timestamp}-all-models`));
 const cli = process.env.LMS_CLI ?? (process.platform === "win32" ? "lms.exe" : "lms");
 const dryRun = args.includes("--dry-run");
+const requireEmptyInitial = process.env.MATRIX_REQUIRE_EMPTY_INITIAL_MODELS === "true";
+const gatewayContainer = process.env.MATRIX_GATEWAY_CONTAINER?.trim();
 const onlyModels = option("--models", "").split(",").filter(Boolean);
 const inventoryResult = await execute(cli, ["ls", "--llm", "--variants", "--json"], {
   cwd: root, timeout: 30_000, maxBuffer: 16 * 1024 * 1024,
@@ -84,7 +86,7 @@ type Cell = {
 };
 const cells: Cell[] = [];
 const started = new Date().toISOString();
-const lockPath = join(root, "test-runs", ".model-matrix.lock");
+const lockPath = join(resolve(process.env.MATRIX_LOCK_DIRECTORY ?? join(root, "test-runs")), ".model-matrix.lock");
 await mkdir(dirname(lockPath), { recursive: true });
 const lock = await open(lockPath, "wx");
 await lock.writeFile(benchmarkJson({ pid: process.pid, started, outputDirectory }));
@@ -153,6 +155,9 @@ async function health(url: string) {
   if (!body || typeof body !== "object" || !("status" in body) || body.status !== true) {
     throw new Error(`${url}/health did not report a healthy service`);
   }
+  if (!("backend" in body) || body.backend !== "lmstudio") {
+    throw new MatrixStateError(`Native matrix requires an LM Studio gateway at ${url}; use isolated native gateways or scripts\\benchmark-matched-models.ps1.`);
+  }
 }
 async function unloadActive() {
   if (!activeIdentifier) return;
@@ -219,7 +224,11 @@ try {
     const response = await fetch(`${url}/api/tags`, { headers: { Authorization: `Bearer ${key}` }, signal: AbortSignal.timeout(15_000) });
     if (!response.ok) throw new Error(`Gateway authentication/preflight failed at ${url}: HTTP ${response.status}`);
   }
-  for (const model of await administrative("Snapshot initial models", client.llm.listLoaded())) {
+  const initialModels = await administrative("Snapshot initial models", client.llm.listLoaded());
+  if (requireEmptyInitial && initialModels.length) {
+    throw new MatrixStateError("Matched benchmark requires an empty LM Studio state; refusing to unload unrelated models");
+  }
+  for (const model of initialModels) {
     const info = await model.getModelInfo();
     initial.push({ key: info.modelKey, identifier: model.identifier, config: await model.getLoadConfig() });
   }
@@ -229,6 +238,9 @@ try {
     started, git_head: git.stdout.trim(), model_count: models.length, models: models.map(model => model.modelKey),
     load_profile: loadConfig, timeout_seconds: timeoutSeconds, load_timeout_seconds: loadTimeoutSeconds,
     temperature, num_predict: numPredict, reasoning_budget: null, wikiUrl, controlUrl,
+    workflow: process.env.MATRIX_WORKFLOW ?? "Configured gateway workflow; not asserted by this runner",
+    gateway_image: process.env.MATRIX_GATEWAY_IMAGE,
+    gateway_container: gatewayContainer,
     initial_models: initial.map(model => ({ key: model.key, identifier: model.identifier })),
     semantic_grading: "Research and common-sense answers require manual review; HA arguments are graded exactly",
     model_management: "Authorized local LM Studio CLI; SDK is used for read-only profile inspection",
@@ -237,7 +249,11 @@ try {
     production_configuration_changed: false,
   });
   await event("matrix_started", { model_count: models.length, outputDirectory });
-  for (const model of await administrative("Inspect initial models for unload", client.llm.listLoaded())) {
+  const modelsBeforeUnload = await administrative("Inspect initial models for unload", client.llm.listLoaded());
+  if (requireEmptyInitial && modelsBeforeUnload.length) {
+    throw new MatrixStateError("Models appeared before matched benchmark loading; refusing to unload them");
+  }
+  for (const model of modelsBeforeUnload) {
     await execute(cli, ["unload", model.identifier], { cwd: root, timeout: 120_000 });
   }
   modelLoop: for (const [index, model] of models.entries()) {
@@ -323,7 +339,10 @@ try {
       await saveSummary("running", { model: model.modelKey, case: test.label, completed: true });
       await event("case_completed", { ...cell, answer: undefined });
       try {
-        const logs = await execute("docker", ["compose", "logs", "--since", start, "--until", end, "--timestamps", "--no-color", "home-assistant-gateway"], {
+        const logArgs = gatewayContainer
+          ? ["logs", "--since", start, "--until", end, "--timestamps", gatewayContainer]
+          : ["compose", "logs", "--since", start, "--until", end, "--timestamps", "--no-color", "home-assistant-gateway"];
+        const logs = await execute("docker", logArgs, {
           cwd: root, timeout: 30_000, maxBuffer: 32 * 1024 * 1024,
         });
         await writeFile(join(directory, `${test.label}-gateway.log`), logs.stdout, "utf8");

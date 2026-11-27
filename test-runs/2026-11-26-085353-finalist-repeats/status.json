@@ -1,0 +1,9 @@
+{
+  "updated": "2026-11-26T17:46:00.1932864Z",
+  "completed_responses": 14,
+  "planned_cells": 16,
+  "phase": "04-inkling-trial-3",
+  "started": "2026-11-26T16:53:53.2458348Z",
+  "attempted_cells": 16,
+  "state": "completed_with_errors"
+}

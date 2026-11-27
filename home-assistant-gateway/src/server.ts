@@ -1,15 +1,16 @@
 import { timingSafeEqual } from "node:crypto";
+import { pathToFileURL } from "node:url";
 import { LMStudioClient, type ChatMessageInput } from "@lmstudio/sdk";
 import express, { type NextFunction, type Request, type Response } from "express";
 import { z } from "zod";
 import { AsyncMutex } from "./asyncMutex.js";
-import { config, evidenceSynthesisSystemPrompt, listExtractionPrompt, reduceReviewSystemPrompt, reduceSystemPrompt, researchSystemPrompt, wikiSystemPrompt } from "./config.js";
+import { config, evidenceSynthesisSystemPrompt, listExtractionPrompt, querySystemPrompt, reduceReviewSystemPrompt, reduceSystemPrompt, researchSystemPrompt, wikiSystemPrompt } from "./config.js";
 import { createControlGateway } from "./controlGateway.js";
 import { LMStudioInferenceModel, type InferenceModel, type ResearchPrediction } from "./inferenceModel.js";
 import { addAssessmentRepairs, buildRepairPlan, completeRepairReviewCoverage, mergeFieldResults, reduceFieldResults, repairCallBudget, repairReviewCoverageIssues, repairReviewMaxTokens, type FieldResearchResult } from "./researchRepair.js";
 import { helpMessage, isHelpRequest, parseResearchDirectives, researchModeFromMessages, type ResearchMode } from "./researchMode.js";
 import { isTransientModelError, publicResearchFailureMessage, shouldUseGroundedFallback } from "./researchResilience.js";
-import { createResearchTools, normalizeDiscoveredItems, unresolvedResearchFields, type ResearchResult } from "./researchTool.js";
+import { compactResearchResult, createResearchTools, normalizeDiscoveredItems, unresolvedResearchFields, type ResearchCitation, type ResearchResult } from "./researchTool.js";
 import { connectLocalWiki, createWikiTools } from "./wikiTools.js";
 import { StrataClient } from "./strataModel.js";
 
@@ -43,7 +44,7 @@ async function inferenceModel(name: string): Promise<InferenceModel> {
 }
 const chatMutex = new AsyncMutex();
 let chatRequestSequence = 0;
-const app = express();
+export const app = express();
 
 app.use(express.json({ limit: "1mb" }));
 
@@ -82,7 +83,7 @@ function modePrompt(mode: ResearchMode): string {
     : "Request mode: /query. Use research_question for the complete request, then answer from its evidence.";
 }
 
-function chatMessages(messages: OllamaMessage[], mode: ResearchMode): ChatMessageInput[] {
+function chatMessages(messages: OllamaMessage[], systemPrompt: string): ChatMessageInput[] {
   const supportedRoles = new Set(["system", "user", "assistant"]);
   const resetIndex = historyResetIndex(messages);
   const conversation = resetIndex >= 0
@@ -92,7 +93,7 @@ function chatMessages(messages: OllamaMessage[], mode: ResearchMode): ChatMessag
     .filter(message => message.role === "system" && typeof message.content === "string")
     .map(message => message.content as string);
   return [
-    { role: "system", content: [...clientSystemPrompts, wikiSystemPrompt, modePrompt(mode)].join("\n\n") },
+    { role: "system", content: [...clientSystemPrompts, systemPrompt].join("\n\n") },
     ...conversation
       .filter(message => message.role !== "system" && message.role && supportedRoles.has(message.role) && typeof message.content === "string" && message.content.length > 0)
       .map(message => ({
@@ -275,6 +276,11 @@ app.post("/api/chat", async (request: Request<unknown, unknown, ChatBody>, respo
   response.locals.modelName = modelName;
   response.locals.streaming = streaming;
   const predictions: ResearchPrediction[] = [];
+  const researchResults: ResearchResult[] = [];
+  const querySampling = {
+    topKSampling: body.options?.top_k, topPSampling: body.options?.top_p,
+    minPSampling: body.options?.min_p, repeatPenalty: body.options?.repeat_penalty,
+  };
   console.info(JSON.stringify({
     event: "chat_request",
     requestId,
@@ -303,6 +309,18 @@ app.post("/api/chat", async (request: Request<unknown, unknown, ChatBody>, respo
       done: false,
     })}\n`);
   };
+  const completeChat = (payload: ReturnType<typeof ollamaResponse>, rounds: number) => {
+    console.info(JSON.stringify({
+      event: "chat_completed", requestId, model: modelName, researchMode, rounds,
+      retainedResearchResults: researchResults.length,
+      answerCharacters: payload.message.content.length, doneReason: payload.done_reason,
+    }));
+    if (!streaming) response.json(payload);
+    else {
+      if (!response.headersSent) response.status(200).type("application/x-ndjson");
+      response.end(`${JSON.stringify(payload)}\n`);
+    }
+  };
   const queuePosition = chatMutex.busy ? chatMutex.waiting + 1 : 0;
   if (queuePosition > 0) {
     console.info(JSON.stringify({ event: "chat_queued", requestId, position: queuePosition }));
@@ -319,30 +337,39 @@ app.post("/api/chat", async (request: Request<unknown, unknown, ChatBody>, respo
     ?.content ?? "").content;
   let subagentCount = 0;
   let latestResearchResult: ResearchResult | undefined;
-  const runResearch = async (question: string): Promise<ResearchResult> => {
+  const runResearch = async (question: string, conversation?: ChatMessageInput[]): Promise<ResearchResult> => {
     const index = ++subagentCount;
+    let queryMessages = conversation;
     console.info(JSON.stringify({ event: "subagent_started", requestId, index, question }));
     for (let attempt = 1; attempt <= 2; attempt += 1) {
       const { client: subagentWikiClient } = await connectLocalWiki();
       const subagentPredictions: ResearchPrediction[] = [];
       const evidence: string[] = [];
+      const citations: ResearchCitation[] = [];
       try {
         try {
-          const result = await model.act([
+          const result = await model.act(queryMessages ?? [
             { role: "system", content: researchSystemPrompt },
             { role: "user", content: question },
           ], await createWikiTools(subagentWikiClient, {
-            onEvidence: content => evidence.push(content),
+            onEvidence: (content, citation) => {
+              evidence.push(content);
+              citations.push(citation);
+            },
             logContext: { requestId, subagent: index, attempt },
           }), {
             temperature: body.options?.temperature ?? config.defaultTemperature,
             maxTokens: Math.min(body.options?.num_predict ?? config.defaultMaxTokens, 1536),
+            ...(conversation ? querySampling : {}),
             maxPredictionRounds: config.maxPredictionRounds,
             contextOverflowPolicy: "truncateMiddle",
             allowParallelToolExecution: false,
             signal: abortController.signal,
             raw: reasoningConfig(body.options?.reasoning_budget),
-            onPredictionCompleted: prediction => subagentPredictions.push(prediction),
+            onPredictionCompleted: prediction => {
+              subagentPredictions.push(prediction);
+              if (conversation) predictions.push(prediction);
+            },
             onToolCallRequestFinalized: (round, _callId, { toolCallRequest }) => {
               console.info(JSON.stringify({
                 event: "subagent_tool_call",
@@ -367,15 +394,18 @@ app.post("/api/chat", async (request: Request<unknown, unknown, ChatBody>, respo
               evidenceSegments: evidence.length,
             }));
             const synthesis = await model.respond([
-              { role: "system", content: evidenceSynthesisSystemPrompt },
+              ...(conversation ? chatMessages(body.messages ?? [], evidenceSynthesisSystemPrompt)
+                : [{ role: "system" as const, content: evidenceSynthesisSystemPrompt }]),
               { role: "user", content: `Question: ${question}\n\nWikipedia evidence:\n${evidence.map((value, evidenceIndex) => `[Evidence ${evidenceIndex + 1}]\n${boundedLogText(value, 3500)}`).join("\n\n")}` },
             ], {
               temperature: 0,
               maxTokens: Math.min(body.options?.num_predict ?? config.defaultMaxTokens, 1024),
+              ...(conversation ? querySampling : {}),
               signal: abortController.signal,
               raw: { fields: [{ key: "llm.prediction.reasoning.enableThinking", value: false }] },
             });
             const synthesizedAnswer = predictionAnswer(synthesis);
+            if (conversation) predictions.push(synthesis);
             if (synthesizedAnswer && !isMalformedResearchAnswer(synthesizedAnswer)) {
               answer = synthesizedAnswer;
               malformed = false;
@@ -393,6 +423,14 @@ app.post("/api/chat", async (request: Request<unknown, unknown, ChatBody>, respo
           const status = !answer || evidence.length === 0 || malformed
             ? "failed"
             : unresolved.length > 0 ? "partial" : "complete";
+          if (conversation && status === "failed" && evidence.length === 0 && attempt < 2) {
+            queryMessages = [
+              ...conversation,
+              ...(answer && !malformed ? [{ role: "assistant" as const, content: answer }] : []),
+              { role: "user", content: "The previous response had no successfully fetched Wikipedia evidence and cannot be accepted. Verify the original request using the available Wikipedia tools. Use wiki_fetch to retrieve passages supporting every requested fact before returning the answer. Search results and section listings alone are not evidence. Preserve the original requested fields and formatting; do not repeat an answer from memory." },
+            ];
+            console.warn(JSON.stringify({ event: "query_evidence_retry", requestId, index, attempt }));
+          }
           console.info(JSON.stringify({
             event: "subagent_completed",
             requestId,
@@ -408,7 +446,8 @@ app.post("/api/chat", async (request: Request<unknown, unknown, ChatBody>, respo
             executionSeconds: result.totalExecutionTimeSeconds,
           }));
           if (status !== "failed") {
-            latestResearchResult = { question, answer, status, unresolved, evidence };
+            latestResearchResult = { question, answer, status, unresolved, evidence, citations };
+            researchResults.push(latestResearchResult);
             return latestResearchResult;
           }
         } catch (error) {
@@ -441,6 +480,17 @@ app.post("/api/chat", async (request: Request<unknown, unknown, ChatBody>, respo
       evidence: [],
     };
   };
+  if (researchMode === "query") {
+    const started = performance.now();
+    sendProgress("Researching the question.");
+    const result = await runResearch(originalRequest, chatMessages(body.messages ?? [], querySystemPrompt));
+    if (result.status === "failed") throw new Error(publicResearchFailureMessage);
+    sendProgress("Research complete.");
+    const payload = ollamaResponse(body, modelName, predictions, (performance.now() - started) / 1000);
+    payload.message.content = result.answer;
+    completeChat(payload, predictions.length);
+    return;
+  }
   const listSchema = z.object({
     items: z.array(z.string().min(1)).min(1).max(50),
   });
@@ -472,11 +522,7 @@ app.post("/api/chat", async (request: Request<unknown, unknown, ChatBody>, respo
   });
   const compactResults = (results: Array<ResearchResult & { item: string }>) => results.map(result => ({
     item: result.item,
-    question: result.question,
-    answer: result.answer,
-    status: result.status,
-    unresolved: result.unresolved,
-    evidence: result.evidence.slice(0, 1).map(value => boundedLogText(value, 800)),
+    ...compactResearchResult(result),
   }));
   const tools = createResearchTools({
     mode: researchMode,
@@ -488,7 +534,7 @@ app.post("/api/chat", async (request: Request<unknown, unknown, ChatBody>, respo
       if (source.evidence.length === 0) throw new Error("List research produced no fetched evidence");
       const extraction = await model.respond([
         { role: "system", content: listExtractionPrompt },
-        { role: "user", content: `Original user request: ${originalRequest}\n\nList question: ${question}\n\nGrounded research answer:\n${source.answer}\n\nFetched evidence:\n${source.evidence.join("\n\n---\n\n")}` },
+        { role: "user", content: `Original user request: ${originalRequest}\n\nList question: ${question}\n\nGrounded research and source citations:\n${JSON.stringify(compactResearchResult(source))}` },
       ], {
         temperature: 0,
         maxTokens: 2048,
@@ -500,7 +546,7 @@ app.post("/api/chat", async (request: Request<unknown, unknown, ChatBody>, respo
       console.info(JSON.stringify({ event: "research_list_created", requestId, count: items.length, items }));
       return {
         items,
-        context: `Grounded discovery answer:\n${source.answer}\n\nDiscovery evidence:\n${source.evidence.join("\n\n---\n\n")}`,
+        context: `Grounded discovery and source citations:\n${JSON.stringify(compactResearchResult(source))}`,
       };
     },
     reduce: async (question, results, requiredFields, discoveryContext) => {
@@ -650,7 +696,7 @@ app.post("/api/chat", async (request: Request<unknown, unknown, ChatBody>, respo
   for (let attempt = 1; attempt <= 2; attempt += 1) {
     predictions.length = 0;
     try {
-      const result = await model.act(chatMessages(body.messages ?? [], researchMode), tools, {
+      const result = await model.act(chatMessages(body.messages ?? [], `${wikiSystemPrompt}\n\n${modePrompt(researchMode)}`), tools, {
         temperature: body.options?.temperature ?? config.defaultTemperature,
         maxTokens: body.options?.num_predict ?? config.defaultMaxTokens,
         maxPredictionRounds: config.maxPredictionRounds,
@@ -733,20 +779,7 @@ app.post("/api/chat", async (request: Request<unknown, unknown, ChatBody>, respo
     const payload = fallbackAnswer
       ? directOllamaResponse(modelName, fallbackAnswer)
       : ollamaResponse(body, modelName, predictions, executionSeconds);
-    console.info(JSON.stringify({
-      event: "chat_completed",
-      requestId,
-      model: modelName,
-      rounds: predictions.length,
-      answerCharacters: payload.message.content.length,
-      doneReason: payload.done_reason,
-    }));
-    if (!streaming) {
-      response.json(payload);
-    } else {
-      if (!response.headersSent) response.status(200).type("application/x-ndjson");
-      response.end(`${JSON.stringify(payload)}\n`);
-    }
+    completeChat(payload, predictions.length);
   } finally {
     releaseChat();
     console.info(JSON.stringify({ event: "chat_released", requestId, waiting: chatMutex.waiting }));
@@ -768,10 +801,6 @@ app.use((error: unknown, _request: Request, response: Response, _next: NextFunct
   response.status(503).json({ error: publicResearchFailureMessage });
 });
 
-app.listen(config.port, config.listenHost, () => {
-  console.info(`${config.inferenceBackend} gateway listening on ${config.port}`);
-});
-
 const controlApp = createControlGateway({
   lmStudioHttpUrl: strata ? strata.baseUrl.replace(/\/v1$/, "") : config.lmStudioHttpUrl,
   lmStudioApiKey: strata ? config.strataApiKey : config.lmStudioApiKey,
@@ -783,9 +812,14 @@ const controlApp = createControlGateway({
   mutex: chatMutex,
 });
 
-controlApp.listen(config.controlPort, config.listenHost, () => {
-  if (config.controlGatewayApiKey === config.gatewayApiKey) {
-    console.warn("CONTROL_GATEWAY_API_KEY is unset; the private control listener is using GATEWAY_API_KEY.");
-  }
-  console.info(`${config.inferenceBackend} Home Assistant control gateway listening on ${config.controlPort}`);
-});
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  app.listen(config.port, config.listenHost, () => {
+    console.info(`${config.inferenceBackend} gateway listening on ${config.port}`);
+  });
+  controlApp.listen(config.controlPort, config.listenHost, () => {
+    if (config.controlGatewayApiKey === config.gatewayApiKey) {
+      console.warn("CONTROL_GATEWAY_API_KEY is unset; the private control listener is using GATEWAY_API_KEY.");
+    }
+    console.info(`${config.inferenceBackend} Home Assistant control gateway listening on ${config.controlPort}`);
+  });
+}

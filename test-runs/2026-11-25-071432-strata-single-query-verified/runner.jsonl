@@ -1,0 +1,4 @@
+{"utc":"2026-11-25T15:15:09.329Z","event":"benchmark_started","model":"inkling-2-mini-ud-q4_k_xl","cases":["mariners"]}
+{"utc":"2026-11-25T15:15:09.612Z","event":"case_started","model":"inkling-2-mini-ud-q4_k_xl","case":"mariners"}
+{"utc":"2026-11-25T15:22:44.740Z","event":"case_completed","model":"inkling-2-mini-ud-q4_k_xl","case":"mariners","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":455,"done_reason":"stop"}
+{"utc":"2026-11-25T15:22:44.777Z","event":"benchmark_finished","completed":true,"model":"inkling-2-mini-ud-q4_k_xl","shared_model_unchanged":true}

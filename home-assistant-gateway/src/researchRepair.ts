@@ -245,6 +245,7 @@ export function reduceFieldResults(
       : completeFields.length > 0 ? "partial" : "failed",
     unresolved,
     evidence: fieldResults.flatMap(fieldResult => fieldResult.result.evidence),
+    citations: fieldResults.flatMap(fieldResult => fieldResult.result.citations ?? []),
   };
 }
 
@@ -261,5 +262,6 @@ export function mergeFieldResults(
     status: repaired.status === "complete" ? "complete" : existing.status === "failed" && repaired.status === "failed" ? "failed" : "partial",
     unresolved: repaired.unresolved,
     evidence: [...existing.evidence, ...repaired.evidence],
+    citations: [...(existing.citations ?? []), ...(repaired.citations ?? [])],
   };
 }

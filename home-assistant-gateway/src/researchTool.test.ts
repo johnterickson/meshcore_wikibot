@@ -1,7 +1,43 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { addAssessmentRepairs, buildRepairPlan, completeRepairReviewCoverage, mergeFieldResults, reduceFieldResults, repairCallBudget, repairReviewCoverageIssues, repairReviewMaxTokens, type RepairReview } from "./researchRepair.js";
-import { createResearchTools, discoveryQuestionBlockReason, expandResearchQuestion, normalizeDiscoveredItems, requiresAggregateFirst, researchListBlockReason, setFilterListBlockReason, unresolvedResearchFields } from "./researchTool.js";
+import { compactResearchResult, createResearchTools, discoveryQuestionBlockReason, expandResearchQuestion, normalizeDiscoveredItems, requiresAggregateFirst, researchListBlockReason, setFilterListBlockReason, unresolvedResearchFields } from "./researchTool.js";
+
+test("parent research results contain grounded answers and deduplicated citations, never raw evidence", async () => {
+  const citation = { path: "Article", section_id: "Facts", section_page: 1, rawText: "PRIVATE_CITATION_TEXT" };
+  const result = {
+    question: "Which entity qualifies?",
+    answer: "Example Entity, according to Article / Facts.",
+    status: "partial" as const,
+    unresolved: ["One field remains unsupported."],
+    evidence: ["RAW_EVIDENCE".repeat(5000)],
+    citations: [citation, citation, { path: "Article", section_id: "Facts", section_page: 2 }],
+  };
+  const tools = createResearchTools({
+    mode: "query", research: async () => result,
+    discover: async () => { throw new Error("Unexpected discovery"); },
+    reduce: async () => { throw new Error("Unexpected reduction"); },
+    progress: () => undefined, observe: () => undefined,
+  });
+  const question = tools[0];
+  assert.equal(question.type, "function");
+  if (question.type !== "function") throw new Error("Expected a research function");
+  const returned = await question.implementation({ question: result.question }, {
+    status: () => undefined, warn: () => undefined, signal: new AbortController().signal, callId: 0,
+  });
+  assert.equal(typeof returned, "string");
+  assert.deepEqual(JSON.parse(returned), {
+    question: result.question, answer: result.answer, status: "partial", unresolved: result.unresolved,
+    citations: [
+      { path: "Article", section_id: "Facts", section_page: 1 },
+      { path: "Article", section_id: "Facts", section_page: 2 },
+    ],
+  });
+  assert.ok(Buffer.byteLength(returned) < 1024);
+  assert.doesNotMatch(returned, /RAW_EVIDENCE|PRIVATE_CITATION_TEXT/);
+  assert.equal(result.evidence[0].length, 60000);
+  assert.deepEqual(compactResearchResult({ ...result, citations: undefined }).citations, []);
+});
 
 test("expandResearchQuestion replaces every item placeholder", () => {
   assert.equal(
@@ -93,7 +129,7 @@ test("reduceFieldResults folds subagents into one partial record", () => {
     {
       field: "display_label",
       question: "Research Member display label",
-      result: { question: "Research Member display label", answer: "Example Label", status: "complete", unresolved: [], evidence: ["label evidence"] },
+      result: { question: "Research Member display label", answer: "Example Label", status: "complete", unresolved: [], evidence: ["label evidence"], citations: [{ path: "Member", section_id: "Label", section_page: 1 }] },
     },
     {
       field: "official_name",
@@ -110,6 +146,7 @@ test("reduceFieldResults folds subagents into one partial record", () => {
   assert.equal(reduced.status, "partial");
   assert.deepEqual(reduced.unresolved, ["official_name"]);
   assert.deepEqual(reduced.evidence, ["label evidence", "date evidence"]);
+  assert.deepEqual(reduced.citations, [{ path: "Member", section_id: "Label", section_page: 1 }]);
   assert.deepEqual(JSON.parse(reduced.answer), {
     display_label: "Example Label",
     official_name: "No supported answer was produced.",
@@ -281,16 +318,21 @@ test("mergeFieldResults preserves the mapped record and appends repaired fields"
     status: "partial",
     unresolved: ["start_date"],
     evidence: ["original evidence"],
+    citations: [{ path: "Example_Entity", section_id: "Name", section_page: 1 }],
   }, [{
     field: "start_date",
     question: "Research only start_date",
-    result: { question: "Research only start_date", answer: "2001/02/03", status: "complete", unresolved: [], evidence: ["date evidence"] },
+    result: { question: "Research only start_date", answer: "2001/02/03", status: "complete", unresolved: [], evidence: ["date evidence"], citations: [{ path: "Example_Entity", section_id: "Date", section_page: 1 }] },
   }]);
 
   assert.match(merged.answer, /display_label: Example Label/);
   assert.match(merged.answer, /"start_date":"2001\/02\/03"/);
   assert.equal(merged.status, "complete");
   assert.deepEqual(merged.evidence, ["original evidence", "date evidence"]);
+  assert.deepEqual(merged.citations, [
+    { path: "Example_Entity", section_id: "Name", section_page: 1 },
+    { path: "Example_Entity", section_id: "Date", section_page: 1 },
+  ]);
 });
 
 test("discovery prompts require one item per unique subject", async () => {

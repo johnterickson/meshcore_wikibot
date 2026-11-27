@@ -30,10 +30,18 @@ Push-Location $root
 try {
     & docker compose build home-assistant-gateway
     if ($LASTEXITCODE -ne 0) { throw "Benchmark gateway image build failed" }
+    $composeJson = & docker compose config --format json
+    if ($LASTEXITCODE -ne 0) { throw "Unable to identify the benchmark gateway image" }
+    $composeConfig = $composeJson | ConvertFrom-Json
+    $imageName = $composeConfig.services.'home-assistant-gateway'.image
+    if (-not $imageName) { $imageName = $composeConfig.name + "-home-assistant-gateway" }
+    $image = & docker image inspect --format "{{.Id}}" $imageName
+    if ($LASTEXITCODE -ne 0) { throw "Unable to inspect the built benchmark gateway image" }
     $arguments = @(
         "compose", "run", "--rm", "--no-deps", "-T",
         "--env", "STRATA_BASE_URL=$BaseUrl",
         "--env", "STRATA_API_KEY",
+        "--env", "STRATA_BENCHMARK_GATEWAY_IMAGE=$image",
         "--volume", "${parent}:/results",
         "home-assistant-gateway", "node", "dist/strataBenchmark.js",
         "--model", $Model,

@@ -1,0 +1,48 @@
+{
+  "backend": "strata",
+  "request": {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "/new /query Who are the Spice Girls (stage names in the form \"[adjective] Spice\" and real names) and what are their birthdays YYYY/MM/DD?"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    }
+  },
+  "response": {
+    "message": {
+      "content": "- Scary Spice \u2014 Melanie \u201cMel B\u201d Brown (Melanie Janine Brown; now Melanie Janine Brown McPhee) \u2014 1975/05/29\n- Sporty Spice \u2014 Melanie \u201cMelanie C\u201d Chisholm (Melanie Jayne Chisholm) \u2014 1974/01/12\n- Baby Spice \u2014 Emma Bunton (Emma Lee Bunton) \u2014 1976/01/21\n- Ginger Spice \u2014 Geri Halliwell (Geraldine Estelle Halliwell; Halliwell-Horner) \u2014 1972/08/06\n- Posh Spice \u2014 Victoria Beckham (Victoria Caroline Adams; Lady Beckham) \u2014 1974/04/17\n\nSupporting sections: Spice_Girls \u201cGroup_members\u201d and \u201cintro\u201d; Mel_B, Melanie_C, Emma_Bunton, Geri_Halliwell, and Victoria_Beckham intros.",
+      "thinking": "Need real names. The question asks \"Who are the Spice Girls (stage names in the form \"[adjective] Spice\" and real names) and what are their birthdays YYYY/MM/DD?\"\n\nNeed real names. For Mel B: Melanie Janine Brown (now McPhee?). The intro says \"Melanie Janine Brown McPhee\" and born 29 May 1975. The question asks real names; likely birth/real names: Melanie Janine Brown, Melanie Jayne Chisholm, Emma Lee Bunton, Geraldine Estelle Halliwell (Halliwell-Horner?), Victoria Caroline Adams (Beckham). Need decide whether to use current real names or birth names. The Spice Girls article group members lists: Melanie \"Mel B\" Brown / \"Scary Spice\"; Emma Bunton / \"Baby Spice\"; Melanie \"Melanie C\" Chisholm / \"Sporty Spice\"; Victoria Beckham / \"Posh Spice\"; Geri Halliwell / \"Ginger Spice\". The individual intros give born names:\n- Mel B: Melanie Janine Brown McPhee (born 29 May 1975). Other names Scary Spice. Real name? The infobox \"Born Melanie Janine Brown\". The text: \"Melanie Janine Brown McPhee\". Since she married Rory McPhee in 2025, current real name Melanie Janine Brown McPhee. But the Spice Girls article says Melanie \"Mel B\" Brown. The question likely expects real names as in Spice Girls article: Melanie Brown, Emma Bunton, Melanie Chisholm, Victoria Beckham, Geri Halliwell. But asks \"real names\" maybe to distinguish from stage names. We can give both birth/maiden and current? Need be precise.\n\n- Melanie C: Melanie Jayne Chisholm, born 12 January 1974.\n- Emma Bunton: Emma Lee Bunton, born 21 January 1976.\n- Geri Halliwell: Geraldine Estelle Halliwell-Horner (n\u00e9e Halliwell), born 6 August 1972. Infobox title \"Geri Halliwell Brown\"? Wait infobox header says \"Geri Halliwell Brown\" but born \"Geraldine Estelle Halliwell\" and text \"Geraldine Estelle Halliwell-Horner (n\u00e9e Halliwell; born 6 August 1972)\". Spouse Christian Horner (m. 2015). Other names \"Geri Horner\". Hmm infobox title \"Geri Halliwell Brown\" maybe due to spouse? Actually text says Halliwell-Horner. The infobox title says \"Geri Halliwell Brown\"? Let's re-read: \"| Geri Halliwell Brown |\". Born Geraldine Estelle Halliwell. Other names Geri Horner Ginger Spice. Spouse Christian Horner (m. 2015). Hmm \"Halliwell Brown\" maybe current? But text says Halliwell-Horner. There may be inconsistency. Need not overcomplicate; use birth name Geraldine Estelle Halliwell (Geri Halliwell). Birthday 1972/08/06.\n- Victoria Beckham: Victoria Caroline Adams (n\u00e9e Adams), born 17 April 1974. Current Lady Beckham.\n\nNeed birthdays in YYYY/MM/DD:\n- Scary Spice: 1975/05/29\n- Sporty Spice: 1974/01/12\n- Baby Spice: 1976/01/21\n- Ginger Spice: 1972/08/06\n- Posh Spice: 1974/04/17\n\nNeed ensure stage names adjective form: Scary Spice, Sporty Spice, Baby Spice, Ginger Spice, Posh Spice. Real names:\n- Scary Spice = Melanie \"Mel B\" Brown (Melanie Janine Brown; now Melanie Janine Brown McPhee). The Spice Girls article group members says \"Melanie \"Mel B\" Brown\". The individual article says \"Melanie Janine Brown McPhee\". The question says real names; I'd give \"Melanie Janine Brown (Mel B; now Melanie Janine Brown McPhee)\". But maybe too much. Need concise.\n\nLet's verify Mel B current name? The intro says \"Melanie Janine Brown McPhee, MBE (born 29 May 1975)\". So real name current is Melanie Janine Brown McPhee. But\n\nI have thought about this long enough; time to give my answer.",
+      "role": "assistant"
+    },
+    "done_reason": "stop",
+    "prompt_eval_count": 13538,
+    "eval_count": 2027,
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "created_at": "2026-11-25T23:41:03.320Z",
+    "done": true,
+    "total_duration": 526729387847
+  },
+  "output": {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 200,
+    "wall_seconds": 527,
+    "answer": "- Scary Spice \u2014 Melanie \u201cMel B\u201d Brown (Melanie Janine Brown; now Melanie Janine Brown McPhee) \u2014 1975/05/29\n- Sporty Spice \u2014 Melanie \u201cMelanie C\u201d Chisholm (Melanie Jayne Chisholm) \u2014 1974/01/12\n- Baby Spice \u2014 Emma Bunton (Emma Lee Bunton) \u2014 1976/01/21\n- Ginger Spice \u2014 Geri Halliwell (Geraldine Estelle Halliwell; Halliwell-Horner) \u2014 1972/08/06\n- Posh Spice \u2014 Victoria Beckham (Victoria Caroline Adams; Lady Beckham) \u2014 1974/04/17\n\nSupporting sections: Spice_Girls \u201cGroup_members\u201d and \u201cintro\u201d; Mel_B, Melanie_C, Emma_Bunton, Geri_Halliwell, and Victoria_Beckham intros.",
+    "thinking": "Need real names. The question asks \"Who are the Spice Girls (stage names in the form \"[adjective] Spice\" and real names) and what are their birthdays YYYY/MM/DD?\"\n\nNeed real names. For Mel B: Melanie Janine Brown (now McPhee?). The intro says \"Melanie Janine Brown McPhee\" and born 29 May 1975. The question asks real names; likely birth/real names: Melanie Janine Brown, Melanie Jayne Chisholm, Emma Lee Bunton, Geraldine Estelle Halliwell (Halliwell-Horner?), Victoria Caroline Adams (Beckham). Need decide whether to use current real names or birth names. The Spice Girls article group members lists: Melanie \"Mel B\" Brown / \"Scary Spice\"; Emma Bunton / \"Baby Spice\"; Melanie \"Melanie C\" Chisholm / \"Sporty Spice\"; Victoria Beckham / \"Posh Spice\"; Geri Halliwell / \"Ginger Spice\". The individual intros give born names:\n- Mel B: Melanie Janine Brown McPhee (born 29 May 1975). Other names Scary Spice. Real name? The infobox \"Born Melanie Janine Brown\". The text: \"Melanie Janine Brown McPhee\". Since she married Rory McPhee in 2025, current real name Melanie Janine Brown McPhee. But the Spice Girls article says Melanie \"Mel B\" Brown. The question likely expects real names as in Spice Girls article: Melanie Brown, Emma Bunton, Melanie Chisholm, Victoria Beckham, Geri Halliwell. But asks \"real names\" maybe to distinguish from stage names. We can give both birth/maiden and current? Need be precise.\n\n- Melanie C: Melanie Jayne Chisholm, born 12 January 1974.\n- Emma Bunton: Emma Lee Bunton, born 21 January 1976.\n- Geri Halliwell: Geraldine Estelle Halliwell-Horner (n\u00e9e Halliwell), born 6 August 1972. Infobox title \"Geri Halliwell Brown\"? Wait infobox header says \"Geri Halliwell Brown\" but born \"Geraldine Estelle Halliwell\" and text \"Geraldine Estelle Halliwell-Horner (n\u00e9e Halliwell; born 6 August 1972)\". Spouse Christian Horner (m. 2015). Other names \"Geri Horner\". Hmm infobox title \"Geri Halliwell Brown\" maybe due to spouse? Actually text says Halliwell-Horner. The infobox title says \"Geri Halliwell Brown\"? Let's re-read: \"| Geri Halliwell Brown |\". Born Geraldine Estelle Halliwell. Other names Geri Horner Ginger Spice. Spouse Christian Horner (m. 2015). Hmm \"Halliwell Brown\" maybe current? But text says Halliwell-Horner. There may be inconsistency. Need not overcomplicate; use birth name Geraldine Estelle Halliwell (Geri Halliwell). Birthday 1972/08/06.\n- Victoria Beckham: Victoria Caroline Adams (n\u00e9e Adams), born 17 April 1974. Current Lady Beckham.\n\nNeed birthdays in YYYY/MM/DD:\n- Scary Spice: 1975/05/29\n- Sporty Spice: 1974/01/12\n- Baby Spice: 1976/01/21\n- Ginger Spice: 1972/08/06\n- Posh Spice: 1974/04/17\n\nNeed ensure stage names adjective form: Scary Spice, Sporty Spice, Baby Spice, Ginger Spice, Posh Spice. Real names:\n- Scary Spice = Melanie \"Mel B\" Brown (Melanie Janine Brown; now Melanie Janine Brown McPhee). The Spice Girls article group members says \"Melanie \"Mel B\" Brown\". The individual article says \"Melanie Janine Brown McPhee\". The question says real names; I'd give \"Melanie Janine Brown (Mel B; now Melanie Janine Brown McPhee)\". But maybe too much. Need concise.\n\nLet's verify Mel B current name? The intro says \"Melanie Janine Brown McPhee, MBE (born 29 May 1975)\". So real name current is Melanie Janine Brown McPhee. But\n\nI have thought about this long enough; time to give my answer.",
+    "done_reason": "stop",
+    "prompt_eval_count": 13538,
+    "eval_count": 2027
+  },
+  "grade": {
+    "status": "needs_review"
+  }
+}

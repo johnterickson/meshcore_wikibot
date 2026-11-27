@@ -1,0 +1,42 @@
+[
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "ha-control",
+    "execution_status": "completed",
+    "grade": "pass",
+    "http_status": 200,
+    "wall_seconds": 17,
+    "answer": "",
+    "done_reason": "stop"
+  },
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "mariners",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 528,
+    "answer": "Only one active MLB team has never appeared in the World Series: the Seattle Mariners.\n\nThe World_Series_champions article's \"Records by_franchise\" table lists the Mariners with 0 wins, 0 losses, 0 appearances (the table's final row), while every other active franchise in the List_of_MLB_Teams \"Teams\" table (e.g., Baltimore Orioles, Boston Red Sox, New York Yankees, Tampa Bay Rays, Toronto Blue Jays, Chicago White Sox, Cleveland Guardians, Detroit Tigers, Kansas City Royals, Minnesota Twins, Athletics, Houston Astros, Los Angeles Angels, Texas Rangers, Atlanta Braves, Miami Marlins, New York Mets, Philadelphia Phillies, Washington Nationals, Chicago Cubs, Cincinnati Reds, Milwaukee Brewers, Pittsburgh Pirates, St. Louis Cardinals, Arizona Diamondbacks, Colorado Rockies, Los Angeles Dodgers, San Diego Padres, San Francisco Giants) has at least one World Series appearance.",
+    "done_reason": "stop"
+  },
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "spice-girls",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 467,
+    "answer": "The Spice Girls (per the Spice_Girls article's \"Group_members\"/intro sections and each member's article intro):\n\n- Scary Spice \u2014 Melanie Janine Brown (Mel B) \u2014 1975/05/29\n- Baby Spice \u2014 Emma Lee Bunton \u2014 1976/01/21\n- Sporty Spice \u2014 Melanie Jayne Chisholm (Melanie C) \u2014 1974/01/12\n- Posh Spice \u2014 Victoria Caroline Adams (Victoria Beckham) \u2014 1974/04/17\n- Ginger Spice \u2014 Geraldine Estelle Halliwell (Geri Halliwell) \u2014 1972/08/06\n\nNote: real names are given as birth names per the infoboxes; Melanie Janine Brown McPhee and Geraldine Estelle Halliwell-Horner are current married names, and Victoria Beckham is the married name of Victoria Caroline Adams.",
+    "done_reason": "stop"
+  },
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "car-wash",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 165,
+    "answer": "Based on the Wikipedia article on car washes, there is no explicit \"walk vs. drive\" recommendation \u2014 but the article describes the car wash as a facility where the vehicle itself is cleaned, so driving is the natural mode:\n\n- The intro defines a car wash as \"a facility used to clean the exterior... of cars,\" with self-service, full-service, or automated options.\n- The self-serve section says \"the vehicle is parked inside a large, sometimes covered, bay\" equipped with a trigger gun/wand and foam brush \u2014 i.e., the car is brought in and parked, not left behind.\n- The conveyor-driven/tunnel section says tunnels are \"into which customers (or attendants) drive.\"\n\nSo the supported answer is: you drive (or have the car driven) to the car wash \u2014 the car is the object being washed, and the article describes the vehicle being driven into the tunnel or parked in the bay. Walking to the car wash is not described as an option for getting the car there; the article does not provide any guidance on walking instead. If you're asking whether to walk to the facility itself (e.g., to a full-service wash where an attendant handles the car), the article does not address that.",
+    "done_reason": "stop"
+  }
+]

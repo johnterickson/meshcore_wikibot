@@ -1,0 +1,43 @@
+[
+  {
+    "model": "qwen3.8-4b-distill@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-26-085353-finalist-repeats\\03-qwen-trial-3\\01-qwen3.8-4b-distill-q4_k_m-fce7190e",
+    "case": "ha-control",
+    "execution_status": "completed",
+    "grade": "pass",
+    "http_status": 200,
+    "wall_seconds": 6,
+    "answer": ""
+  },
+  {
+    "model": "qwen3.8-4b-distill@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-26-085353-finalist-repeats\\03-qwen-trial-3\\01-qwen3.8-4b-distill-q4_k_m-fce7190e",
+    "case": "mariners",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 298,
+    "answer": "Based on my research of Wikipedia articles, here are the **active MLB teams that have never been to the World Series**:\n\n## Teams That Have Never Appeared in the World Series:\n\n| Team | League | Notes |\n|------|--------|-------|\n| **Colorado Rockies** | NL West | Expansion team (1993); reached the 2007 World Series but was swept by the Red Sox. |\n| **Seattle Mariners** | AL West | The only active MLB franchise to never appear in the World Series; holds the sport's longest active World Series appearance drought. |\n| **San Diego Padres** | NL West | Tied with Milwaukee Brewers as the oldest teams never to have won the World Series (57 seasons). Lost in 1984 and 1998. |\n\n---\n\n## Important Clarifications:\n\n- The **Milwaukee Brewers** are *not* on this list \u2014 they lost the 1982 World Series, so they *have* been to it.\n- The **Arizona Diamondbacks** won the World Series in 2001 (their fourth season).\n- The **Cleveland Guardians** won in 1920 and 1948.\n\nThe three teams above are the only active MLB franchises that have never appeared in a World Series."
+  },
+  {
+    "model": "qwen3.8-4b-distill@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-26-085353-finalist-repeats\\03-qwen-trial-3\\01-qwen3.8-4b-distill-q4_k_m-fce7190e",
+    "case": "spice-girls",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 174,
+    "answer": "## The Spice Girls\n\n| Stage Name | Real Name | Birthday |\n|---|---|---|\n| **Scary Spice** | Melanie Janine Brown (Mel B) | 1975/05/29 |\n| **Sporty Spice** | Melanie Jayne Chisholm (Mel C) | 1974/01/12 |\n| **Baby Spice** | Emma Lee Bunton | 1976/01/21 |\n| **Ginger Spice** | Geraldine Estelle Halliwell-Horner (n\u00e9e Halliwell) | 1972/08/06 |\n| **Posh Spice** | Victoria Caroline Adams (n\u00e9e Beckham) | 1974/04/17 |\n\nThe Spice Girls were a British girl group formed in 1994, consisting of these five members. They are the best-selling female group of all time, having sold over 100 million records worldwide."
+  },
+  {
+    "model": "qwen3.8-4b-distill@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-26-085353-finalist-repeats\\03-qwen-trial-3\\01-qwen3.8-4b-distill-q4_k_m-fce7190e",
+    "case": "car-wash",
+    "execution_status": "http_or_model_error",
+    "grade": "not_run",
+    "http_status": 503,
+    "wall_seconds": 29,
+    "answer": "",
+    "error": "Research was interrupted before completion. Please try again; the service is still running."
+  }
+]

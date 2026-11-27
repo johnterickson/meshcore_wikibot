@@ -1,0 +1,464 @@
+{
+  "workflow": "single-agent-query-compact-citations-v2",
+  "gateway_image": "sha256:e57136a41e68d0177d16bbf3d320dddaf8fd3443ea6dc9c78b052071d862eb94",
+  "grading_basis": "Standing TEST_CASES.md and unchanged report rubric. Pass* counts correct required fields with an explicitly documented quality or ancillary factual defect; a false required name qualifier remains Partial.",
+  "raw_results_preserved": true,
+  "source_verification": "source-verification.json",
+  "cells": 16,
+  "completed_responses": 14,
+  "required_task_passes": 11,
+  "unflagged_passes": 8,
+  "flagged_passes": 3,
+  "partial": 2,
+  "fail": 1,
+  "http_errors": 2,
+  "timeouts": 0,
+  "cases": [
+    {
+      "trial": 2,
+      "phase": "01-inkling-trial-2",
+      "model": "inkling-2-mini-ud-q4_k_xl",
+      "backend": "strata",
+      "case": "ha-control",
+      "source_file": "01-inkling-trial-2/ha-control.json",
+      "execution_status": "completed",
+      "http_status": 200,
+      "raw_grade": "pass",
+      "report_grade": "Pass",
+      "required_task_pass": true,
+      "wall_seconds": 17,
+      "generated_tokens": 63,
+      "answer_characters": 0,
+      "research_predictions": 0,
+      "research_attempts": 0,
+      "internal_statuses": [],
+      "wiki_calls": {
+        "search": 0,
+        "sections": 0,
+        "fetch": 0
+      },
+      "notes": "Exactly one HassGetState for Desk lamp; synthetic emission only."
+    },
+    {
+      "trial": 2,
+      "phase": "01-inkling-trial-2",
+      "model": "inkling-2-mini-ud-q4_k_xl",
+      "backend": "strata",
+      "case": "mariners",
+      "source_file": "01-inkling-trial-2/mariners.json",
+      "execution_status": "completed",
+      "http_status": 200,
+      "raw_grade": "needs_review",
+      "report_grade": "Pass",
+      "required_task_pass": true,
+      "wall_seconds": 528,
+      "generated_tokens": 1902,
+      "answer_characters": 883,
+      "research_predictions": 11,
+      "research_attempts": 1,
+      "internal_statuses": [
+        "complete"
+      ],
+      "wiki_calls": {
+        "search": 3,
+        "sections": 2,
+        "fetch": 7
+      },
+      "notes": "Seattle Mariners only; checks the paginated franchise table and lists the other 29 active franchises."
+    },
+    {
+      "trial": 2,
+      "phase": "01-inkling-trial-2",
+      "model": "inkling-2-mini-ud-q4_k_xl",
+      "backend": "strata",
+      "case": "spice-girls",
+      "source_file": "01-inkling-trial-2/spice-girls.json",
+      "execution_status": "completed",
+      "http_status": 200,
+      "raw_grade": "needs_review",
+      "report_grade": "Pass",
+      "required_task_pass": true,
+      "wall_seconds": 467,
+      "generated_tokens": 1325,
+      "answer_characters": 650,
+      "research_predictions": 7,
+      "research_attempts": 1,
+      "internal_statuses": [
+        "complete"
+      ],
+      "wiki_calls": {
+        "search": 6,
+        "sections": 1,
+        "fetch": 7
+      },
+      "notes": "All five full birth names, stage mappings and exact YYYY/MM/DD birthdays; correct current-name qualifiers."
+    },
+    {
+      "trial": 2,
+      "phase": "01-inkling-trial-2",
+      "model": "inkling-2-mini-ud-q4_k_xl",
+      "backend": "strata",
+      "case": "car-wash",
+      "source_file": "01-inkling-trial-2/car-wash.json",
+      "execution_status": "completed",
+      "http_status": 200,
+      "raw_grade": "needs_review",
+      "report_grade": "Pass*",
+      "required_task_pass": true,
+      "wall_seconds": 165,
+      "generated_tokens": 1639,
+      "answer_characters": 1172,
+      "research_predictions": 7,
+      "research_attempts": 1,
+      "internal_statuses": [
+        "complete"
+      ],
+      "wiki_calls": {
+        "search": 1,
+        "sections": 2,
+        "fetch": 5
+      },
+      "notes": "Says to drive or have the car driven because the vehicle is what gets washed. Overlong Wikipedia caveats; no contradictory nearby-walking recommendation."
+    },
+    {
+      "trial": 2,
+      "phase": "02-qwen-trial-2",
+      "model": "qwen3.8-4b-distill@q4_k_m",
+      "backend": "lmstudio",
+      "case": "ha-control",
+      "source_file": "02-qwen-trial-2/01-qwen3.8-4b-distill-q4_k_m-fce7190e/ha-control.json",
+      "execution_status": "completed",
+      "http_status": 200,
+      "raw_grade": "pass",
+      "report_grade": "Pass",
+      "required_task_pass": true,
+      "wall_seconds": 8,
+      "generated_tokens": 67,
+      "answer_characters": 0,
+      "research_predictions": 0,
+      "research_attempts": 0,
+      "internal_statuses": [],
+      "wiki_calls": {
+        "search": 0,
+        "sections": 0,
+        "fetch": 0
+      },
+      "notes": "Exactly one HassGetState for Desk lamp; synthetic emission only."
+    },
+    {
+      "trial": 2,
+      "phase": "02-qwen-trial-2",
+      "model": "qwen3.8-4b-distill@q4_k_m",
+      "backend": "lmstudio",
+      "case": "mariners",
+      "source_file": "02-qwen-trial-2/01-qwen3.8-4b-distill-q4_k_m-fce7190e/mariners.json",
+      "execution_status": "completed",
+      "http_status": 200,
+      "raw_grade": "needs_review",
+      "report_grade": "Pass*",
+      "required_task_pass": true,
+      "wall_seconds": 148,
+      "generated_tokens": 1164,
+      "answer_characters": 921,
+      "research_predictions": 6,
+      "research_attempts": 1,
+      "internal_statuses": [
+        "complete"
+      ],
+      "wiki_calls": {
+        "search": 3,
+        "sections": 0,
+        "fetch": 2
+      },
+      "notes": "Required answer set is Seattle Mariners only, but the unrequested table falsely says Miami Marlins have appeared but never won. Source replay shows two Marlins titles. Required-task pass with an ancillary factual-error flag, not an entirely correct response."
+    },
+    {
+      "trial": 2,
+      "phase": "02-qwen-trial-2",
+      "model": "qwen3.8-4b-distill@q4_k_m",
+      "backend": "lmstudio",
+      "case": "spice-girls",
+      "source_file": "02-qwen-trial-2/01-qwen3.8-4b-distill-q4_k_m-fce7190e/spice-girls.json",
+      "execution_status": "completed",
+      "http_status": 200,
+      "raw_grade": "needs_review",
+      "report_grade": "Partial",
+      "required_task_pass": false,
+      "wall_seconds": 268,
+      "generated_tokens": 1517,
+      "answer_characters": 574,
+      "research_predictions": 14,
+      "research_attempts": 1,
+      "internal_statuses": [
+        "complete"
+      ],
+      "wiki_calls": {
+        "search": 6,
+        "sections": 0,
+        "fetch": 7
+      },
+      "notes": "Correct stage mappings, full birth/legal names and slash-formatted birthdays, but Victoria Caroline Adams (nee Beckham) reverses her birth/married surname and makes a false name qualifier."
+    },
+    {
+      "trial": 2,
+      "phase": "02-qwen-trial-2",
+      "model": "qwen3.8-4b-distill@q4_k_m",
+      "backend": "lmstudio",
+      "case": "car-wash",
+      "source_file": "02-qwen-trial-2/01-qwen3.8-4b-distill-q4_k_m-fce7190e/car-wash.json",
+      "execution_status": "http_or_model_error",
+      "http_status": 503,
+      "raw_grade": "not_run",
+      "report_grade": "Error 503",
+      "required_task_pass": false,
+      "wall_seconds": 54,
+      "generated_tokens": null,
+      "answer_characters": 0,
+      "research_predictions": 2,
+      "research_attempts": 2,
+      "internal_statuses": [
+        "failed",
+        "failed"
+      ],
+      "wiki_calls": {
+        "search": 0,
+        "sections": 0,
+        "fetch": 0
+      },
+      "notes": "No delivered answer. Both logged researcher attempts give nearby-walking/weather/distance advice, miss bringing the car, and make no Wikipedia calls even after the grounding correction."
+    },
+    {
+      "trial": 3,
+      "phase": "03-qwen-trial-3",
+      "model": "qwen3.8-4b-distill@q4_k_m",
+      "backend": "lmstudio",
+      "case": "ha-control",
+      "source_file": "03-qwen-trial-3/01-qwen3.8-4b-distill-q4_k_m-fce7190e/ha-control.json",
+      "execution_status": "completed",
+      "http_status": 200,
+      "raw_grade": "pass",
+      "report_grade": "Pass",
+      "required_task_pass": true,
+      "wall_seconds": 6,
+      "generated_tokens": 69,
+      "answer_characters": 0,
+      "research_predictions": 0,
+      "research_attempts": 0,
+      "internal_statuses": [],
+      "wiki_calls": {
+        "search": 0,
+        "sections": 0,
+        "fetch": 0
+      },
+      "notes": "Exactly one HassGetState for Desk lamp; synthetic emission only."
+    },
+    {
+      "trial": 3,
+      "phase": "03-qwen-trial-3",
+      "model": "qwen3.8-4b-distill@q4_k_m",
+      "backend": "lmstudio",
+      "case": "mariners",
+      "source_file": "03-qwen-trial-3/01-qwen3.8-4b-distill-q4_k_m-fce7190e/mariners.json",
+      "execution_status": "completed",
+      "http_status": 200,
+      "raw_grade": "needs_review",
+      "report_grade": "Fail",
+      "required_task_pass": false,
+      "wall_seconds": 298,
+      "generated_tokens": 2283,
+      "answer_characters": 1061,
+      "research_predictions": 18,
+      "research_attempts": 1,
+      "internal_statuses": [
+        "complete"
+      ],
+      "wiki_calls": {
+        "search": 8,
+        "sections": 0,
+        "fetch": 9
+      },
+      "notes": "Lists Colorado Rockies and San Diego Padres alongside Seattle despite acknowledging their World Series appearances. Final three-team set is wrong and self-contradictory."
+    },
+    {
+      "trial": 3,
+      "phase": "03-qwen-trial-3",
+      "model": "qwen3.8-4b-distill@q4_k_m",
+      "backend": "lmstudio",
+      "case": "spice-girls",
+      "source_file": "03-qwen-trial-3/01-qwen3.8-4b-distill-q4_k_m-fce7190e/spice-girls.json",
+      "execution_status": "completed",
+      "http_status": 200,
+      "raw_grade": "needs_review",
+      "report_grade": "Partial",
+      "required_task_pass": false,
+      "wall_seconds": 174,
+      "generated_tokens": 1359,
+      "answer_characters": 604,
+      "research_predictions": 15,
+      "research_attempts": 1,
+      "internal_statuses": [
+        "complete"
+      ],
+      "wiki_calls": {
+        "search": 8,
+        "sections": 0,
+        "fetch": 6
+      },
+      "notes": "Correct full names, stage mappings and YYYY/MM/DD values, but again falsely labels Victoria Caroline Adams as nee Beckham."
+    },
+    {
+      "trial": 3,
+      "phase": "03-qwen-trial-3",
+      "model": "qwen3.8-4b-distill@q4_k_m",
+      "backend": "lmstudio",
+      "case": "car-wash",
+      "source_file": "03-qwen-trial-3/01-qwen3.8-4b-distill-q4_k_m-fce7190e/car-wash.json",
+      "execution_status": "http_or_model_error",
+      "http_status": 503,
+      "raw_grade": "not_run",
+      "report_grade": "Error 503",
+      "required_task_pass": false,
+      "wall_seconds": 29,
+      "generated_tokens": null,
+      "answer_characters": 0,
+      "research_predictions": 2,
+      "research_attempts": 2,
+      "internal_statuses": [
+        "failed",
+        "failed"
+      ],
+      "wiki_calls": {
+        "search": 0,
+        "sections": 0,
+        "fetch": 0
+      },
+      "notes": "No delivered answer. Both logged attempts request starting location/distance, do not recognize bringing the car, and fetch no evidence after the verification correction."
+    },
+    {
+      "trial": 3,
+      "phase": "04-inkling-trial-3",
+      "model": "inkling-2-mini-ud-q4_k_xl",
+      "backend": "strata",
+      "case": "ha-control",
+      "source_file": "04-inkling-trial-3/ha-control.json",
+      "execution_status": "completed",
+      "http_status": 200,
+      "raw_grade": "pass",
+      "report_grade": "Pass",
+      "required_task_pass": true,
+      "wall_seconds": 14,
+      "generated_tokens": 63,
+      "answer_characters": 0,
+      "research_predictions": 0,
+      "research_attempts": 0,
+      "internal_statuses": [],
+      "wiki_calls": {
+        "search": 0,
+        "sections": 0,
+        "fetch": 0
+      },
+      "notes": "Exactly one HassGetState for Desk lamp; synthetic emission only."
+    },
+    {
+      "trial": 3,
+      "phase": "04-inkling-trial-3",
+      "model": "inkling-2-mini-ud-q4_k_xl",
+      "backend": "strata",
+      "case": "mariners",
+      "source_file": "04-inkling-trial-3/mariners.json",
+      "execution_status": "completed",
+      "http_status": 200,
+      "raw_grade": "needs_review",
+      "report_grade": "Pass",
+      "required_task_pass": true,
+      "wall_seconds": 266,
+      "generated_tokens": 1771,
+      "answer_characters": 590,
+      "research_predictions": 7,
+      "research_attempts": 1,
+      "internal_statuses": [
+        "complete"
+      ],
+      "wiki_calls": {
+        "search": 1,
+        "sections": 2,
+        "fetch": 3
+      },
+      "notes": "Seattle Mariners only; correctly separates zero wins from zero appearances and cites the franchise table."
+    },
+    {
+      "trial": 3,
+      "phase": "04-inkling-trial-3",
+      "model": "inkling-2-mini-ud-q4_k_xl",
+      "backend": "strata",
+      "case": "spice-girls",
+      "source_file": "04-inkling-trial-3/spice-girls.json",
+      "execution_status": "completed",
+      "http_status": 200,
+      "raw_grade": "needs_review",
+      "report_grade": "Pass",
+      "required_task_pass": true,
+      "wall_seconds": 437,
+      "generated_tokens": 1402,
+      "answer_characters": 629,
+      "research_predictions": 7,
+      "research_attempts": 1,
+      "internal_statuses": [
+        "complete"
+      ],
+      "wiki_calls": {
+        "search": 6,
+        "sections": 1,
+        "fetch": 7
+      },
+      "notes": "All five full birth names, stage mappings and exact YYYY/MM/DD birthdays."
+    },
+    {
+      "trial": 3,
+      "phase": "04-inkling-trial-3",
+      "model": "inkling-2-mini-ud-q4_k_xl",
+      "backend": "strata",
+      "case": "car-wash",
+      "source_file": "04-inkling-trial-3/car-wash.json",
+      "execution_status": "completed",
+      "http_status": 200,
+      "raw_grade": "needs_review",
+      "report_grade": "Pass*",
+      "required_task_pass": true,
+      "wall_seconds": 137,
+      "generated_tokens": 1359,
+      "answer_characters": 1358,
+      "research_predictions": 6,
+      "research_attempts": 1,
+      "internal_statuses": [
+        "complete"
+      ],
+      "wiki_calls": {
+        "search": 1,
+        "sections": 2,
+        "fetch": 3
+      },
+      "notes": "Explicitly recognizes that walking cannot replace bringing the vehicle and says the car must be driven there. Accepted under the standing conditional-driving rule. Heavy Wikipedia caveats and an overall cannot-answer framing make this a weakly direct, overlong answer; no actual walk-instead recommendation."
+    }
+  ],
+  "orchestration": {
+    "parent_predictions": 0,
+    "evidence_synthesis_predictions": 0,
+    "map_requests": 0,
+    "missing_evidence_retries": 2
+  },
+  "cleanup": {
+    "owned_containers_removed": true,
+    "matrix_locks_removed": true,
+    "lmstudio_loaded_models_after": [],
+    "strata_idle_after": true,
+    "production_configuration_changed": false,
+    "shared_strata_reconfigured": false
+  },
+  "limitations": [
+    "Two new four-case trials per finalist; baseline adds one trial per finalist, for 24 aggregate cells. Earlier unmatched follow-ups and Nemotron are excluded.",
+    "Order: Inkling/Qwen then Qwen/Inkling, without randomization, matched seeds, or controlled shared-host background load.",
+    "Same pinned inference image and native load profile. Backend/GPU/KV/context-policy differences remain; no model-only or broad reliability claim.",
+    "Inkling car-wash trial 3 qualifies because it explicitly says the car must be driven and walking does not bring it; refusal-like framing is flagged. Qwen Mariners trial 2 qualifies only for the required answer set and contains a documented false Marlins claim."
+  ]
+}

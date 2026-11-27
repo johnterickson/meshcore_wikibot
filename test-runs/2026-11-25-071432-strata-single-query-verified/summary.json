@@ -1,0 +1,12 @@
+[
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "mariners",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 455,
+    "answer": "Based on the provided evidence, the only active MLB team listed with 0 World Series appearances is the Seattle Mariners.",
+    "done_reason": "stop"
+  }
+]

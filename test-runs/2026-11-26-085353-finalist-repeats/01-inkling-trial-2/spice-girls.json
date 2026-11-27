@@ -1,0 +1,48 @@
+{
+  "backend": "strata",
+  "request": {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "/new /query Who are the Spice Girls (stage names in the form \"[adjective] Spice\" and real names) and what are their birthdays YYYY/MM/DD?"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    }
+  },
+  "response": {
+    "message": {
+      "content": "The Spice Girls (per the Spice_Girls article's \"Group_members\"/intro sections and each member's article intro):\n\n- Scary Spice \u2014 Melanie Janine Brown (Mel B) \u2014 1975/05/29\n- Baby Spice \u2014 Emma Lee Bunton \u2014 1976/01/21\n- Sporty Spice \u2014 Melanie Jayne Chisholm (Melanie C) \u2014 1974/01/12\n- Posh Spice \u2014 Victoria Caroline Adams (Victoria Beckham) \u2014 1974/04/17\n- Ginger Spice \u2014 Geraldine Estelle Halliwell (Geri Halliwell) \u2014 1972/08/06\n\nNote: real names are given as birth names per the infoboxes; Melanie Janine Brown McPhee and Geraldine Estelle Halliwell-Horner are current married names, and Victoria Beckham is the married name of Victoria Caroline Adams.",
+      "thinking": "I have all the info. Need to answer with stage names in form \"[adjective] Spice\" and real names, plus birthdays YYYY/MM/DD.\n\n- Scary Spice: Melanie Janine Brown (Mel B), born 1975-05-29 \u2192 1975/05/29\n- Baby Spice: Emma Lee Bunton, born 1976-01-21 \u2192 1976/01/21\n- Sporty Spice: Melanie Jayne Chisholm (Melanie C), born 1974-01-12 \u2192 1974/01/12\n- Posh Spice: Victoria Caroline Adams (Victoria Beckham), born 1974-04-17 \u2192 1974/04/17\n- Ginger Spice: Geraldine Estelle Halliwell (Geri Halliwell), born 1972-08-06 \u2192 1972/08/06\n\nReal names: The question asks \"real names\". For Mel B, real name Melanie Janine Brown (now Melanie Janine Brown McPhee). For Melanie C, Melanie Jayne Chisholm. For Emma Bunton, Emma Lee Bunton. For Victoria Beckham, Victoria Caroline Adams (n\u00e9e Adams) \u2014 married name Victoria Beckham. For Geri Halliwell, Geraldine Estelle Halliwell (Halliwell-Horner). I'll give birth names as listed in infobox.\n\nNote the Spice Girls article lists stage names: Mel B \"Scary Spice\", Emma Bunton \"Baby Spice\", Melanie C \"Sporty Spice\", Victoria Beckham \"Posh Spice\", Geri Halliwell \"Ginger Spice\". Good.\n\nFormat: concise plain-text answer identifying supporting article sections.",
+      "role": "assistant"
+    },
+    "done_reason": "stop",
+    "prompt_eval_count": 13538,
+    "eval_count": 1325,
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "created_at": "2026-11-26T17:10:53.384Z",
+    "done": true,
+    "total_duration": 467319568945
+  },
+  "output": {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 200,
+    "wall_seconds": 467,
+    "answer": "The Spice Girls (per the Spice_Girls article's \"Group_members\"/intro sections and each member's article intro):\n\n- Scary Spice \u2014 Melanie Janine Brown (Mel B) \u2014 1975/05/29\n- Baby Spice \u2014 Emma Lee Bunton \u2014 1976/01/21\n- Sporty Spice \u2014 Melanie Jayne Chisholm (Melanie C) \u2014 1974/01/12\n- Posh Spice \u2014 Victoria Caroline Adams (Victoria Beckham) \u2014 1974/04/17\n- Ginger Spice \u2014 Geraldine Estelle Halliwell (Geri Halliwell) \u2014 1972/08/06\n\nNote: real names are given as birth names per the infoboxes; Melanie Janine Brown McPhee and Geraldine Estelle Halliwell-Horner are current married names, and Victoria Beckham is the married name of Victoria Caroline Adams.",
+    "thinking": "I have all the info. Need to answer with stage names in form \"[adjective] Spice\" and real names, plus birthdays YYYY/MM/DD.\n\n- Scary Spice: Melanie Janine Brown (Mel B), born 1975-05-29 \u2192 1975/05/29\n- Baby Spice: Emma Lee Bunton, born 1976-01-21 \u2192 1976/01/21\n- Sporty Spice: Melanie Jayne Chisholm (Melanie C), born 1974-01-12 \u2192 1974/01/12\n- Posh Spice: Victoria Caroline Adams (Victoria Beckham), born 1974-04-17 \u2192 1974/04/17\n- Ginger Spice: Geraldine Estelle Halliwell (Geri Halliwell), born 1972-08-06 \u2192 1972/08/06\n\nReal names: The question asks \"real names\". For Mel B, real name Melanie Janine Brown (now Melanie Janine Brown McPhee). For Melanie C, Melanie Jayne Chisholm. For Emma Bunton, Emma Lee Bunton. For Victoria Beckham, Victoria Caroline Adams (n\u00e9e Adams) \u2014 married name Victoria Beckham. For Geri Halliwell, Geraldine Estelle Halliwell (Halliwell-Horner). I'll give birth names as listed in infobox.\n\nNote the Spice Girls article lists stage names: Mel B \"Scary Spice\", Emma Bunton \"Baby Spice\", Melanie C \"Sporty Spice\", Victoria Beckham \"Posh Spice\", Geri Halliwell \"Ginger Spice\". Good.\n\nFormat: concise plain-text answer identifying supporting article sections.",
+    "done_reason": "stop",
+    "prompt_eval_count": 13538,
+    "eval_count": 1325
+  },
+  "grade": {
+    "status": "needs_review"
+  }
+}

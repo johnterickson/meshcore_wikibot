@@ -1,0 +1,22 @@
+"model","case","execution_status","http_status","wall_seconds","grade","done_reason","error","answer"
+"inkling-2-mini-ud-q4_k_xl","ha-control","completed","200","12","pass","stop","",""
+"inkling-2-mini-ud-q4_k_xl","mariners","completed","200","322","needs_review","stop","","Based on the ""World Series record by team or franchise, 1903–present"" table in the World Series article, the only active MLB team with **0 World Series appearances** is the **Seattle Mariners** (0 series played, 0 wins).
+
+The other active teams that have never won a title but have appeared in the Series are: San Diego Padres (2 played, 0 wins), Tampa Bay Rays (2 played, 0 wins), Colorado Rockies (1 played, 0 wins), and Milwaukee Brewers (1 played, 0 wins). The Athletics franchise is listed with 14 series played (last 1990), so it has been to the Series.
+
+So, the answer to ""never been to the World Series"" is: **Seattle Mariners** only."
+"inkling-2-mini-ud-q4_k_xl","spice-girls","completed","200","527","needs_review","stop","","- Scary Spice — Melanie “Mel B” Brown (Melanie Janine Brown; now Melanie Janine Brown McPhee) — 1975/05/29
+- Sporty Spice — Melanie “Melanie C” Chisholm (Melanie Jayne Chisholm) — 1974/01/12
+- Baby Spice — Emma Bunton (Emma Lee Bunton) — 1976/01/21
+- Ginger Spice — Geri Halliwell (Geraldine Estelle Halliwell; Halliwell-Horner) — 1972/08/06
+- Posh Spice — Victoria Beckham (Victoria Caroline Adams; Lady Beckham) — 1974/04/17
+
+Supporting sections: Spice_Girls “Group_members” and “intro”; Mel_B, Melanie_C, Emma_Bunton, Geri_Halliwell, and Victoria_Beckham intros."
+"inkling-2-mini-ud-q4_k_xl","car-wash","completed","200","232","needs_review","stop","","Wikipedia doesn't give explicit guidance on whether to drive or walk to a car wash. What the article supports:
+
+- A car wash is ""a facility used to clean the exterior, and in some cases the interior, of cars"" (intro).
+- Conveyor-driven/tunnel car washes ""consist of tunnel-like buildings into which customers (or attendants) drive"" (Conveyor-driven/tunnel car wash).
+- Self-serve car washes have ""the vehicle ... parked inside a large, sometimes covered, bay"" (Self-serve car wash).
+- The environmental section contrasts professional car washes with driveway washing (and notes some countries ban home washing), but it says nothing about walking to a car wash.
+
+So the supported answer is: you'd normally drive, since the vehicle being washed is the thing that goes into the wash (tunnel or self-serve bay). Walking to a car wash isn't addressed by the article — and walking there wouldn't get your car cleaned, since the car is the object being washed. If you want a low-impact option, the article's environmental guidance is to use a professional car wash rather than wash at home/driveway, not to walk."

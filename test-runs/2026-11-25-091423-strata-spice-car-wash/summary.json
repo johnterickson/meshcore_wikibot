@@ -1,0 +1,22 @@
+[
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "spice-girls",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 455,
+    "answer": "The Spice Girls (per the Spice Girls article and each member's article):\n\n- Scary Spice \u2014 Mel B (Melanie \"Mel B\" Brown), real name Melanie Janine Brown \u2014 1975/05/29\n- Baby Spice \u2014 Emma Bunton \u2014 real name Emma Lee Bunton \u2014 1976/01/21\n- Sporty Spice \u2014 Melanie C (Melanie \"Melanie C\" Chisholm) \u2014 real name Melanie Jayne Chisholm \u2014 1974/01/12\n- Posh Spice \u2014 Victoria Beckham \u2014 real name Victoria Caroline Adams (Lady Beckham) \u2014 1974/04/17\n- Ginger Spice \u2014 Geri Halliwell \u2014 real name Geraldine Estelle Halliwell (Halliwell-Horner) \u2014 1972/08/06\n\nSupporting sections: Spice_Girls \"Group_members\"/intro; Mel_B, Emma_Bunton, Melanie_C, Victoria_Beckham, Geri_Halliwell intros (birth dates and nicknames).",
+    "done_reason": "stop"
+  },
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "car-wash",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 172,
+    "answer": "Wikipedia doesn't directly answer \"should I drive or walk to the car wash.\" What the fetched article (Car_wash, intro and Environmental_factors sections) supports:\n\n- A car wash is a facility used to clean the exterior (and sometimes interior) of cars \u2014 self-service, full-service, or fully automated. Since the car itself is the thing being cleaned, the vehicle must be present at the facility, which implies driving rather than walking for your own car.\n- The article's environmental guidance is about where washing happens, not how you get there: it discourages driveway/home washing (some countries ban it; US groups encourage professional car washes over driveway washing) because professional washes capture contaminants (phosphates, oil/grease, lead) before water reaches storm drains.\n\nWhat's not supported by the article: any explicit recommendation on driving vs. walking to a car wash, or any environmental comparison of the two modes of travel. The only walk-adjacent case the article mentions is charity/fundraiser car washes, where people pay volunteers to wash cars \u2014 but it doesn't say whether attendees should drive or walk.\n\nSo the honest answer: for your own car, you'd drive (the car has to be at the wash); the article offers no drive-vs-walk guidance, and any environmental claim about walking would be unsupported.",
+    "done_reason": "stop"
+  }
+]

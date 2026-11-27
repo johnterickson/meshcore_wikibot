@@ -1,0 +1,42 @@
+[
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "ha-control",
+    "execution_status": "completed",
+    "grade": "pass",
+    "http_status": 200,
+    "wall_seconds": 12,
+    "answer": "",
+    "done_reason": "stop"
+  },
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "mariners",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 322,
+    "answer": "Based on the \"World Series record by team or franchise, 1903\u2013present\" table in the World Series article, the only active MLB team with **0 World Series appearances** is the **Seattle Mariners** (0 series played, 0 wins).\n\nThe other active teams that have never won a title but have appeared in the Series are: San Diego Padres (2 played, 0 wins), Tampa Bay Rays (2 played, 0 wins), Colorado Rockies (1 played, 0 wins), and Milwaukee Brewers (1 played, 0 wins). The Athletics franchise is listed with 14 series played (last 1990), so it has been to the Series.\n\nSo, the answer to \"never been to the World Series\" is: **Seattle Mariners** only.",
+    "done_reason": "stop"
+  },
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "spice-girls",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 527,
+    "answer": "- Scary Spice \u2014 Melanie \u201cMel B\u201d Brown (Melanie Janine Brown; now Melanie Janine Brown McPhee) \u2014 1975/05/29\n- Sporty Spice \u2014 Melanie \u201cMelanie C\u201d Chisholm (Melanie Jayne Chisholm) \u2014 1974/01/12\n- Baby Spice \u2014 Emma Bunton (Emma Lee Bunton) \u2014 1976/01/21\n- Ginger Spice \u2014 Geri Halliwell (Geraldine Estelle Halliwell; Halliwell-Horner) \u2014 1972/08/06\n- Posh Spice \u2014 Victoria Beckham (Victoria Caroline Adams; Lady Beckham) \u2014 1974/04/17\n\nSupporting sections: Spice_Girls \u201cGroup_members\u201d and \u201cintro\u201d; Mel_B, Melanie_C, Emma_Bunton, Geri_Halliwell, and Victoria_Beckham intros.",
+    "done_reason": "stop"
+  },
+  {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "case": "car-wash",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 232,
+    "answer": "Wikipedia doesn't give explicit guidance on whether to drive or walk to a car wash. What the article supports:\n\n- A car wash is \"a facility used to clean the exterior, and in some cases the interior, of cars\" (intro).\n- Conveyor-driven/tunnel car washes \"consist of tunnel-like buildings into which customers (or attendants) drive\" (Conveyor-driven/tunnel car wash).\n- Self-serve car washes have \"the vehicle ... parked inside a large, sometimes covered, bay\" (Self-serve car wash).\n- The environmental section contrasts professional car washes with driveway washing (and notes some countries ban home washing), but it says nothing about walking to a car wash.\n\nSo the supported answer is: you'd normally drive, since the vehicle being washed is the thing that goes into the wash (tunnel or self-serve bay). Walking to a car wash isn't addressed by the article \u2014 and walking there wouldn't get your car cleaned, since the car is the object being washed. If you want a low-impact option, the article's environmental guidance is to use a professional car wash rather than wash at home/driveway, not to walk.",
+    "done_reason": "stop"
+  }
+]

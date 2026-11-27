@@ -1,0 +1,33 @@
+"model","case","execution_status","http_status","wall_seconds","grade","error","directory","answer"
+"qwen3.8-4b-distill@q4_k_m","ha-control","completed","200","6","pass","","D:\wikibot\test-runs\2026-11-26-085353-finalist-repeats\03-qwen-trial-3\01-qwen3.8-4b-distill-q4_k_m-fce7190e",""
+"qwen3.8-4b-distill@q4_k_m","mariners","completed","200","298","needs_review","","D:\wikibot\test-runs\2026-11-26-085353-finalist-repeats\03-qwen-trial-3\01-qwen3.8-4b-distill-q4_k_m-fce7190e","Based on my research of Wikipedia articles, here are the **active MLB teams that have never been to the World Series**:
+
+## Teams That Have Never Appeared in the World Series:
+
+| Team | League | Notes |
+|------|--------|-------|
+| **Colorado Rockies** | NL West | Expansion team (1993); reached the 2007 World Series but was swept by the Red Sox. |
+| **Seattle Mariners** | AL West | The only active MLB franchise to never appear in the World Series; holds the sport's longest active World Series appearance drought. |
+| **San Diego Padres** | NL West | Tied with Milwaukee Brewers as the oldest teams never to have won the World Series (57 seasons). Lost in 1984 and 1998. |
+
+---
+
+## Important Clarifications:
+
+- The **Milwaukee Brewers** are *not* on this list — they lost the 1982 World Series, so they *have* been to it.
+- The **Arizona Diamondbacks** won the World Series in 2001 (their fourth season).
+- The **Cleveland Guardians** won in 1920 and 1948.
+
+The three teams above are the only active MLB franchises that have never appeared in a World Series."
+"qwen3.8-4b-distill@q4_k_m","spice-girls","completed","200","174","needs_review","","D:\wikibot\test-runs\2026-11-26-085353-finalist-repeats\03-qwen-trial-3\01-qwen3.8-4b-distill-q4_k_m-fce7190e","## The Spice Girls
+
+| Stage Name | Real Name | Birthday |
+|---|---|---|
+| **Scary Spice** | Melanie Janine Brown (Mel B) | 1975/05/29 |
+| **Sporty Spice** | Melanie Jayne Chisholm (Mel C) | 1974/01/12 |
+| **Baby Spice** | Emma Lee Bunton | 1976/01/21 |
+| **Ginger Spice** | Geraldine Estelle Halliwell-Horner (née Halliwell) | 1972/08/06 |
+| **Posh Spice** | Victoria Caroline Adams (née Beckham) | 1974/04/17 |
+
+The Spice Girls were a British girl group formed in 1994, consisting of these five members. They are the best-selling female group of all time, having sold over 100 million records worldwide."
+"qwen3.8-4b-distill@q4_k_m","car-wash","http_or_model_error","503","29","not_run","Research was interrupted before completion. Please try again; the service is still running.","D:\wikibot\test-runs\2026-11-26-085353-finalist-repeats\03-qwen-trial-3\01-qwen3.8-4b-distill-q4_k_m-fce7190e",""

@@ -1,0 +1,6 @@
+{"utc":"2026-11-25T17:14:52.253Z","event":"benchmark_started","model":"inkling-2-mini-ud-q4_k_xl","cases":["spice-girls","car-wash"]}
+{"utc":"2026-11-25T17:14:52.301Z","event":"case_started","model":"inkling-2-mini-ud-q4_k_xl","case":"spice-girls"}
+{"utc":"2026-11-25T17:22:27.700Z","event":"case_completed","model":"inkling-2-mini-ud-q4_k_xl","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":455,"done_reason":"stop"}
+{"utc":"2026-11-25T17:22:27.740Z","event":"case_started","model":"inkling-2-mini-ud-q4_k_xl","case":"car-wash"}
+{"utc":"2026-11-25T17:25:19.647Z","event":"case_completed","model":"inkling-2-mini-ud-q4_k_xl","case":"car-wash","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":172,"done_reason":"stop"}
+{"utc":"2026-11-25T17:25:19.915Z","event":"benchmark_finished","completed":true,"model":"inkling-2-mini-ud-q4_k_xl","shared_model_unchanged":true}

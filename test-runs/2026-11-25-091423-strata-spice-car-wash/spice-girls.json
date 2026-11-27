@@ -1,0 +1,48 @@
+{
+  "backend": "strata",
+  "request": {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "/new /query Who are the Spice Girls (stage names in the form \"[adjective] Spice\" and real names) and what are their birthdays YYYY/MM/DD?"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    }
+  },
+  "response": {
+    "message": {
+      "content": "The Spice Girls (per the Spice Girls article and each member's article):\n\n- Scary Spice \u2014 Mel B (Melanie \"Mel B\" Brown), real name Melanie Janine Brown \u2014 1975/05/29\n- Baby Spice \u2014 Emma Bunton \u2014 real name Emma Lee Bunton \u2014 1976/01/21\n- Sporty Spice \u2014 Melanie C (Melanie \"Melanie C\" Chisholm) \u2014 real name Melanie Jayne Chisholm \u2014 1974/01/12\n- Posh Spice \u2014 Victoria Beckham \u2014 real name Victoria Caroline Adams (Lady Beckham) \u2014 1974/04/17\n- Ginger Spice \u2014 Geri Halliwell \u2014 real name Geraldine Estelle Halliwell (Halliwell-Horner) \u2014 1972/08/06\n\nSupporting sections: Spice_Girls \"Group_members\"/intro; Mel_B, Emma_Bunton, Melanie_C, Victoria_Beckham, Geri_Halliwell intros (birth dates and nicknames).",
+      "thinking": "I have all the info. Need to be careful about real names: Mel B real name Melanie Janine Brown (now Melanie Janine Brown McPhee). Emma Bunton real name Emma Lee Bunton. Melanie C real name Melanie Jayne Chisholm. Victoria Beckham real name Victoria Caroline Adams (Lady Beckham). Geri Halliwell real name Geraldine Estelle Halliwell (Halliwell-Horner). Birthdays: Mel B 1975-05-29; Emma Bunton 1976-01-21; Melanie C 1974-01-12; Victoria Beckham 1974-04-17; Geri Halliwell 1972-08-06.\n\nThe question asks \"Who are the Spice Girls (stage names in the form \"[adjective] Spice\" and real names) and what are their birthdays YYYY/MM/DD?\"\n\nI should give real names as listed. For Mel B, the article says \"Melanie Janine Brown McPhee\" and \"Born Melanie Janine Brown\". The Spice Girls article lists \"Melanie 'Mel B' Brown\". I'll use Melanie Janine Brown (Mel B). For Geri Halliwell, article says \"Geraldine Estelle Halliwell-Horner (n\u00e9e Halliwell)\". The Spice Girls article lists \"Geri Halliwell\". Real name: Geraldine Estelle Halliwell. I'll note current married name Halliwell-Horner maybe. Keep concise.\n\nFormat: list each with stage name, real name, birthday.",
+      "role": "assistant"
+    },
+    "done_reason": "stop",
+    "prompt_eval_count": 13538,
+    "eval_count": 1282,
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "created_at": "2026-11-25T17:22:27.648Z",
+    "done": true,
+    "total_duration": 455274498238
+  },
+  "output": {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 200,
+    "wall_seconds": 455,
+    "answer": "The Spice Girls (per the Spice Girls article and each member's article):\n\n- Scary Spice \u2014 Mel B (Melanie \"Mel B\" Brown), real name Melanie Janine Brown \u2014 1975/05/29\n- Baby Spice \u2014 Emma Bunton \u2014 real name Emma Lee Bunton \u2014 1976/01/21\n- Sporty Spice \u2014 Melanie C (Melanie \"Melanie C\" Chisholm) \u2014 real name Melanie Jayne Chisholm \u2014 1974/01/12\n- Posh Spice \u2014 Victoria Beckham \u2014 real name Victoria Caroline Adams (Lady Beckham) \u2014 1974/04/17\n- Ginger Spice \u2014 Geri Halliwell \u2014 real name Geraldine Estelle Halliwell (Halliwell-Horner) \u2014 1972/08/06\n\nSupporting sections: Spice_Girls \"Group_members\"/intro; Mel_B, Emma_Bunton, Melanie_C, Victoria_Beckham, Geri_Halliwell intros (birth dates and nicknames).",
+    "thinking": "I have all the info. Need to be careful about real names: Mel B real name Melanie Janine Brown (now Melanie Janine Brown McPhee). Emma Bunton real name Emma Lee Bunton. Melanie C real name Melanie Jayne Chisholm. Victoria Beckham real name Victoria Caroline Adams (Lady Beckham). Geri Halliwell real name Geraldine Estelle Halliwell (Halliwell-Horner). Birthdays: Mel B 1975-05-29; Emma Bunton 1976-01-21; Melanie C 1974-01-12; Victoria Beckham 1974-04-17; Geri Halliwell 1972-08-06.\n\nThe question asks \"Who are the Spice Girls (stage names in the form \"[adjective] Spice\" and real names) and what are their birthdays YYYY/MM/DD?\"\n\nI should give real names as listed. For Mel B, the article says \"Melanie Janine Brown McPhee\" and \"Born Melanie Janine Brown\". The Spice Girls article lists \"Melanie 'Mel B' Brown\". I'll use Melanie Janine Brown (Mel B). For Geri Halliwell, article says \"Geraldine Estelle Halliwell-Horner (n\u00e9e Halliwell)\". The Spice Girls article lists \"Geri Halliwell\". Real name: Geraldine Estelle Halliwell. I'll note current married name Halliwell-Horner maybe. Keep concise.\n\nFormat: list each with stage name, real name, birthday.",
+    "done_reason": "stop",
+    "prompt_eval_count": 13538,
+    "eval_count": 1282
+  },
+  "grade": {
+    "status": "needs_review"
+  }
+}

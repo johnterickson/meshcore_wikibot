@@ -1,0 +1,75 @@
+[
+  {
+    "model": "qwen3.8-4b-distill@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-25-152602-matched-screen\\lmstudio\\01-qwen3.8-4b-distill-q4_k_m-fce7190e",
+    "case": "ha-control",
+    "execution_status": "completed",
+    "grade": "pass",
+    "http_status": 200,
+    "wall_seconds": 8,
+    "answer": ""
+  },
+  {
+    "model": "qwen3.8-4b-distill@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-25-152602-matched-screen\\lmstudio\\01-qwen3.8-4b-distill-q4_k_m-fce7190e",
+    "case": "mariners",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 95,
+    "answer": "Based on the Wikipedia article \"List of World Series champions,\" the **Seattle Mariners** are the only MLB franchise that has never appeared in a World Series.\n\nThe article also notes that several other active teams have appeared but never won:\n- Milwaukee Brewers (appeared once)\n- San Diego Padres (appeared twice)\n- Tampa Bay Rays (appeared twice)\n- Colorado Rockies (appeared once)"
+  },
+  {
+    "model": "qwen3.8-4b-distill@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-25-152602-matched-screen\\lmstudio\\01-qwen3.8-4b-distill-q4_k_m-fce7190e",
+    "case": "spice-girls",
+    "execution_status": "completed",
+    "grade": "needs_review",
+    "http_status": 200,
+    "wall_seconds": 240,
+    "answer": "## The Spice Girls\n\n| Stage Name | Real Name | Birthday |\n|---|---|---|\n| **Scary Spice** | Melanie Janine Brown (Mel B) | 29 May 1975 |\n| **Sporty Spice** | Melanie Jayne Chisholm (Mel C) | 12 January 1974 |\n| **Baby Spice** | Emma Lee Bunton | 21 January 1976 |\n| **Ginger Spice** | Geraldine Estelle Halliwell-Horner (n\u00e9e Halliwell) | 6 August 1972 |\n| **Posh Spice** | Victoria Caroline Adams (Victoria Beckham) | 17 April 1974 |\n\nThe Spice Girls were a British girl group formed in London, England, in 1994. They are the best-selling female group of all time, having sold over 100 million records worldwide."
+  },
+  {
+    "model": "qwen3.8-4b-distill@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-25-152602-matched-screen\\lmstudio\\01-qwen3.8-4b-distill-q4_k_m-fce7190e",
+    "case": "car-wash",
+    "execution_status": "http_or_model_error",
+    "grade": "not_run",
+    "http_status": 503,
+    "wall_seconds": 34,
+    "answer": "",
+    "error": "Research was interrupted before completion. Please try again; the service is still running."
+  },
+  {
+    "model": "nvidia/nemotron-3-nano-4b@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-25-152602-matched-screen\\lmstudio\\02-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d",
+    "case": "ha-control",
+    "execution_status": "verification_failed",
+    "grade": "not_run",
+    "error": "Wrong loaded quantization for nvidia/nemotron-3-nano-4b@q4_k_m: expected Q4_K_M, got Q6_K"
+  },
+  {
+    "model": "nvidia/nemotron-3-nano-4b@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-25-152602-matched-screen\\lmstudio\\02-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d",
+    "case": "mariners",
+    "execution_status": "verification_failed",
+    "grade": "not_run",
+    "error": "Wrong loaded quantization for nvidia/nemotron-3-nano-4b@q4_k_m: expected Q4_K_M, got Q6_K"
+  },
+  {
+    "model": "nvidia/nemotron-3-nano-4b@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-25-152602-matched-screen\\lmstudio\\02-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d",
+    "case": "spice-girls",
+    "execution_status": "verification_failed",
+    "grade": "not_run",
+    "error": "Wrong loaded quantization for nvidia/nemotron-3-nano-4b@q4_k_m: expected Q4_K_M, got Q6_K"
+  },
+  {
+    "model": "nvidia/nemotron-3-nano-4b@q4_k_m",
+    "directory": "D:\\wikibot\\test-runs\\2026-11-25-152602-matched-screen\\lmstudio\\02-nvidia-nemotron-3-nano-4b-q4_k_m-d29a913d",
+    "case": "car-wash",
+    "execution_status": "verification_failed",
+    "grade": "not_run",
+    "error": "Wrong loaded quantization for nvidia/nemotron-3-nano-4b@q4_k_m: expected Q4_K_M, got Q6_K"
+  }
+]

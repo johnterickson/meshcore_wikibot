@@ -1,0 +1,35 @@
+{
+  "backend": "strata",
+  "request": {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "messages": [
+      {
+        "role": "user",
+        "content": "/new /query Which active MLB teams have never been to the World Series?"
+      }
+    ],
+    "stream": false,
+    "options": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    }
+  },
+  "response": {
+    "error": "Research was interrupted before completion. Please try again; the service is still running."
+  },
+  "output": {
+    "model": "inkling-2-mini-ud-q4_k_xl",
+    "parameters": {
+      "temperature": 0.2,
+      "num_predict": 2048
+    },
+    "status": 503,
+    "wall_seconds": 125,
+    "answer": "",
+    "thinking": "",
+    "error": "Research was interrupted before completion. Please try again; the service is still running."
+  },
+  "grade": {
+    "status": "not_run"
+  }
+}

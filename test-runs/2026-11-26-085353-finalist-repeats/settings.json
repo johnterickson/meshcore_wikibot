@@ -1,0 +1,45 @@
+{
+  "planned_cases": 16,
+  "load_timeout_seconds": 600,
+  "temperature": 0.2,
+  "num_predict": 2048,
+  "gateway_image": "sha256:e57136a41e68d0177d16bbf3d320dddaf8fd3443ea6dc9c78b052071d862eb94",
+  "started": "2026-11-26T16:53:53.2458348Z",
+  "shared_strata_changed": false,
+  "workflow": "single-agent-query-compact-citations-v2",
+  "timeout_seconds": 1200,
+  "inference_image_rebuilt": false,
+  "plan": [
+    {
+      "id": "01-inkling-trial-2",
+      "trial": 2,
+      "backend": "strata",
+      "model": "inkling-2-mini-ud-q4_k_xl"
+    },
+    {
+      "id": "02-qwen-trial-2",
+      "trial": 2,
+      "backend": "lmstudio",
+      "model": "qwen3.8-4b-distill@q4_k_m"
+    },
+    {
+      "id": "03-qwen-trial-3",
+      "trial": 3,
+      "backend": "lmstudio",
+      "model": "qwen3.8-4b-distill@q4_k_m"
+    },
+    {
+      "id": "04-inkling-trial-3",
+      "trial": 3,
+      "backend": "strata",
+      "model": "inkling-2-mini-ud-q4_k_xl"
+    }
+  ],
+  "context_length": 32768,
+  "ordering": "Trial 2: Inkling then Qwen; trial 3: Qwen then Inkling. Serial; native models unloaded between trials.",
+  "reasoning_budget": null,
+  "production_configuration_changed": false,
+  "baseline_review": "D:\\wikibot\\test-runs\\2026-11-25-152602-matched-screen\\review.json",
+  "parallelism": 1,
+  "gpu_kv_limit": "Inherited Strata placement; native maximum GPU offload with spill allowed and per-load recorded KV settings. Not a model-only comparison."
+}

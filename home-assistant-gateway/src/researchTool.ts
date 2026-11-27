@@ -2,13 +2,34 @@ import { tool, type Tool } from "@lmstudio/sdk";
 import { z } from "zod";
 import type { ResearchMode } from "./researchMode.js";
 
+export type ResearchCitation = {
+  path: string;
+  section_id: string;
+  section_page: number;
+};
+
 export type ResearchResult = {
   question: string;
   answer: string;
   status: "complete" | "partial" | "failed";
   unresolved: string[];
   evidence: string[];
+  citations?: ResearchCitation[];
 };
+
+export function compactResearchResult(result: ResearchResult) {
+  const citations = new Map<string, ResearchCitation>();
+  for (const { path, section_id, section_page } of result.citations ?? []) {
+    citations.set(JSON.stringify([path, section_id, section_page]), { path, section_id, section_page });
+  }
+  return {
+    question: result.question,
+    answer: result.answer,
+    status: result.status,
+    unresolved: result.unresolved,
+    citations: [...citations.values()],
+  };
+}
 
 export type ResearchField = {
   name: string;
@@ -129,7 +150,7 @@ export function createResearchTools(workspace: ResearchWorkspace): Tool[] {
       workspace.progress("Researching the question.");
       const result = await workspace.research(question);
       workspace.progress("Research complete.");
-      return JSON.stringify(result);
+      return JSON.stringify(compactResearchResult(result));
     },
   });
 

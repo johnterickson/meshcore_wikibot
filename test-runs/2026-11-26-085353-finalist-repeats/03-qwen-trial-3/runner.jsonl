@@ -1,0 +1,12 @@
+{"utc":"2026-11-26T17:22:37.575Z","event":"matrix_started","model_count":1,"outputDirectory":"D:\\wikibot\\test-runs\\2026-11-26-085353-finalist-repeats\\03-qwen-trial-3"}
+{"utc":"2026-11-26T17:22:37.594Z","event":"model_loading","model":"qwen3.8-4b-distill@q4_k_m","identifier":"matrix-56984-1"}
+{"utc":"2026-11-26T17:22:46.094Z","event":"model_loaded","model":"qwen3.8-4b-distill@q4_k_m","load_seconds":8.498483700000001}
+{"utc":"2026-11-26T17:22:46.095Z","event":"case_started","model":"qwen3.8-4b-distill@q4_k_m","case":"ha-control"}
+{"utc":"2026-11-26T17:22:52.126Z","event":"case_completed","model":"qwen3.8-4b-distill@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-26-085353-finalist-repeats\\03-qwen-trial-3\\01-qwen3.8-4b-distill-q4_k_m-fce7190e","case":"ha-control","execution_status":"completed","grade":"pass","http_status":200,"wall_seconds":6}
+{"utc":"2026-11-26T17:22:52.552Z","event":"case_started","model":"qwen3.8-4b-distill@q4_k_m","case":"mariners"}
+{"utc":"2026-11-26T17:27:50.597Z","event":"case_completed","model":"qwen3.8-4b-distill@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-26-085353-finalist-repeats\\03-qwen-trial-3\\01-qwen3.8-4b-distill-q4_k_m-fce7190e","case":"mariners","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":298}
+{"utc":"2026-11-26T17:27:50.749Z","event":"case_started","model":"qwen3.8-4b-distill@q4_k_m","case":"spice-girls"}
+{"utc":"2026-11-26T17:30:45.164Z","event":"case_completed","model":"qwen3.8-4b-distill@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-26-085353-finalist-repeats\\03-qwen-trial-3\\01-qwen3.8-4b-distill-q4_k_m-fce7190e","case":"spice-girls","execution_status":"completed","grade":"needs_review","http_status":200,"wall_seconds":174}
+{"utc":"2026-11-26T17:30:45.317Z","event":"case_started","model":"qwen3.8-4b-distill@q4_k_m","case":"car-wash"}
+{"utc":"2026-11-26T17:31:14.299Z","event":"case_completed","model":"qwen3.8-4b-distill@q4_k_m","directory":"D:\\wikibot\\test-runs\\2026-11-26-085353-finalist-repeats\\03-qwen-trial-3\\01-qwen3.8-4b-distill-q4_k_m-fce7190e","case":"car-wash","execution_status":"http_or_model_error","grade":"not_run","http_status":503,"wall_seconds":29,"error":"Research was interrupted before completion. Please try again; the service is still running."}
+{"utc":"2026-11-26T17:31:16.343Z","event":"matrix_finished","state":"completed_with_errors","restored_models":[]}

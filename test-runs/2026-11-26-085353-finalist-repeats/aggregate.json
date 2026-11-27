@@ -1,0 +1,483 @@
+{
+  "cohort": "First matched-workflow trial plus two unchanged repeat trials per finalist",
+  "baseline_review": "../2026-11-25-152602-matched-screen/review.json",
+  "repeat_review": "review.json",
+  "timing_definition": "Recorded whole-second end-to-end case wall time. All-attempt medians include errors/partials; required-pass medians are separate. Four-case totals exclude loads, teardown and waiting, and do not imply equivalent quality.",
+  "cells": 24,
+  "completed_responses": 21,
+  "required_task_passes": 17,
+  "unflagged_passes": 13,
+  "flagged_passes": 4,
+  "partial": 3,
+  "fail": 1,
+  "http_errors": 3,
+  "timeouts": 0,
+  "models": [
+    {
+      "model": "inkling-2-mini-ud-q4_k_xl",
+      "cells": 12,
+      "completed_responses": 12,
+      "required_task_passes": 12,
+      "unflagged_passes": 9,
+      "flagged_passes": 3,
+      "partial": 0,
+      "fail": 0,
+      "http_errors": 0,
+      "timeouts": 0,
+      "complete_four_case_pass_trials": 3,
+      "four_case_wall_seconds": {
+        "n": 3,
+        "median": 1093,
+        "min": 854,
+        "max": 1177
+      },
+      "trials": [
+        {
+          "trial": 1,
+          "cells": 4,
+          "completed_responses": 4,
+          "required_task_passes": 4,
+          "unflagged_passes": 3,
+          "flagged_passes": 1,
+          "partial": 0,
+          "fail": 0,
+          "http_errors": 0,
+          "timeouts": 0,
+          "wall_seconds_total": 1093
+        },
+        {
+          "trial": 2,
+          "cells": 4,
+          "completed_responses": 4,
+          "required_task_passes": 4,
+          "unflagged_passes": 3,
+          "flagged_passes": 1,
+          "partial": 0,
+          "fail": 0,
+          "http_errors": 0,
+          "timeouts": 0,
+          "wall_seconds_total": 1177
+        },
+        {
+          "trial": 3,
+          "cells": 4,
+          "completed_responses": 4,
+          "required_task_passes": 4,
+          "unflagged_passes": 3,
+          "flagged_passes": 1,
+          "partial": 0,
+          "fail": 0,
+          "http_errors": 0,
+          "timeouts": 0,
+          "wall_seconds_total": 854
+        }
+      ],
+      "cases": [
+        {
+          "case": "ha-control",
+          "cells": 3,
+          "completed_responses": 3,
+          "required_task_passes": 3,
+          "unflagged_passes": 3,
+          "flagged_passes": 0,
+          "partial": 0,
+          "fail": 0,
+          "http_errors": 0,
+          "timeouts": 0,
+          "all_attempt_wall_seconds": {
+            "n": 3,
+            "median": 14,
+            "min": 12,
+            "max": 17
+          },
+          "required_pass_wall_seconds": {
+            "n": 3,
+            "median": 14,
+            "min": 12,
+            "max": 17
+          },
+          "trials": [
+            {
+              "trial": 1,
+              "report_grade": "Pass",
+              "wall_seconds": 12,
+              "source_file": "../2026-11-25-152602-matched-screen/strata/ha-control.json"
+            },
+            {
+              "trial": 2,
+              "report_grade": "Pass",
+              "wall_seconds": 17,
+              "source_file": "01-inkling-trial-2/ha-control.json"
+            },
+            {
+              "trial": 3,
+              "report_grade": "Pass",
+              "wall_seconds": 14,
+              "source_file": "04-inkling-trial-3/ha-control.json"
+            }
+          ]
+        },
+        {
+          "case": "mariners",
+          "cells": 3,
+          "completed_responses": 3,
+          "required_task_passes": 3,
+          "unflagged_passes": 3,
+          "flagged_passes": 0,
+          "partial": 0,
+          "fail": 0,
+          "http_errors": 0,
+          "timeouts": 0,
+          "all_attempt_wall_seconds": {
+            "n": 3,
+            "median": 322,
+            "min": 266,
+            "max": 528
+          },
+          "required_pass_wall_seconds": {
+            "n": 3,
+            "median": 322,
+            "min": 266,
+            "max": 528
+          },
+          "trials": [
+            {
+              "trial": 1,
+              "report_grade": "Pass",
+              "wall_seconds": 322,
+              "source_file": "../2026-11-25-152602-matched-screen/strata/mariners.json"
+            },
+            {
+              "trial": 2,
+              "report_grade": "Pass",
+              "wall_seconds": 528,
+              "source_file": "01-inkling-trial-2/mariners.json"
+            },
+            {
+              "trial": 3,
+              "report_grade": "Pass",
+              "wall_seconds": 266,
+              "source_file": "04-inkling-trial-3/mariners.json"
+            }
+          ]
+        },
+        {
+          "case": "spice-girls",
+          "cells": 3,
+          "completed_responses": 3,
+          "required_task_passes": 3,
+          "unflagged_passes": 3,
+          "flagged_passes": 0,
+          "partial": 0,
+          "fail": 0,
+          "http_errors": 0,
+          "timeouts": 0,
+          "all_attempt_wall_seconds": {
+            "n": 3,
+            "median": 467,
+            "min": 437,
+            "max": 527
+          },
+          "required_pass_wall_seconds": {
+            "n": 3,
+            "median": 467,
+            "min": 437,
+            "max": 527
+          },
+          "trials": [
+            {
+              "trial": 1,
+              "report_grade": "Pass",
+              "wall_seconds": 527,
+              "source_file": "../2026-11-25-152602-matched-screen/strata/spice-girls.json"
+            },
+            {
+              "trial": 2,
+              "report_grade": "Pass",
+              "wall_seconds": 467,
+              "source_file": "01-inkling-trial-2/spice-girls.json"
+            },
+            {
+              "trial": 3,
+              "report_grade": "Pass",
+              "wall_seconds": 437,
+              "source_file": "04-inkling-trial-3/spice-girls.json"
+            }
+          ]
+        },
+        {
+          "case": "car-wash",
+          "cells": 3,
+          "completed_responses": 3,
+          "required_task_passes": 3,
+          "unflagged_passes": 0,
+          "flagged_passes": 3,
+          "partial": 0,
+          "fail": 0,
+          "http_errors": 0,
+          "timeouts": 0,
+          "all_attempt_wall_seconds": {
+            "n": 3,
+            "median": 165,
+            "min": 137,
+            "max": 232
+          },
+          "required_pass_wall_seconds": {
+            "n": 3,
+            "median": 165,
+            "min": 137,
+            "max": 232
+          },
+          "trials": [
+            {
+              "trial": 1,
+              "report_grade": "Pass*",
+              "wall_seconds": 232,
+              "source_file": "../2026-11-25-152602-matched-screen/strata/car-wash.json"
+            },
+            {
+              "trial": 2,
+              "report_grade": "Pass*",
+              "wall_seconds": 165,
+              "source_file": "01-inkling-trial-2/car-wash.json"
+            },
+            {
+              "trial": 3,
+              "report_grade": "Pass*",
+              "wall_seconds": 137,
+              "source_file": "04-inkling-trial-3/car-wash.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "qwen3.8-4b-distill@q4_k_m",
+      "cells": 12,
+      "completed_responses": 9,
+      "required_task_passes": 5,
+      "unflagged_passes": 4,
+      "flagged_passes": 1,
+      "partial": 3,
+      "fail": 1,
+      "http_errors": 3,
+      "timeouts": 0,
+      "complete_four_case_pass_trials": 0,
+      "four_case_wall_seconds": {
+        "n": 3,
+        "median": 478,
+        "min": 377,
+        "max": 507
+      },
+      "trials": [
+        {
+          "trial": 1,
+          "cells": 4,
+          "completed_responses": 3,
+          "required_task_passes": 2,
+          "unflagged_passes": 2,
+          "flagged_passes": 0,
+          "partial": 1,
+          "fail": 0,
+          "http_errors": 1,
+          "timeouts": 0,
+          "wall_seconds_total": 377
+        },
+        {
+          "trial": 2,
+          "cells": 4,
+          "completed_responses": 3,
+          "required_task_passes": 2,
+          "unflagged_passes": 1,
+          "flagged_passes": 1,
+          "partial": 1,
+          "fail": 0,
+          "http_errors": 1,
+          "timeouts": 0,
+          "wall_seconds_total": 478
+        },
+        {
+          "trial": 3,
+          "cells": 4,
+          "completed_responses": 3,
+          "required_task_passes": 1,
+          "unflagged_passes": 1,
+          "flagged_passes": 0,
+          "partial": 1,
+          "fail": 1,
+          "http_errors": 1,
+          "timeouts": 0,
+          "wall_seconds_total": 507
+        }
+      ],
+      "cases": [
+        {
+          "case": "ha-control",
+          "cells": 3,
+          "completed_responses": 3,
+          "required_task_passes": 3,
+          "unflagged_passes": 3,
+          "flagged_passes": 0,
+          "partial": 0,
+          "fail": 0,
+          "http_errors": 0,
+          "timeouts": 0,
+          "all_attempt_wall_seconds": {
+            "n": 3,
+            "median": 8,
+            "min": 6,
+            "max": 8
+          },
+          "required_pass_wall_seconds": {
+            "n": 3,
+            "median": 8,
+            "min": 6,
+            "max": 8
+          },
+          "trials": [
+            {
+              "trial": 1,
+              "report_grade": "Pass",
+              "wall_seconds": 8,
+              "source_file": "../2026-11-25-152602-matched-screen/lmstudio/01-qwen3.8-4b-distill-q4_k_m-fce7190e/ha-control.json"
+            },
+            {
+              "trial": 2,
+              "report_grade": "Pass",
+              "wall_seconds": 8,
+              "source_file": "02-qwen-trial-2/01-qwen3.8-4b-distill-q4_k_m-fce7190e/ha-control.json"
+            },
+            {
+              "trial": 3,
+              "report_grade": "Pass",
+              "wall_seconds": 6,
+              "source_file": "03-qwen-trial-3/01-qwen3.8-4b-distill-q4_k_m-fce7190e/ha-control.json"
+            }
+          ]
+        },
+        {
+          "case": "mariners",
+          "cells": 3,
+          "completed_responses": 3,
+          "required_task_passes": 2,
+          "unflagged_passes": 1,
+          "flagged_passes": 1,
+          "partial": 0,
+          "fail": 1,
+          "http_errors": 0,
+          "timeouts": 0,
+          "all_attempt_wall_seconds": {
+            "n": 3,
+            "median": 148,
+            "min": 95,
+            "max": 298
+          },
+          "required_pass_wall_seconds": {
+            "n": 2,
+            "median": 121.5,
+            "min": 95,
+            "max": 148
+          },
+          "trials": [
+            {
+              "trial": 1,
+              "report_grade": "Pass",
+              "wall_seconds": 95,
+              "source_file": "../2026-11-25-152602-matched-screen/lmstudio/01-qwen3.8-4b-distill-q4_k_m-fce7190e/mariners.json"
+            },
+            {
+              "trial": 2,
+              "report_grade": "Pass*",
+              "wall_seconds": 148,
+              "source_file": "02-qwen-trial-2/01-qwen3.8-4b-distill-q4_k_m-fce7190e/mariners.json"
+            },
+            {
+              "trial": 3,
+              "report_grade": "Fail",
+              "wall_seconds": 298,
+              "source_file": "03-qwen-trial-3/01-qwen3.8-4b-distill-q4_k_m-fce7190e/mariners.json"
+            }
+          ]
+        },
+        {
+          "case": "spice-girls",
+          "cells": 3,
+          "completed_responses": 3,
+          "required_task_passes": 0,
+          "unflagged_passes": 0,
+          "flagged_passes": 0,
+          "partial": 3,
+          "fail": 0,
+          "http_errors": 0,
+          "timeouts": 0,
+          "all_attempt_wall_seconds": {
+            "n": 3,
+            "median": 240,
+            "min": 174,
+            "max": 268
+          },
+          "required_pass_wall_seconds": null,
+          "trials": [
+            {
+              "trial": 1,
+              "report_grade": "Partial",
+              "wall_seconds": 240,
+              "source_file": "../2026-11-25-152602-matched-screen/lmstudio/01-qwen3.8-4b-distill-q4_k_m-fce7190e/spice-girls.json"
+            },
+            {
+              "trial": 2,
+              "report_grade": "Partial",
+              "wall_seconds": 268,
+              "source_file": "02-qwen-trial-2/01-qwen3.8-4b-distill-q4_k_m-fce7190e/spice-girls.json"
+            },
+            {
+              "trial": 3,
+              "report_grade": "Partial",
+              "wall_seconds": 174,
+              "source_file": "03-qwen-trial-3/01-qwen3.8-4b-distill-q4_k_m-fce7190e/spice-girls.json"
+            }
+          ]
+        },
+        {
+          "case": "car-wash",
+          "cells": 3,
+          "completed_responses": 0,
+          "required_task_passes": 0,
+          "unflagged_passes": 0,
+          "flagged_passes": 0,
+          "partial": 0,
+          "fail": 0,
+          "http_errors": 3,
+          "timeouts": 0,
+          "all_attempt_wall_seconds": {
+            "n": 3,
+            "median": 34,
+            "min": 29,
+            "max": 54
+          },
+          "required_pass_wall_seconds": null,
+          "trials": [
+            {
+              "trial": 1,
+              "report_grade": "Error 503",
+              "wall_seconds": 34,
+              "source_file": "../2026-11-25-152602-matched-screen/lmstudio/01-qwen3.8-4b-distill-q4_k_m-fce7190e/car-wash.json"
+            },
+            {
+              "trial": 2,
+              "report_grade": "Error 503",
+              "wall_seconds": 54,
+              "source_file": "02-qwen-trial-2/01-qwen3.8-4b-distill-q4_k_m-fce7190e/car-wash.json"
+            },
+            {
+              "trial": 3,
+              "report_grade": "Error 503",
+              "wall_seconds": 29,
+              "source_file": "03-qwen-trial-3/01-qwen3.8-4b-distill-q4_k_m-fce7190e/car-wash.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

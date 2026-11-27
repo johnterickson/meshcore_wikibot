@@ -1,0 +1,223 @@
+{
+  "method": "Read-only replay of recorded sources; no model inference",
+  "replayed_at": "2026-11-26T17:47:17.440Z",
+  "sources": [
+    {
+      "source": {
+        "path": "Mel_B",
+        "section_id": "intro",
+        "section_page": 1
+      },
+      "characters": 2913,
+      "sha256": "4744fee8d2ccdff116cb92273f0b3396822a5bf5d65a43952794bca51d5c1a7c",
+      "unchanged_from_baseline": true,
+      "snippets": [
+        "| Born | Melanie Janine Brown<br> (1975-05-29) 29 May 1975<br>[Leeds](<Leeds>), [West Yorkshire](<West_Yorkshire>), England |"
+      ],
+      "next": {
+        "section_id": "intro",
+        "section_page": 2
+      }
+    },
+    {
+      "source": {
+        "path": "Melanie_C",
+        "section_id": "intro",
+        "section_page": 1
+      },
+      "characters": 3944,
+      "sha256": "148af47b8ba7af28cc0292637ad38f5c0ce8f6009796ba5faa4463ac5d2e66ca",
+      "unchanged_from_baseline": true,
+      "snippets": [
+        "| Born | Melanie Jayne Chisholm<br> (1974-01-12) 12 January 1974<br>[Whiston](<Whiston%2C_Merseyside>), [Lancashire](<Lancashire>), England |"
+      ],
+      "next": {
+        "section_id": "Early_life",
+        "section_page": 1
+      }
+    },
+    {
+      "source": {
+        "path": "Emma_Bunton",
+        "section_id": "intro",
+        "section_page": 1
+      },
+      "characters": 3230,
+      "sha256": "c8bb437e161f6c8ee51eb610219fcf402377a1775ab824d7b6bab9b38374297b",
+      "unchanged_from_baseline": true,
+      "snippets": [
+        "| Born | Emma Lee Bunton<br> (1976-01-21) 21 January 1976<br>[Finchley](<Finchley>), [Greater London](<Greater_London>), England |"
+      ],
+      "next": {
+        "section_id": "Early_life_and_career_beginnings",
+        "section_page": 1
+      }
+    },
+    {
+      "source": {
+        "path": "Geri_Halliwell",
+        "section_id": "intro",
+        "section_page": 1
+      },
+      "characters": 3636,
+      "sha256": "46121af4f37e05439a1c58660ceb69ec12cbc03d44e7a40693165e4ffae9aacc",
+      "unchanged_from_baseline": true,
+      "snippets": [
+        "| Born | Geraldine Estelle Halliwell<br> (1972-08-06) 6 August 1972<br>[Watford](<Watford>), [Hertfordshire](<Hertfordshire>), England |"
+      ],
+      "next": {
+        "section_id": "Early_life",
+        "section_page": 1
+      }
+    },
+    {
+      "source": {
+        "path": "Victoria_Beckham",
+        "section_id": "intro",
+        "section_page": 1
+      },
+      "characters": 3128,
+      "sha256": "7c286e956a620a04709073ad6accc8f3bc6f13927e70b996919187ebdb9a3636",
+      "unchanged_from_baseline": true,
+      "snippets": [
+        "| Born | Victoria Caroline Adams<br> (1974-04-17) 17 April 1974<br>[Harlow](<Harlow>), Essex, England |"
+      ],
+      "next": {
+        "section_id": "Early_life",
+        "section_page": 1
+      }
+    },
+    {
+      "source": {
+        "path": "World_Series_champions",
+        "section_id": "Records_by_franchise",
+        "section_page": 1
+      },
+      "characters": 3983,
+      "sha256": "12848b6c0248871b00aa542f6059419cdc7a88dc63321b125da80d3b0dbb71cc",
+      "snippets": [
+        "In the sortable table below, teams are ordered first by number of wins, then by number of appearances, and finally by year of first appearance. In the \"Season(s)\" column, bold years indicate winning appearances.\n\n| Team | Wins | Losses | Apps | Win % | Season(s) |\n| --- | --- | --- | --- | --- | --- |\n| [New York Yankees](<New_York_Yankees>) | 27 | 14 | 41 | .659 | [1921](<1921_World_Series>), [1922](<1922_World_Series>), [1923](<1923_World_Series>), [1926](<1926_World_Series>), [1927](<1927_World_Series>), [1928](<1928_World_Series>), [1932](<1932_World_Series>), [1936](<1936_World_Series>), [1937](<1937_World_Series>), [1938](<1938_World_Series>), [1939](<1939_World_Series>), [1941](<1941_"
+      ],
+      "next": {
+        "section_id": "Records_by_franchise",
+        "section_page": 2
+      }
+    },
+    {
+      "source": {
+        "path": "World_Series_champions",
+        "section_id": "Records_by_franchise",
+        "section_page": 2
+      },
+      "characters": 3985,
+      "sha256": "cb65dd3210f4dce4b47c8b92555e53328de7d5ee4794b139e79a3b9e090aedcc",
+      "snippets": [
+        "| Team | Wins | Losses | Apps | Win % | Season(s) |\n| --- | --- | --- | --- | --- | --- |\n| [New York](<New_York_Giants_(baseball)>) / [San Francisco Giants](<San_Francisco_Giants>) | 8 | 12 | 20 | .400 | [1905](<1905_World_Series>), [1911](<1911_World_Series>), [1912](<1912_World_Series>), [1913](<1913_World_Series>), [1917](<1917_World_Series>), [1921](<1921_World_Series>), [1922](<1922_World_Series>), [1923](<1923_World_Series>), [1924](<1924_World_Series>), [1933](<1933_World_Series>), [1936](<1936_World_Series>), [1937](<1937_World_Series>), [1951](<1951_World_Series>), [1954](<1954_World_Series>), [1962](<1962_World_Series>), [1989](<1989_World_Series>), [2002](<2002_World_Series>), [2"
+      ],
+      "next": {
+        "section_id": "Records_by_franchise",
+        "section_page": 3
+      }
+    },
+    {
+      "source": {
+        "path": "World_Series_champions",
+        "section_id": "Records_by_franchise",
+        "section_page": 3
+      },
+      "characters": 2113,
+      "sha256": "465ddd95dfef9f0c94bf8e94de29528a400e021d4c47c0a94b1b072a5b1e9a2f",
+      "snippets": [
+        "| [Florida / Miami Marlins](<Miami_Marlins>) | 2 | 0 | 2 | 1.000 | [1997](<1997_World_Series>), [2003](<2003_World_Series>) |",
+        "| [Seattle Mariners](<Seattle_Mariners>) | 0 | 0 | 0 | — |  |"
+      ],
+      "next": {
+        "section_id": "Frequent_matchups",
+        "section_page": 1
+      }
+    },
+    {
+      "source": {
+        "path": "World_Series",
+        "section_id": "World_Series_record_by_team_or_franchise,_1903–present",
+        "section_page": 1
+      },
+      "characters": 4000,
+      "sha256": "28d3450d76100f824d92366ce70a511d6fd2b644f577bc2b19224258078fa3cf",
+      "unchanged_from_baseline": true,
+      "snippets": [
+        "| [Miami Marlins](<Miami_Marlins>) (NL, 1993) *<br>[previously Florida Marlins] | 2 | 2 | 2003 | 2003 |",
+        "| [Seattle Mariners](<Seattle_Mariners>) (AL, 1977)* | 0 | 0 | — | — |"
+      ],
+      "next": {
+        "section_id": "World_Series_record_by_team_or_franchise,_1903–present",
+        "section_page": 2
+      }
+    },
+    {
+      "source": {
+        "path": "World_Series",
+        "section_id": "World_Series_record_by_team_or_franchise,_1903–present",
+        "section_page": 2
+      },
+      "characters": 2280,
+      "sha256": "e20cd7e9b510e9b05d2237365ff919fba0a7acb17960b3b14ea37cde28ed9680",
+      "snippets": [
+        "When the first modern World Series was played in 1903, there were eight teams in each league. These 16 franchises, all of which are still in existence, have each won at least two World Series titles.",
+        "The number of teams was unchanged until 1961, with fourteen [expansion teams](<Expansion_team#Major_League_Baseball>) joining MLB since then, all of which except the Seattle Mariners have appeared in at least one World Series. Of the 28 Series in which at least one expansion team has played, including three Series (2015, 2019, and 2023) in which both teams were expansion teams, expansion teams have won 13 of them, which is 46.4% of all series in which an expansion team played and 10.9% of all 119 series played since 1903. In 2015, the first World Series featuring only expansion teams was played between the Kansas City Royals and New York Mets.[57]"
+      ],
+      "next": {
+        "section_id": "Television_coverage_and_ratings",
+        "section_page": 1
+      }
+    },
+    {
+      "source": {
+        "path": "List_of_World_Series_winners",
+        "section_id": "intro",
+        "section_page": 2
+      },
+      "characters": 2327,
+      "sha256": "d420c6f1ca8ccd19b266be7653037b94b7d2077a55e01ba0a7a1848cf149c14d",
+      "snippets": [
+        "A total of 121 World Series have been contested through 2025, with the AL champion winning 68 and the NL champion winning 53. The [New York Yankees](<New_York_Yankees>) of the AL have played in 41 World Series, winning 27 – the most championship appearances and most victories by any MLB team. The [Dodgers](<Los_Angeles_Dodgers>) and the Yankees are tied for the most losses with 14 each. The [St. Louis Cardinals](<St._Louis_Cardinals>) have won 11 championships, the most among NL clubs and second-most all-time behind the Yankees.[3] The Dodgers have represented the NL the most in the World Series with 23 appearances. The [Seattle Mariners](<Seattle_Mariners>) are the only MLB franchise that has never appeared in a World Series; the [Milwaukee Brewers](<Milwaukee_Brewers>), [San Diego Padres](<San_Diego_Padres>), [Tampa Bay Rays](<Tampa_Bay_Rays>), and [Colorado Rockies](<Colorado_Rockies>) have all played in the Series but have never won it, with the Padres and the Rays appearing twice. The [Los Angeles Angels](<Los_Angeles_Angels>) and [Washington Nationals](<Washington_Nationals>) are the only teams who have won their only World Series appearance, and the [Miami Marlins](<Miami_Marlins>) are the only team with multiple World Series appearances and no losses with two. The Toronto Blue Jays are the only franchise from outside the United States to appear in and win a World Series, winning in 1992 and 1993. The [Houston Astros](<Houston_Astros>) are the only franchise to have represented both the NL (2005) and the AL (2017, 2019, 2021, 2022), winning the Series in 2017 and 2022. The 1919 and 2017 World Series were both marred with cheating scandals: the [Black Sox Scandal](<Black_Sox_Scandal>) and the [Houston Astros sign stealing scandal](<Houston_Astros_sign_stealing_scandal>). The most recent World Series champions are the [Los Angeles Dodgers](<Los_Angeles_Dodgers>)."
+      ],
+      "next": {
+        "section_id": "Results",
+        "section_page": 1
+      }
+    },
+    {
+      "source": {
+        "path": "Colorado_Rockies",
+        "section_id": "intro",
+        "section_page": 1
+      },
+      "characters": 2989,
+      "sha256": "0e6601578e08f26baa76af413fb0a46bf6b6e0341349c281d9a1dd341ceb1c7b",
+      "snippets": [
+        "The Rockies began as an [expansion team](<1993_Major_League_Baseball_expansion>) for the [1993 season](<1993_Major_League_Baseball_season>) and played their home games for their first two seasons at [Mile High Stadium](<Mile_High_Stadium>). Since [1995](<1995_Colorado_Rockies_season>), they have played at Coors Field, which has earned a reputation as a [hitter's park](<Hitter's_park>), as demonstrated by the 1995 team that had four players ([Dante Bichette](<Dante_Bichette>), [Vinny Castilla](<Vinny_Castilla>), [Andrés Galarraga](<Andr%C3%A9s_Galarraga>), and [Larry Walker](<Larry_Walker>)) each hit for 30 home runs; they were nicknamed the \"Blake Street Bombers.\" The Rockies have qualified for the [postseason](<Major_League_Baseball_postseason>) five times, each time as a [Wild Card winner](<List_of_National_League_Wild_Card_winners>). In [2007](<2007_Colorado_Rockies_season>), the team earned its only [NL pennant](<List_of_National_League_pennant_winners>) after winning 14 of their final 15 games in the regular season to secure a Wild Card position, capping the streak off with a 13-inning 9–8 victory against the [San Diego Padres](<San_Diego_Padres>) in the tiebreaker game affectionately known as [\"Game 163\"](<2007_National_League_Wild_Card_tie-breaker_game>) by Rockies fans. The Rockies then proceeded to sweep the [Philadelphia Phillies](<Philadelphia_Phillies>) and [Arizona Diamondbacks](<Arizona_Diamondbacks>) in the [NLDS](<2007_National_League_Division_Series>) and [NLCS](<2007_National_League_Championship_Series>) and entered the [2007 World Series](<2007_World_Series>) as winners of 21 of their last 22 games. However, they were swept by the [American League](<American_League>) (AL) champions [Boston Red Sox](<2007_Boston_Red_Sox_season>) in four games."
+      ],
+      "next": {
+        "section_id": "History",
+        "section_page": 1
+      }
+    },
+    {
+      "source": {
+        "path": "San_Diego_Padres",
+        "section_id": "intro",
+        "section_page": 1
+      },
+      "characters": 2607,
+      "sha256": "bd6a6382c69951964ada5000140fb7cfc8db0a41d41ebfd08c2c832fd787f463",
+      "snippets": [
+        "In 1976, [Randy Jones](<Randy_Jones_(baseball)>) achieved the first [Cy Young Award](<Cy_Young_Award>) for the Padres. In the 1980s, [Tony Gwynn](<Tony_Gwynn>) became a major star, winning eight National League [batting titles](<List_of_Major_League_Baseball_batting_champions>). Under manager [Dick Williams](<Dick_Williams>), the Padres clinched their first [NL pennant](<NL_pennant>), only to lose to the [Detroit Tigers](<Detroit_Tigers>) in the [1984 World Series](<1984_World_Series>) in 5 games. In 1995, [Kevin Towers](<Kevin_Towers>) became general manager; under his lead, [Ken Caminiti](<Ken_Caminiti>) became the first Padres player to win the [MVP Award](<Major_League_Baseball_Most_Valuable_Player_Award>). The Padres achieved their second NL pennant alongside [Trevor Hoffman](<Trevor_Hoffman>), only to be swept by the [New York Yankees](<New_York_Yankees>) in the [1998 World Series](<1998_World_Series>)."
+      ],
+      "next": {
+        "section_id": "History",
+        "section_page": 1
+      }
+    }
+  ]
+}
